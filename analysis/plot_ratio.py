@@ -22,7 +22,7 @@ for T, jo in zip(TT, OPT):
 R = np.array(R)
 for k, s in enumerate(S):      # 与旧数据核对
     if s[0] in d["ratio"]: assert np.allclose([R[TT.index(T), k] for T in d["T"]], d["ratio"][s[0]], rtol=1e-6), s[0]
-plt.rcParams.update({"font.family": "serif", "font.size": 9, "axes.linewidth": 0.6, "pdf.fonttype": 42, "mathtext.fontset": "cm"})
+plt.rcParams.update({"font.family": "serif", "font.size": 9, "axes.linewidth": 0.6, "pdf.fonttype": 42, "mathtext.fontset": "stix"})
 fig, ax = plt.subplots(figsize=(4.3, 3.3))
 for k, (n, g, c, m) in enumerate(S):
     ax.plot(TT, R[:, k], color=c, marker=m, ms=3, lw=0.9, markevery=[TT.index(x) for x in (0.5, 1.0, 2.0, 3.0, 5.0, 10.0, 20.0)], label=n, mfc="none" if m not in "x+" else c)
