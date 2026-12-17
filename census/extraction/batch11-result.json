@@ -1,0 +1,12 @@
+[
+ {
+  "id": "W7214903749",
+  "fulltext_read": true,
+  "source_url": "https://ieeexplore.ieee.org/document/11716599 （2026-12-06 由 Claude 在浏览器中读网页全文，未经 Gemini）",
+  "plant": null,
+  "controller_form": "三增益 PID",
+  "objective": "无：按稳定域和给定的超调、调节时间指标解析确定增益，不运行优化算法",
+  "pid_sets": [],
+  "notes": "解析整定法，与 13 组文献增益对比；不属于“由优化方法得到的结果”，按 F3 排除。可作相关工作引用。"
+ }
+]

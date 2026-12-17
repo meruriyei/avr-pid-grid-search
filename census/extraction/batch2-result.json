@@ -1,0 +1,228 @@
+[
+  {
+    "id": "W3200559814",
+    "fulltext_read": true,
+    "source_url": "https://www.techscience.com/iasc/v31n2/44531/TSP_IASC_19887.pdf",
+    "plant": {
+      "Ka": 10,
+      "Ta": 0.1,
+      "Ke": 1,
+      "Te": 0.4,
+      "Kg": 1,
+      "Tg": 1,
+      "Ks": 1,
+      "Ts": 0.01
+    },
+    "controller_form": "C(s) = Kp + Ki/s + Kd*s (Eq. (1), SPID); 文中亦研究了带微分滤波系数 N 的 RPID: C(s) = Kp + Ki/s + Kd*(N/(1 + N/s)) (Eq. (2))、FOPID: C(s) = Kp + Ki/s^γ + Kd*s^μ (Eq. (3), 正文称为 λ 和 μ) 及 PIDD2: C(s) = Kp + Ki/s + Kd*s + Kd2*s^2 (Eq. (4))",
+    "objective": "OF1 = e^(-β) · (ts - tr) + (1 - e^(-β)) · (OV/100 + Ess) (Eq. (5), p. 802), where β is a constant whose value is 1, OV is the overshoot (%), Ess symbolizes the steady-state error (pu), ts is the settling time (s), and tr is the rise time (s). (SPID、RPID、FOPID 均采用 OF1；PIDD2 采用 OF2 = w1*tr + w2*ts + w3*(OV/100) + w4*∫t|e(t)| + w5*Ess, w1–w5 = 6, 4, 2, 1, 1)",
+    "error_signal": "Section 2 (p. 801): \"The plant voltage VP(s) is measured and compared with a prescribed value Vref(s) and the error signal V(s) is sent to the controller...\"; Fig. 1 (p. 801) 中比较点 Vref(s) 接 '+'、传感器输出接 '-'，输出标为 E(s)。正文未写出显式 e = ... 公式。",
+    "bounds": "Table 1: Bounds of controller's parameters (p. 805): SPID: Lower Kp=0.1, Ki=0.1, Kd=0.1; Upper Kp=3, Ki=2, Kd=1",
+    "sim_time": null,
+    "settling_band": null,
+    "population_iterations_runs": "Table 2: Parameters of AOA (p. 805): Population = 30; Maximum iterations = 50 (未报告独立运行次数)",
+    "pid_sets": [
+      {
+        "algorithm": "AOA (SPID)",
+        "Kp": 0.6821,
+        "Ki": 0.6271,
+        "Kd": 0.2708,
+        "overshoot_percent": 1.9393,
+        "peak_value": null,
+        "settling_time": 0.3746,
+        "rise_time": 0.2510,
+        "peak_time": null,
+        "objective_value": null,
+        "table": "Table 3 (p. 806) & Table 4 (p. 807)"
+      }
+    ],
+    "compares_with_gozde2011": false,
+    "comparison_sets": [],
+    "notes": "1. 文中用 AOA 优化了四种控制器：SPID（三增益标准 PID，已录入 pid_sets，Table 4 中 tr 原样印作 0.2510）、RPID（含滤波系数 N=701.7538，Table 3: Kp=0.6729, Ki=0.6212, Kd=0.2668）、FOPID（含 λ=1.5046, μ=1.3778，Eq. 3 印作 γ 和 μ）和 PIDD2（含 Kd2=0.1036）。后三者非三增益整数阶 PID，未列入 pid_sets。2. Table 4 对比了 SPID 下的 PSO [14]、ACO [36]、MRFO [40]，但仅给出 tr、ts、OV 指标，未列出对比算法的 PID 增益，故 comparison_sets 为空；参考文献 [12] 引用了 Gozde & Taplamacioglu 2011，但对比表未列出。3. 正文未说明优化仿真时长与调节时间带宽（Fig. 3 及 Figs. 4–7 阶跃响应横轴为 0–2 s；Section 5.3 扰动测试至 t = 8 s）。Fig. 2a 仅以曲线展示 OF1 收敛过程，未给数值。Section 5.2 另报告了时间常数 ±25%、±50% 鲁棒性结果（Table 5）。"
+  },
+  {
+    "id": "W4286202979",
+    "fulltext_read": true,
+    "source_url": "https://ijpeds.iaescore.com/index.php/IJPEDS/article/download/21873/13924",
+    "plant": {
+      "Ka": 10,
+      "Ta": 0.1,
+      "Ke": 1,
+      "Te": 0.4,
+      "Kg": 1,
+      "Tg": 1,
+      "Ks": null,
+      "Ts": 0.01
+    },
+    "controller_form": "PID = kp + ki/s + s*kd (Eq. (9), p. 1763)",
+    "objective": "Section 3 (p. 1764) 列出 IAE = ∫_0^∞ e(t).dt (Eq. 10), ISE = ∫_0^∞ e^2(t).dt (Eq. 11), ITSE = ∫_0^∞ t.e^2(t).dt (Eq. 12)；Section 4 Conclusion (p. 1766) 明确写明: \"The CSA method is repeated based on maximum iterations to get the PID parameter value based on the integral of time multiplied squared error (ITSE).\"",
+    "error_signal": "Section 2.2 (p. 1763): \"The difference between the reference voltage (Vref) and the sensor voltage (Vs) forms the error voltage (Ve) [26].\" (Eqs. 10–12 写作 e(t)，未写显式 e(t) = ... 等式)",
+    "bounds": null,
+    "sim_time": null,
+    "settling_band": null,
+    "population_iterations_runs": null,
+    "pid_sets": [
+      {
+        "algorithm": "PID - CSA",
+        "Kp": 0.9265,
+        "Ki": 0.645,
+        "Kd": 0.2875,
+        "overshoot_percent": null,
+        "peak_value": 1.12,
+        "settling_time": 0.9,
+        "rise_time": 0.198,
+        "peak_time": 0.345,
+        "objective_value": null,
+        "table": "Tabel 1 & Tabel 2 (p. 1764)"
+      }
+    ],
+    "compares_with_gozde2011": true,
+    "comparison_sets": [
+      {
+        "label": "PID - WOA [10] (Tabel 2 标作 [9])",
+        "Kp": 0.7847,
+        "Ki": 0.9961,
+        "Kd": 0.3601
+      },
+      {
+        "label": "PID - GOA [9] (Tabel 2 标作 [8])",
+        "Kp": 1.3825,
+        "Ki": 1.4608,
+        "Kd": 0.5462
+      },
+      {
+        "label": "PID - PSO [29] (注：增益 1.7774/0.3827/0.3184 为 Gozde & Taplamacioglu 2011 PSO 增益，文中引用标为 [29] Gaing 2004；Tabel 2 指标: Rise Time=0.161, Maximum Overshoot=1.27, Settling Time=1, Peak Time=0.383)",
+        "Kp": 1.7774,
+        "Ki": 0.3827,
+        "Kd": 0.3184
+      },
+      {
+        "label": "PID - SCA [30]",
+        "Kp": 0.9826,
+        "Ki": 0.8337,
+        "Kd": 0.4982
+      }
+    ],
+    "notes": "1. 对象参数仅出现在 Fig. 2 (p. 1764) 框图中：放大器 10/(0.1s+1)、励磁机 1/(0.4s+1)、发电机 1/(s+1)、传感器 Ks/(0.01s+1)，其中传感器增益仅印作符号 Ks 未标数值，故 Ks 填 null。2. Tabel 2 (p. 1764) 的 \"Maximum Overshoot\" 列无单位，印出数值 1.07、1.2、1.27、1.168、1.12 对应 Fig. 4 阶跃响应峰值（pu），未换算为百分比，故录入 peak_value=1.12、overshoot_percent=null。3. Tabel 1 中 PID - PSO [29] 列出的增益 (P=1.7774, I=0.3827, D=0.3184) 与 Gozde & Taplamacioglu 2011 的 PSO 增益一致（但论文引用 [29] 为 Zwe-Lee Gaing 2004），其 Tabel 2 指标为 Rise Time=0.161, Maximum Overshoot=1.27, Settling Time=1, Peak Time=0.383。另 Tabel 1 与 Tabel 2 的文献编号不一致（WOA 分别为 [10]/[9]，GOA 分别为 [9]/[8]）。4. 全文未报告搜索上下界、仿真时长（Eqs. 10–12 上限印作 ∞，Fig. 4 横轴为 0–2 s）、调节时间带宽，以及 AVR 优化的种群数/迭代数/运行次数（Appendix Fig. 3 为基准函数收敛曲线，横轴 20 或 25 iterations）。Tables 3–6 (p. 1765) 另报告了 Te ±50% 与 Tg ±50% 工况结果。5. 正文 p. 1764 叙述的超调改善百分比与 Tabel 2 印出数字存在不一致。"
+  },
+  {
+    "id": "W4353048390",
+    "fulltext_read": false,
+    "source_url": null,
+    "plant": null,
+    "controller_form": null,
+    "objective": null,
+    "error_signal": null,
+    "bounds": null,
+    "sim_time": null,
+    "settling_band": null,
+    "population_iterations_runs": null,
+    "pid_sets": [],
+    "compares_with_gozde2011": null,
+    "comparison_sets": [],
+    "notes": "未能获取全文：DOI (https://doi.org/10.1016/j.dajour.2023.100205) 重定向至 ScienceDirect (https://www.sciencedirect.com/science/article/pii/S2772662223000450) 返回 Cloudflare HTTP 403；Elsevier Full-Text API 返回 AUTHENTICATION_ERROR (需 API key)；OpenAlex 所列的开放仓储副本 McMaster MacSphere (https://macsphere.mcmaster.ca/bitstreams/be237c90-aa34-4407-aacc-75113a3a0c90/download) 受 Anubis 反机器人工作量证明挑战拦截；EuropePMC 与 DOAJ 均未收录全文。"
+  },
+  {
+    "id": "W4392468475",
+    "fulltext_read": true,
+    "source_url": "https://www.frontiersin.org/journals/energy-research/articles/10.3389/fenrg.2024.1356978/pdf",
+    "plant": {
+      "Ka": 10,
+      "Ta": 0.1,
+      "Ke": 1,
+      "Te": 0.4,
+      "Kg": 1,
+      "Tg": 1,
+      "Ks": 1,
+      "Ts": 0.01
+    },
+    "controller_form": "Gc(s) = KP + KI/S + KD*s (Eq. (7), p. 5)",
+    "objective": "Integrated Square Error (ISE), Eq. (42) (p. 11): F(t) = ∫_0^t (Ve)^2 dt",
+    "error_signal": "Section 5 (p. 11): \"The objective function aims to reduce the error voltage (ΔVe), which is the difference between the reference voltage and the terminal voltage feedback (sensor voltage).\"",
+    "bounds": "Section 6.1 (p. 12): \"The PID controller comprises three design variables (Kp, Ki and Kd) with values ranging from 0 to 1.\"",
+    "sim_time": null,
+    "settling_band": "1% — Table 1 表头 (p. 9): \"Settling time (1%)\"; Section 6.2 (p. 16): \"reaches the desired value of terminal voltage with an error of ±1% (settling time)\"",
+    "population_iterations_runs": "Section 4.1.4 (p. 7): \"Population type (N) = 30.\" (EDO); Section 6 (p. 12): \"The maximum number of iterations in these optimization strategies is set to 100. The EDO and TS populations are set to 100 in all calculations, and ISE is used as an objective function.\"; Section 6.1.4 (p. 16) & Fig. 20 (p. 12): \"the TS-based optimization algorithm is run 10 times under random initial conditions\" (EDO 独立运行次数未说明)",
+    "pid_sets": [
+      {
+        "algorithm": "EDO-PID",
+        "Kp": 1,
+        "Ki": 0.3137,
+        "Kd": 0.1807,
+        "overshoot_percent": null,
+        "peak_value": 1.107,
+        "settling_time": 1.5,
+        "rise_time": 0.76,
+        "peak_time": null,
+        "objective_value": null,
+        "table": "Table 1 (p. 9)"
+      },
+      {
+        "algorithm": "TS-PID",
+        "Kp": 1,
+        "Ki": 0.2971,
+        "Kd": 0.1821,
+        "overshoot_percent": null,
+        "peak_value": 1.099,
+        "settling_time": 1.075,
+        "rise_time": 0.76,
+        "peak_time": null,
+        "objective_value": null,
+        "table": "Table 1 (p. 9)"
+      }
+    ],
+    "compares_with_gozde2011": false,
+    "comparison_sets": [
+      {
+        "label": "SFS (Çelik and Applications, 2018)",
+        "Kp": 1.2837,
+        "Ki": 1.3392,
+        "Kd": 0.7780
+      },
+      {
+        "label": "GOA (Hekimoğlu and Ekinci, 2018)",
+        "Kp": 1.3825,
+        "Ki": 1.4608,
+        "Kd": 0.5462
+      },
+      {
+        "label": "TLBO-PID (Mosaad et al., 2018)",
+        "Kp": 0.96854,
+        "Ki": 1,
+        "Kd": 0.89825
+      }
+    ],
+    "notes": "1. 正文与图表存在不一致：(a) Section 6 (p. 11) 写明 TE=0.4、TG=1，而 Fig. 12 (p. 8) 框图中励磁机标作 1/(1+s)、发电机标作 1/(1+0.4 s)（串联乘积相同，Eqs. 44–46 分母系数与标准对象一致）；(b) EDO 种群数在 Section 4.1.4 (p. 7) 写为 N=30，而在 Section 6 (p. 12) 写为 EDO and TS populations are set to 100；(c) Section 6 (p. 12) 提及与 SSA 对比，但 Table 1 未列出 SSA；(d) GOA 在 Table 1 标作 (Hekimoğlu and Ekinci, 2018)，在 Table 2/3/6 标作 (Ekinci et al., 2018)。2. Table 1 (p. 9) 的 \"Max overshoot\" 列无百分号，印出数值 1.107 (EDO-PID)、1.099 (TS-PID) 为阶跃响应峰值（pu，与 Fig. 13 一致），未换算为百分比，故录入 peak_value，overshoot_percent 填 null。另 Table 1 中 SFS 的 Kd 原样印作 0.7780。3. 调节时间带宽为 1%（非 2% 或 5%），见 Table 1 表头与 Section 6.2。4. Eq. (42) 未给出积分上限 t 的具体数值；Fig. 13 及 Figs. 21–24 仿真图横轴为 0–10 seconds。Fig. 20 仅以曲线展示 TS 10 次运行收敛过程，未给数值。5. Section 6.2 另报告了 TA、TE、TG、TS 各 ±50% 鲁棒性测试（Tables 4–5）和动态阶跃参考测试（Table 6）。PDF 首页标注 CORRECTED 29 December 2025。"
+  },
+  {
+    "id": "W7242390062",
+    "fulltext_read": true,
+    "source_url": "https://jurnalelectron.org/index.php/electronubb/article/download/587/104",
+    "plant": {
+      "Kd": 2.00,
+      "tau_m": 8.00,
+      "Ka": 50.00,
+      "tau_a": 0.02,
+      "Ke": 0.17,
+      "tau_e": 0.95,
+      "K1": 1.0753,
+      "K2": 1.2581,
+      "K3": 0.3071,
+      "K4": 1.7124,
+      "K5": -0.0476,
+      "K6": 0.4972,
+      "tau_3": 1.80,
+      "omega_o": 50
+    },
+    "controller_form": "Table 6 (p. 131): PID 印作 Kp + Ki/s + Kd (原文如此，缺微分项 s); PIDF 印作 Kp + Ki/s + Kd*s/(Tf*s + 1); 另评估 P (Kp)、I (Ki/s)、PI (Kp + Ki/s)、PD (Kp + Kd*s)、PDF (Kp + Kd*s/(Tf*s + 1))",
+    "objective": null,
+    "error_signal": null,
+    "bounds": null,
+    "sim_time": null,
+    "settling_band": null,
+    "population_iterations_runs": null,
+    "pid_sets": [],
+    "compares_with_gozde2011": false,
+    "comparison_sets": [],
+    "notes": "1. 本文并非标准四环节 AVR 对象：Fig. 2 (p. 127)、Table 1 (p. 128) 及 Eqs. (1)–(6) 采用含同步电机 Heffron–Phillips 模型的 5 阶系统，Eq. (5) 开环传递函数为 G(s)H(s) = (4.4650s^2 + 1.1160s + 33.3700) / (0.0200s^5 + 1.0200s^4 + 1.12500s^3 + 7.0570s^2 + 2.6690s + 0.2570)，且整定方法为 MATLAB PIDTune（非优化算法）。因非标准 AVR 对象，pid_sets 按要求填空数组。2. 供参考（非标准对象下 PIDTune 结果）：Table 7 (p. 131) PID 增益为 P=0.0150, I=0.0021, D=0.0263；Table 8 (p. 132) 指标为 Rise Time=7.84 s, Peak Time=16.38 s, Settling Time=25.04 s, Peak Value=1.06, Maximum Overshoot=6.32%；PIDF 为 P=0.0149, I=0.0020, D=0.0244, Tf=0.0438。3. Table 6 (p. 131) 中 PID 公式原样印作 Kp + Ki/s + Kd（漏写 s）；正文 p. 133 提及 Table 12 和 Table 13，但论文实际未印出这两个表；Section III.F 仅定性讨论其他文献，无对比增益表。"
+  }
+]

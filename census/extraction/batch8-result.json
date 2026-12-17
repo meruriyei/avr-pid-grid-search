@@ -1,0 +1,191 @@
+[
+  {
+    "id": "W4319839449",
+    "fulltext_read": true,
+    "source_url": "原文/census/03_2023_HHSA_HarrisHawks_SimulatedAnnealing_AVR_AdvControlAppl.pdf",
+    "plant": {
+      "Ka": 10,
+      "Ta": 0.1,
+      "Ke": 1,
+      "Te": 0.4,
+      "Kg": 1,
+      "Tg": 1,
+      "Ks": 1,
+      "Ts": 0.01
+    },
+    "controller_form": "C_{PID+DD}(s) = ΔU(s)/ΔV_e(s) = K_P + K_I/s + K_D*s + K_DD*s^2 (Eq. 16, Sec. 4, p. 10, main 4-gain PID+DD controller; Sec. 7 Eq. 26 p. 22 gives filtered form C_{PID+DD,filter}(s) = K_P + K_I/s + K_D*s/(T_D*s + 1) + K_DD*(s/(T_DD*s + 1))^2 with T_D = T_DD = 0.001 s for digital implementation; Sec. 6.8 pp. 21-22 also designs a standard 3-gain PID controller with K_P, K_I, K_D without printing a separate transfer function equation)",
+    "objective": "F(K) = (1 - e^{-β})(M_p + E_ss) + e^{-β}(T_s - T_r) (Eq. 18, Sec. 5.1, pp. 10-11, citing Gaing [70] and Izci & Ekinci [71]; weighting factor β = 1: 'β is a weighting factor usually set to 1.^72')",
+    "error_signal": null,
+    "bounds": "PID (Sec. 6.8, p. 22): 'The range of the controller parameters was taken as 0.01 ≤ K_P, K_I, K_D ≤ 2.0 in order for a fair comparison with the stated works.' PID+DD (Sec. 5.1, p. 11 & Fig. 7, p. 12): 'The limits of design variables for this study were chosen as 0.001 ≤ K_P ≤ 4, 0.001 ≤ K_I ≤ 4, 0.001 ≤ K_D ≤ 4, and 0.001 ≤ K_DD ≤ 4.^37'",
+    "sim_time": null,
+    "settling_band": "±5% band (Sec. 3 p. 9: '5.5744 s (for ±5% band of steady-state value)'; Sec. 5.1 p. 11: 'T_s is the settling time for a ±5% band'; Table 5 p. 14: 'Settling time (±5% band, s)'; Sec. 6.2 p. 15: 'settling time for ±5% tolerance'; Table 10 p. 20 & Table 13 p. 22: 'Settling time (s, ±5% band)')",
+    "population_iterations_runs": "Sec. 5.3 (p. 11): 'The population size, the maximum iteration number, cooling factor and initial temperature were chosen to be 50, 40, 0.982 and 0.1, respectively, in order to improve the stability performance of the AVR system. HHO and the proposed HHO-SA algorithms were run independently for 20 times.' Sec. 6.8 (p. 22, PID design): 'the proposed HHO-SA algorithm was run 20 times by minimizing F(K) objective function' (population size and max iterations not re-stated in Sec. 6.8)",
+    "pid_sets": [
+      {
+        "algorithm": "HHO-SA tuned PID (proposed)",
+        "Kp": 0.6265,
+        "Ki": 0.4426,
+        "Kd": 0.2347,
+        "overshoot_percent": 0.2736,
+        "peak_value": null,
+        "settling_time": 0.4045,
+        "rise_time": 0.2905,
+        "peak_time": null,
+        "objective_value": null,
+        "table": "Table 12 & Table 13 (p. 22)"
+      }
+    ],
+    "compares_with_gozde2011": false,
+    "comparison_sets": [
+      {
+        "label": "SCA tuned PID [66] (Hekimoglu 2019)",
+        "Kp": 0.9826,
+        "Ki": 0.8337,
+        "Kd": 0.4982
+      },
+      {
+        "label": "SFS tuned PID [18] (Celik 2018)",
+        "Kp": 1.2837,
+        "Ki": 1.3392,
+        "Kd": 0.778
+      },
+      {
+        "label": "LUS tuned PID [8] (Mohanty et al. 2014)",
+        "Kp": 0.5878,
+        "Ki": 0.4062,
+        "Kd": 0.1843
+      },
+      {
+        "label": "MOL tuned PID [24] (Panda et al. 2012)",
+        "Kp": 0.5857,
+        "Ki": 0.4189,
+        "Kd": 0.1772
+      },
+      {
+        "label": "SOS tuned PID [25] (Celik & Durgut 2018)",
+        "Kp": 0.5693,
+        "Ki": 0.4097,
+        "Kd": 0.175
+      }
+    ],
+    "notes": "Main contribution of this paper is a 4-gain PID+DD controller tuned by HHO (Kp=2.9969, Ki=1.7685, Kd=1.2243, Kdd=0.08698) and HHO-SA (Kp=3.7171, Ki=2.0192, Kd=1.4823, Kdd=0.10538) in Sec. 5-6.7 (Table 6, p. 15); those PID+DD sets are excluded from pid_sets. Only Sec. 6.8 (Table 12 & Table 13, p. 22) designs a 3-gain PID controller with HHO-SA, included in pid_sets. Table 6 (p. 15) also lists non-PID controllers CS tuned FOPID [14], PSO tuned PID+DD [4], and IWOA tuned PID+DD [37], which are excluded from comparison_sets. In comparison_sets, SFS tuned PID Kd is printed as 0.7780 and SOS tuned PID Kd as 0.1750. Objective F(K) uses steady-state error E_ss without an explicit algebraic formula for error_signal; Fig. 5 (p. 10) labels summing junction inputs +ΔV_ref(s) and -ΔV_s(s) producing error voltage ΔV_e(s). Optimization simulation duration is not explicitly stated in text (step response plots span 0-0.18 s in Fig. 10, 0-1 s in Figs. 12 and 15-18, 0-2 s in Fig. 19, 0-3 s in Fig. 20, 0-12 s in Fig. 4). Gozde & Taplamacioglu 2011 is cited in Ref. [6] (Sec. 1.1) but not included in any comparison table."
+  },
+  {
+    "id": "W4407787711",
+    "fulltext_read": true,
+    "source_url": "原文/census/08_2024_RKO_RedKite_AVR_GEC.pdf",
+    "plant": {
+      "Ka": 10,
+      "Ta": 0.1,
+      "Ke": 1,
+      "Te": 0.4,
+      "Kg": 1,
+      "Tg": 1,
+      "Ks": 1,
+      "Ts": 0.01
+    },
+    "controller_form": "G_c(s) = K_P + K_I/s + K_D*s + K_DD*s^2 (Eq. 13, Sec. VII, p. 226; 4-gain PIDD^2 controller with additional second-order derivative gain K_DD)",
+    "objective": "ZLG = (1 - e^{-ρ})(M_p + E_ss) + e^{-ρ}(T_s - T_r) (Eq. 14, Sec. VII, p. 226, Zwe-Lee Gaing [21] objective function; 'The value of ρ is chosen 1')",
+    "error_signal": null,
+    "bounds": "Sec. VIII (p. 226): 'find optimal values for the K_P, K_I, K_D, K_DD gains within predefined ranges typically between 0.001 and 4.' Algorithm 5 (p. 226): 'LB = [0.001,0.001,0.001,0.001], UB = [4,4,4,4]'",
+    "sim_time": null,
+    "settling_band": null,
+    "population_iterations_runs": "Sec. IX (p. 226): 'A population size of 40, maximum iterations of 50 were implemented for both LOROATS and ROA algorithms.' (number of independent runs not stated)",
+    "pid_sets": [],
+    "compares_with_gozde2011": false,
+    "comparison_sets": [],
+    "notes": "This paper exclusively studies a 4-gain PIDD^2 controller (with extra second-order derivative gain K_DD) tuned by LOROATS and ROA; no 3-gain PID results are designed or compared, so pid_sets and comparison_sets are empty. Table 1 (p. 227) lists PIDD^2 parameters for LOROATS-PIDD^2 (3.9792, 3.9129, 1.8852, 0.14204), ROA-PIDD^2 (3.9376, 3.0961, 1.7933, 0.13091), and literature PIDD^2 controllers mRUN-RM-PIDD^2 [11], SA-MRFO-PIDD^2 [17], IOWA-PIDD^2 [22] (printed as IOWA for IWOA), and ASO-PIDD^2 [23]. Objective ZLG (Eq. 14) uses E_ss (steady-state error) without an explicit formula for error_signal (Sec. VI p. 225 describes comparing sensor signal V_S against reference voltage V_ref to form error signal V_E). Neither optimization simulation time (Fig. 5 step response x-axis is 0-0.2 s; Fig. 2 open-loop x-axis is 0-12 s) nor settling time band (2% or 5%) nor number of independent runs is stated in the paper. Minor typos noted in source: Sec. IX refers to boxplot/convergence figures as Figures 1 and 2 instead of Figures 3 and 4; Table 3 caption repeats 'Transient response measurements' for frequency response metrics and prints ROA-PIDD^2 Phase Margin as 1748.2401."
+  },
+  {
+    "id": "W4393305156",
+    "fulltext_read": true,
+    "source_url": "原文/census/12_2024_SCO_SinhCoshOptimizer_AVR_ElecEng.pdf",
+    "plant": {
+      "Ka": 10,
+      "Ta": 0.1,
+      "Ke": 1,
+      "Te": 0.4,
+      "Kg": 1,
+      "Tg": 1,
+      "Ks": 1,
+      "Ts": 0.01
+    },
+    "controller_form": "C_{FOPIDD^2}(s) = K_p + K_i/s^λ + K_d*s^μ + K_dd*s^2 (Eq. 10, Sec. 5.1, p. 6009; 6-parameter fractional-order PID with double derivative controller, X = [K_p, K_i, K_d, K_dd, λ, μ]^T)",
+    "objective": "Modified version of ZLG objective function [59]: F(X) = (1 - δ)(OS/100 + E_ss) + δ(T_s - T_r) (Eq. 13, Sec. 5.2, p. 6009), with balancing coefficient δ = 0.75, subject to inequality constraints G_1(X) = OS - 1% ≤ 0, G_2(X) = T_r - 0.1 ≤ 0, and G_3(X) = T_s - 0.2 ≤ 0 handled via penalty functions",
+    "error_signal": null,
+    "bounds": "Sec. 5.2 (p. 6009): 'with variable ranges of 0.001 ≤ K_p, K_i, K_d, K_dd ≤ 4 and 0.5 ≤ λ, μ ≤ 1.5.'",
+    "sim_time": null,
+    "settling_band": null,
+    "population_iterations_runs": "Sec. 6.1 (p. 6010) & Fig. 7 caption: '30 runs of both SCHO and m-SCHO' ('30 independent runs'), 'For the assessments, 50 iterations and a population size of 30 have been used.'",
+    "pid_sets": [],
+    "compares_with_gozde2011": false,
+    "comparison_sets": [],
+    "notes": "This paper exclusively optimizes a 6-parameter FOPIDD^2 controller using m-SCHO and SCHO (Table 3, p. 6011: m-SCHO Kp=3.8635, Ki=3.8799, Kd=2.7697, Kdd=0.1881, λ=0.9654, μ=0.8946; SCHO Kp=3.9389, Ki=3.6657, Kd=2.8272, Kdd=0.1710, λ=0.9377, μ=0.8888), so pid_sets is empty. Table 6 (p. 6012) compares time-domain metrics (Tr, Ts, OS%) against MVO/FOPIDD^2 [29], OBASO/PIDD^2 [30], CS/FOPID [31], WOA/PIDA [32], SOS/RPID [33], and MOL/SPID [34], and Table 7 (p. 6013) compares against 19 other literature approaches [35-53], but neither table reports any controller gain values (Kp, Ki, Kd), so comparison_sets is empty. Plant parameters in Table 1 (p. 6008) use lowercase notation k_a, τ_a, k_e, τ_e, k_g, τ_g, k_s, τ_s. Objective F(X) (Eq. 13) uses E_ss (steady-state error) without printing an explicit error_signal formula. Neither optimization simulation time (step response plots span 0-1 s in Fig. 9, 1-5 s in Fig. 10, 0-2 s in Fig. 11, 0-14 s in Fig. 4) nor settling time band (2% or 5%) is stated in the paper."
+  },
+  {
+    "id": "W4406717599",
+    "fulltext_read": true,
+    "source_url": "原文/census/16_2025_ALO2_AntLion_AVR_EngResExpress.pdf",
+    "plant": {
+      "Ka": 0.4,
+      "Ta": 1.0,
+      "Ke": 1.0,
+      "Te": 0.4,
+      "Kg": 1.0,
+      "Tg": 1.0,
+      "Ks": 1.0,
+      "Ts": 0.01
+    },
+    "controller_form": "TF_PID = K_P + K_I/s + K_D*s (Eq. 3, Sec. 2, p. 4); time-domain form in Eq. (4) (p. 4): u(t) = K_P*e(t) + K_I*∫_0^t e(τ)dτ + K_D*(de(τ)/dτ)",
+    "objective": "ITAE = ∫_0^t t |V_r - V_t| dt (Eq. 10, Sec. 4, p. 6; Integral Time Absolute Error)",
+    "error_signal": "|V_r - V_t| in Eq. (10): ITAE = ∫_0^t t |V_r - V_t| dt (p. 6); Eq. (4) (p. 4) also states 'where the error signal = e(t) and the control signal = u(t)'",
+    "bounds": null,
+    "sim_time": null,
+    "settling_band": null,
+    "population_iterations_runs": "Sec. 4 (p. 6): 'Table 2 lists the optimal PID controller values for ITAE objective function based on the minimal fitness value over 20 runs.' (population size and maximum number of iterations not reported)",
+    "pid_sets": [
+      {
+        "algorithm": "ALO",
+        "Kp": 0.33856,
+        "Ki": 0.21424,
+        "Kd": 0.039368,
+        "overshoot_percent": 9.3569,
+        "peak_value": null,
+        "settling_time": 2.4568,
+        "rise_time": null,
+        "peak_time": null,
+        "objective_value": 0.37403,
+        "table": "Table 2 (p. 6) & Table 4 (p. 8)"
+      },
+      {
+        "algorithm": "BA",
+        "Kp": 0.99597,
+        "Ki": 1.2979,
+        "Kd": 0.12533,
+        "overshoot_percent": 44.0724,
+        "peak_value": null,
+        "settling_time": 2.8126,
+        "rise_time": null,
+        "peak_time": null,
+        "objective_value": 0.45416,
+        "table": "Table 2 (p. 6) & Table 4 (p. 8)"
+      },
+      {
+        "algorithm": "GWO",
+        "Kp": 0.4865,
+        "Ki": 0.27191,
+        "Kd": 0.046298,
+        "overshoot_percent": 18.2771,
+        "peak_value": null,
+        "settling_time": 2.5703,
+        "rise_time": null,
+        "peak_time": null,
+        "objective_value": 0.38289,
+        "table": "Table 2 (p. 6) & Table 4 (p. 8)"
+      }
+    ],
+    "compares_with_gozde2011": false,
+    "comparison_sets": [],
+    "notes": "Table-text inconsistencies and details: (1) Table 1 (p. 4) literally prints Amplifier T_Amp = 1.0 and K_A = 0.4 (copied verbatim in plant), which contradicts Table 1's own Limits column (10 ≤ K_A ≤ 40, 0.02 ≤ T_Amp ≤ 0.1) and contradicts Eq. (1) (p. 3: (0.1s+10)/(0.0004s^4+0.045s^3+0.555s^2+1.51s+11)) and Eq. (2) (p. 4: numerator 0.1K_d s^3+(0.1K_p+10K_d)s^2+(0.1K_i+10K_p)s+10K_i); Eqs. (1), (2), and (11) also print 0.045 instead of 0.0454, Eq. (2) prints (1.51s+10K_d)s^2, and Eq. (11) (p. 6) prints '0, 427536s^2' and denominator '0.0004s^5+0.045s^4+0.555s^3+2.7633s^2+10.9597s+12.979'. (2) Table 2 (p. 6) lists ITAE and PID gains for ALO (proposed) as well as BA and GWO with no citations (introduced as 'based on the minimal fitness value over 20 runs'), so all three are included in pid_sets; BBO also appears in Tables 3-5 without citation or PID gains listed. (3) Table 4 (p. 8) and Table 5 (p. 9) compare performance metrics with Gozde & Taplamacioglu 2011 [20] for DE [20] and ABC [20], but do NOT list their PID gains (nor PSO): Table 4 prints DE [20] Maximum overshoot = 32.85%, Setting time = 2.649 s; ABC [20] Maximum overshoot = 25.01%, Setting time = 3.094 s; Table 5 prints DE [20] Peak gain = 4.20 dB, Phase margin = 58.4 deg, Delay margin = 0.092 s, Bandwidth = 12.8 rad/s; ABC [20] Peak gain = 2.87 dB, Phase margin = 69.4 deg, Delay margin = 0.111 s, Bandwidth = 12.879 rad/s. (4) No numerical search bounds for Kp, Ki, Kd are reported (Sec. 4 p. 5 only qualitatively mentions providing a larger solution space initially and condensing it). (5) No numeric simulation duration or settling time band (2% or 5%) is stated in text or table headers (Eq. 10 integrates from 0 to t; step response plots Figs. 3, 6, 9-12 show time axis 0-10 s). (6) Table 4 header prints 'Setting time (s)' and ALO value prints '2. 4568'; Table 3 prints ALO conjugate poles as '1.528+2.522i' and '1.528–2.522i' (without minus sign) and GWO pole as '-101289'."
+  }
+]

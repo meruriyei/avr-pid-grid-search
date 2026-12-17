@@ -1,0 +1,210 @@
+[
+  {
+    "id": "W4361185793",
+    "fulltext_read": true,
+    "source_url": "原文/census/05_2023_PSO_Tuning_AVR_ISGTMiddleEast.pdf",
+    "plant": {
+      "Ka": 10,
+      "Ta": 0.1,
+      "Ke": 1,
+      "Te": 0.4,
+      "Kg": 1,
+      "Tg": 1,
+      "Ks": 1,
+      "Ts": 0.05
+    },
+    "controller_form": "PID = kp + k_i/s + k_d*s (Eq. 6, p. 3: PID = kp + k_i/s + k_d s; no derivative filter)",
+    "objective": "G(k) = ITAE + Mp (Eq. 7, p. 3), where (k) is [k_p, k_i, k_d], and ITAE = ∫_0^t t|V_ref - V_t| dt (Eq. 8, p. 3); no explicit weighting coefficients (both terms have weight 1)",
+    "error_signal": "V_ref - V_t (Eq. 8, p. 3: ITAE = ∫_0^t t|V_ref - V_t| dt, described as error between generator terminal voltages V_t(s) and reference voltage V_ref(s); block diagram Fig. 1 feedback error is V_e(s) = V_ref(s) - V_s(s))",
+    "bounds": "[0, 1] for kp, ki, kd (Section IV.C, p. 3: 'The optimization is subjected to constraints on the decision variables range. So, the maximum value is 1 for the three variables, and the minimum is 0.')",
+    "sim_time": null,
+    "settling_band": null,
+    "population_iterations_runs": "Population size, n = 10; Max iteration, k_max = 120 (TABLE I, p. 4; c1 = 1.2, c2 = 1.2, w_max = 0.9, w_min = 0.2); independent runs not reported",
+    "pid_sets": [],
+    "compares_with_gozde2011": false,
+    "comparison_sets": [],
+    "notes": "非标准AVR对象：传感器环节在文中记为 K_R/(1+sT_R)，取值 K_R=1、T_R=0.05 sec（Section III.D, p. 3 及 Fig. 7, p. 5），不同于标准对象的 Ts=0.01（作者在 p. 6 亦明确说明 'in [12] the time constant for the sensor was 0.01 sec and in this work 0.05 sec'）。因非标准对象，pid_sets 留空。文中在该非标准对象下得到的 PSO-PID 结果原样记录如下：k_opt = [k_p, k_i, k_d] = [0.39716, 0.27443, 0.12268]（p. 5 正文及 Section VI），在第76代收敛到最小目标函数值 0.0959（Section V.B, p. 4）；TABLE II（p. 5）指标：PSO-PID: Rise Time = 0.457 sec, Settling Time = 0.758 sec, Overshoot = 0% (1 p.u), Error steady state = 0；PID-Sadaat [3]（未印出增益）: Rise Time = 0.205 sec, Settling Time = 4.37 sec, Overshoot = 27.1% (1.27 p.u), Error steady state = 0；No-Controller [3]: Rise Time = 0.253 sec, Settling Time = 19.1 sec, Overshoot = 82.8% (1.66 p.u), Error steady state = 0.09。Fig. 9（p. 6）将 PSO-PID 与同目标函数下的 SA-PID、GA-PID 作了曲线对比，但未给出 SA-PID 和 GA-PID 的增益与数值指标。目标函数 Eq. (8) 中的仿真时长 t 未给出数值（Fig. 3 绘至 30 sec，Fig. 8 绘至 10 sec，Fig. 9 绘至 4 sec）。未报告调节时间带宽及独立运行次数。"
+  },
+  {
+    "id": "W4401414783",
+    "fulltext_read": true,
+    "source_url": "原文/census/09_2024_CEC_MetaheuristicOperatorTrends_PID_CEC.pdf",
+    "plant": {
+      "Ka": 10.0,
+      "Ta": 0.1,
+      "Ke": 1.0,
+      "Te": 0.4,
+      "Kg": 1.0,
+      "Tg": 1.0,
+      "Ks": 1.0,
+      "Ts": 0.01
+    },
+    "controller_form": "G_PID(s) = K_p + K_i s^-1 + K_d s (Section III, p. 3; no derivative filter)",
+    "objective": "F_obj = α × (M_p + E_ss) + (1 - α) × (T_s - t_r) + γ × ITAE (Eq. 6, p. 4), where ITAE = ∫_0^T τ|e(τ)|dτ (Eq. 5, p. 4), with α = 0.3 and γ = 0.1",
+    "error_signal": "e(τ) in Eq. (5) (no explicit algebraic formula printed; Section III, p. 3 states 'the error quantification stage compares the actual voltage (V_o) with the desired voltage (V_ref)' and the controller acts 'in response to the error signal, which compares the reference and the sensor's output'; Fig. 3 shows V_ref(s) - G_s(s)V_o(s))",
+    "bounds": "K_p in [0.01, 1.5], K_i in [0.01, 1.5], K_d in [0, 0.5] (Section IV, p. 3: 'Here, K_p ranges from 0.01 to 1.5, K_i spans from 0.01 to 1.5, and K_d varies between 0 and 0.5, corresponding to the parameters of the PID controller.')",
+    "sim_time": null,
+    "settling_band": null,
+    "population_iterations_runs": "Each MH used a population size of 15 individuals and a maximum of 20 iterations; maximum of 10 HH steps and 20 replicates per candidate MH (Section IV.B, pp. 4-5); HH procedure run 61 times (Section V, p. 5)",
+    "pid_sets": [
+      {
+        "algorithm": "MH_* (tailored MH_7: h_20 ◦ h_2 ◦ h_23)",
+        "Kp": 0.643,
+        "Ki": 0.438,
+        "Kd": 0.205,
+        "overshoot_percent": 1.96,
+        "peak_value": null,
+        "settling_time": 0.454,
+        "rise_time": 0.30,
+        "peak_time": null,
+        "objective_value": 0.111,
+        "table": "TABLE VI (p. 7); Best F_obj from TABLE V (p. 6)"
+      }
+    ],
+    "compares_with_gozde2011": true,
+    "comparison_sets": [
+      {
+        "label": "IKA [21] (Ekinci & Hekimoğlu 2019)",
+        "Kp": 1.128,
+        "Ki": 0.956,
+        "Kd": 0.567
+      },
+      {
+        "label": "TSA [22] (Köse 2020)",
+        "Kp": 1.042,
+        "Ki": 1.009,
+        "Kd": 0.599
+      },
+      {
+        "label": "PSO [38] (Gozde & Taplamacioglu 2011)",
+        "Kp": 1.777,
+        "Ki": 0.382,
+        "Kd": 0.318
+      },
+      {
+        "label": "DE [38] (Gozde & Taplamacioglu 2011)",
+        "Kp": 1.949,
+        "Ki": 0.443,
+        "Kd": 0.342
+      }
+    ],
+    "notes": "Table I (p. 3) 中时间常数记为 τ_a=0.1 s, τ_e=0.4 s, τ_g=1.0 s, τ_s=0.01 s。MH_* 在 TABLE VI (p. 7) 还报告了 E_ss = 7.84×10^-6 p.u.；正文 p. 7 将 MH_* 超调量写为 '1.9%'，与 TABLE VI 中的 '1.96' 略有差异。TABLE V (p. 6) 对最优组合 h_20, h_2, h_23 给出 Best F_obj = 0.111, Avg. ± St. Dev. = 0.148±0.085, IQR = 0.027, Perf. (7) = 0.1450（TABLE VI 本身未列出 F_obj 数值）。Eq. (5) 的积分上限 T 未说明数值（Fig. 2 横轴 0-8 s，Fig. 10 横轴 0-4 s）；Fig. 9 横轴迭代数显示至 40，而 Section IV.B 正文称每个 MH 最大 20 代。未报告调节时间带宽。对比表 TABLE VI 列出了 Gozde & Taplamacioglu 2011 [38] 中的 PSO 和 DE（未列 ABC），原样抄录如下：PSO [38]: Fobj.=ITSE, Mp=29.92%, Ts=3.399 s, Tr=0.163 s, Ess=8.10×10^-3 p.u., Kp=1.777, Ki=0.382, Kd=0.318；DE [38]: Fobj.=ITSE, Mp=32.74%, Ts=2.650 s, Tr=0.154 s, Ess=6.56×10^-3 p.u., Kp=1.949, Ki=0.443, Kd=0.342。"
+  },
+  {
+    "id": "W4401330114",
+    "fulltext_read": true,
+    "source_url": "原文/census/13_2024_NMS_NonMonopolizeSearch_AVR_ICSSE.pdf",
+    "plant": {
+      "Ka": 10,
+      "Ta": 0.1,
+      "Ke": 1,
+      "Te": 0.4,
+      "Kg": 1,
+      "Tg": 1,
+      "Ks": 1,
+      "Ts": 0.01
+    },
+    "controller_form": "C(s) = (K_p + K_i/s + K_d s) (Eq. 1, p. 2; no derivative filter)",
+    "objective": "FOD = (M_p + E_ss)(1 - e^(-β)) + (T_s - T_r)e^(-β) (Eq. 4, p. 3; function of demerit, FOD), where β is a coefficient weight and normally set to a value of 1.0 [11]",
+    "error_signal": "ΔX_e(t) computed based on the disparity between sensor output ΔX_s(t) and reference voltage ΔX_ref(t) (Section II, p. 2; Fig. 1 shows ΔX_e(t) = ΔX_ref(t) - ΔX_s(t)); FOD uses M_p, E_ss, T_s, T_r without an explicit formula for E_ss",
+    "bounds": "K_p, K_i, K_d ∈ [0.2, 2.0] (TABLE I, p. 2; Section IV, p. 3: 'the lower bound l_b = 0.2, the upper bound u_b = 2.0 and the initial values of PID control parameters K_p = 1, K_i = 1, K_d = 1.')",
+    "sim_time": "10 seconds (Section IV, p. 3: 'Furthermore, Δx_ref(t) is adopted based on a unit step function with a simulation time of 10 seconds, which has been adopted by many previous research works.')",
+    "settling_band": "5% (Section III, p. 3: 'Next, the setlling time is set when the output voltage enters 5% prior its final steady state value.')",
+    "population_iterations_runs": "Single-agent (1 agent); maximum iterations T = 500; total NFE = 500 (Section IV, p. 3: 'In the proposed NO-based method implementation, the maximum iterations are set as T = 500... only depends on one agent only for the searching process. In fact, the total NFE produced by the NO-based method is only 500'); independent runs not reported",
+    "pid_sets": [
+      {
+        "algorithm": "Proposed NO-PID",
+        "Kp": 0.6092,
+        "Ki": 0.4206,
+        "Kd": 0.2000,
+        "overshoot_percent": null,
+        "peak_value": 1.006,
+        "settling_time": 0.442,
+        "rise_time": 0.320,
+        "peak_time": null,
+        "objective_value": 0.049,
+        "table": "TABLE II (p. 4)"
+      }
+    ],
+    "compares_with_gozde2011": true,
+    "comparison_sets": [
+      {
+        "label": "BBO-PID [4] (Güvenç et al. 2016)",
+        "Kp": 1.2464,
+        "Ki": 0.5893,
+        "Kd": 0.4596
+      },
+      {
+        "label": "GOA-PID [5] (Hekimoğlu & Ekinci 2018)",
+        "Kp": 1.3825,
+        "Ki": 1.4608,
+        "Kd": 0.5462
+      },
+      {
+        "label": "IKA-PID [14] (Ekinci & Hekimoğlu 2019)",
+        "Kp": 1.0426,
+        "Ki": 1.0093,
+        "Kd": 0.5999
+      },
+      {
+        "label": "SFSA-PID [15] (Çelik 2018)",
+        "Kp": 1.2837,
+        "Ki": 1.3392,
+        "Kd": 0.7780
+      },
+      {
+        "label": "SCA-PID [16] (Hekimoğlu 2019)",
+        "Kp": 0.9826,
+        "Ki": 0.8337,
+        "Kd": 0.4982
+      },
+      {
+        "label": "ABC-PID [17] (Gozde & Taplamacioglu 2011)",
+        "Kp": 1.6524,
+        "Ki": 0.4083,
+        "Kd": 0.3654
+      }
+    ],
+    "notes": "TABLE II (p. 4) 的超调列标为 M_p (V)（单位为伏特，对应峰值电压而非百分比超调量），Proposed NO-PID 为 1.006（正文亦称 'maximum overshoot M_p = 1.006'），因此 overshoot_percent 填 null、peak_value 填 1.006。TABLE II 中 Proposed NO-PID 的 Kd 印为 0.2000，Tr 印为 0.320，NFE = 500，且第 77 代起 FOD 达到 0.049；Bode 图稳定裕度为幅值裕度 27.3 dB (32.4 rad/s)、相位裕度 68.4 deg (4.38 rad/s)。NO 算法参数 n_0 = 1，Eq. (3) 中的小常数 ε 未给出具体数值。对比表 TABLE II 列出了 Gozde & Taplamacioglu 2011 [17] 的 ABC-PID（未列 PSO、DE），原样抄录如下：ABC-PID [17]: Kp=1.6524, Ki=0.4083, Kd=0.3654, Ts=0.920 s, Tr=0.156 s, Mp=1.250 V, FOD=0.438, NFE=15000。"
+  },
+  {
+    "id": "W7222422834",
+    "fulltext_read": true,
+    "source_url": "原文/census/17_2026_ASO_AtomSearch_AVR_RESEM.pdf",
+    "plant": {
+      "Ka": 10,
+      "Ta": 0.1,
+      "Ke": 1.0,
+      "Te": 0.4,
+      "Kg": 1.0,
+      "Tg": 1.0,
+      "Ks": 1.0,
+      "Ts": 0.01
+    },
+    "controller_form": null,
+    "objective": "Integral of Time-weighted Absolute Error (ITAE): J_ITAE = ∫_0^(T_sim) t · |e(t)| dt (Eq. 18, p. 3)",
+    "error_signal": "e(t) = 1.0 - V_t(t) (Section III.C, p. 3: 'where e(t) = 1.0 − V_t(t) represents the instantaneous voltage tracking error over simulation horizon T_sim = 10.0 s.'; block diagram Fig. 1 shows ΔV_e = ΔV_ref - (K_S/(1+sT_S))ΔV_t)",
+    "bounds": null,
+    "sim_time": "10.0 s (Section III.C, p. 3: 'where e(t) = 1.0 − V_t(t) represents the instantaneous voltage tracking error over simulation horizon T_sim = 10.0 s.')",
+    "settling_band": null,
+    "population_iterations_runs": null,
+    "pid_sets": [
+      {
+        "algorithm": "Proposed (ASO-PID)",
+        "Kp": null,
+        "Ki": null,
+        "Kd": null,
+        "overshoot_percent": 1.7222,
+        "peak_value": null,
+        "settling_time": 0.4809,
+        "rise_time": null,
+        "peak_time": null,
+        "objective_value": null,
+        "table": "TABLE III (p. 5)"
+      }
+    ],
+    "compares_with_gozde2011": false,
+    "comparison_sets": [],
+    "notes": "全文正文及所有表格均未印出 PID 控制器传递函数公式，也未印出所提出的 ASO-PID 及任何对比算法（TSA [17]、IWOA [18]、ALO [19]、ARO [20]）的 PID 增益数值（Kp、Ki、Kd），因此 pid_sets 中 Kp/Ki/Kd 填 null，comparison_sets 为空数组。文中亦未给出增益搜索上下界、调节时间带宽、种群数 P、最大迭代数 T 及独立运行次数（仅在 Section III.B 给出 ASO 超参数 χ = 50.0, ω = 0.2）。TABLE III (p. 5) 对比算法的瞬态指标为：TSA [17] Overshoot=15.4763%, Settling Time=0.7582 s；IWOA [18] Overshoot=6.9108%, Settling Time=0.6469 s；ALO [19] Overshoot=9.4104%, Settling Time=3.0533 s；ARO [20] Overshoot=11.1214%, Settling Time=0.9252 s。TABLE IV (p. 5) 给出了频域指标（Proposed: PM=161.15 deg, DM=1.938 s, BW=6.885 rad/s）。无控制器 AVR 响应指标在 Section IV.A 正文（p. 3: rise time 0.259 s, peak 1.5 / 65.2% at t=0.76 s, settling time 6.93 s, steady-state 0.923）与 TABLE II（p. 4: Peak Overshoot 1.5066 pu, Peak Time 0.7522 s, Settling Time 6.9865 s, Rise Time 0.2607 s）存在不一致。注：Section I (p. 1) 提到的 '±5%' 是指发电机端电压运行限值，并非调节时间带宽。"
+  }
+]

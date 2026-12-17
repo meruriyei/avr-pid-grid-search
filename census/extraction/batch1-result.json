@@ -1,0 +1,347 @@
+[
+  {
+    "id": "W3137650503",
+    "fulltext_read": true,
+    "source_url": "https://zenodo.org/api/records/4569868/files/Chaotic-based%20particle%20swarm%20optimization%20algorithm%20for%20optimal%20PID%20tuning%20in%20automatic%20voltage%20regulator%20systems.pdf/content",
+    "plant": {
+      "Ka": 10,
+      "Ta": 0.1,
+      "Ke": 1,
+      "Te": 0.4,
+      "Kg": 1,
+      "Tg": 1,
+      "Ks": 1,
+      "Ts": 0.01
+    },
+    "controller_form": "U_c(t) = K_p ΔU_e(t) + K_i ∫_0^t ΔU_e(t) dt + K_d (dΔU_e(t))/dt (Eq. 6, p. 53); closed-loop transfer function Eq. (7) (p. 53) uses ideal PID (s^2·K_d + s·K_p + K_i)/s, i.e., K_p + K_i/s + K_d·s (no derivative filter)",
+    "objective": "Combined ITSE and ZLG (Eqs. 19–21, p. 54): ITSE = ∫_0^{t_sim} t·(ΔU_t(t))^2 dt; ZLG = (1 - e^{-β})·(M_p - e_ss) + e^{-β}·(t_s - t_r) with β ranging between [0.5 – 1.5] (specific value not stated); J = ITSE + α·ZLG with α ranging between [30 – 50] (specific value not stated; Fig. 2 p. 55 prints 'J(Kp, Ki and Kd) = α*ITSE+ZLG' and Table 2 column header prints 'ITSE+ZLG')",
+    "error_signal": "Eq. (6) text (p. 53): 'ΔU_e(s) is the error signal among reference ΔU_ref(s) and measured signal ΔU(s)'; Eqs. (16)–(19) text (p. 54): 'ΔU_t(t) is the difference between steady state value and its present terminal voltage'",
+    "bounds": "0.2 ≤ K_p ≤ 2; 0.2 ≤ K_i ≤ 2; 0.2 ≤ K_d ≤ 2 (Eq. 22, p. 54; also p. 53: 'where L_m and U_m represents the lower and upper bound having values [0.2 – 2] respectively', and Fig. 2, p. 55: '[0.2 0.2 0.2] -> Min, [2 2 2] -> Max')",
+    "sim_time": null,
+    "settling_band": null,
+    "population_iterations_runs": "Population size = 30, maximum iteration = 30 ('The population size and maximum iteration for the analysis were chosen as 30.', p. 54); independent runs: exact number not stated (Abstract p. 50 & Conclusions p. 57 state 'was run several times')",
+    "pid_sets": [
+      {
+        "algorithm": "CPSO-PID (Proposed)",
+        "Kp": 1.0535,
+        "Ki": 1.0112,
+        "Kd": 0.3752,
+        "overshoot_percent": 13.11,
+        "peak_value": null,
+        "settling_time": 0.564,
+        "rise_time": 0.1743,
+        "peak_time": 0.3732,
+        "objective_value": 0.6214,
+        "table": "Table 2 (p. 56)"
+      },
+      {
+        "algorithm": "PSO-PID",
+        "Kp": 1.3541,
+        "Ki": 0.9266,
+        "Kd": 0.4378,
+        "overshoot_percent": 18.82,
+        "peak_value": null,
+        "settling_time": 0.815,
+        "rise_time": 0.149,
+        "peak_time": 0.328,
+        "objective_value": 0.7250,
+        "table": "Table 2 (p. 56)"
+      }
+    ],
+    "compares_with_gozde2011": true,
+    "comparison_sets": [
+      {
+        "label": "IKA-PID (Table 2; Ref. [8] Ekinci & Hekimoglu 2019)",
+        "Kp": 1.0426,
+        "Ki": 1.0093,
+        "Kd": 0.599
+      },
+      {
+        "label": "BBO-PID (Table 2; Ref. [29] Guvenc et al. 2016)",
+        "Kp": 1.2464,
+        "Ki": 0.5893,
+        "Kd": 0.4596
+      },
+      {
+        "label": "LUS-PID (Table 2; Ref. [10] Mohanty et al. 2014)",
+        "Kp": 1.2012,
+        "Ki": 0.9096,
+        "Kd": 0.4593
+      },
+      {
+        "label": "ABC-PID (Table 2; Ref. [11]/[31] Gozde & Taplamacioglu 2011)",
+        "Kp": 1.6524,
+        "Ki": 0.4083,
+        "Kd": 0.3654
+      },
+      {
+        "label": "SSA-PID (Table 2; Ref. [12] Ekinci et al. 2018)",
+        "Kp": 1.3381,
+        "Ki": 1.1204,
+        "Kd": 0.6361
+      },
+      {
+        "label": "AEF-PID (Table 2; Ref. [13] Demiroren et al. 2019)",
+        "Kp": 1.1062,
+        "Ki": 0.9543,
+        "Kd": 0.5178
+      },
+      {
+        "label": "HHO-PID (Table 2; Ref. [14] Ekinci et al. 2019)",
+        "Kp": 1.0887,
+        "Ki": 0.9882,
+        "Kd": 0.5361
+      }
+    ],
+    "notes": "1) 原始全文链接 eie.khpi.edu.ua 返回 HTTP 403，实际读取 Zenodo 存档的期刊出版 PDF (record 4569868, pp. 50–59)。2) 对象参数在 Eqs. (1)–(4) 仅给范围，具体取值见 Fig. 2 (p. 55): Amplifier 10/(1+0.1s), Exciter 1/(1+0.4s), Generator 1/(1+s), Sensor 1/(1+0.01s)。3) 目标函数多处写法不一致：Eq. (20) 印为 ZLG = (1 - e^{-β})·(M_p - e_ss) + e^{-β}·(t_s - t_r)（e_ss 前为减号），Eq. (21) 印为 J = ITSE + α·ZLG，正文仅给范围 β∈[0.5–1.5]、α∈[30–50] 未给具体取值；Fig. 2 印为 J(Kp, Ki and Kd) = α*ITSE+ZLG；Table 2 分三列报告 ITSE、ZLG、ITSE+ZLG（CPSO-PID: ITSE=0.0078, ZLG=0.2299, ITSE+ZLG=0.6214；PSO-PID: ITSE=0.0072, ZLG=0.3668, ITSE+ZLG=0.7250）。4) PSO-PID 列入 pid_sets 是因 Fig. 3 (p. 55) 绘制了 PSO 与 CPSO 的收敛曲线（PSO 终值约 0.725，对应 Table 2 的 0.7250）；Table 2 算法名旁未标参考文献编号，引用系按正文与 Table 1 对应。5) Gozde & Taplamacioglu 2011 仅列了 ABC-PID（Table 2, p. 56）：Kp=1.6524, Ki=0.4083, Kd=0.3654, %Mp=25.01, ts=3.094 s, tr=0.156 s, tp=0.360 s, ITSE=0.0177, ZLG=1.2430, ITSE+ZLG=2.1295（未列其 PSO 和 DE）。6) 正文未给出 t_sim 数值（Fig. 4 横轴 0–2.5 s）及调节时间带宽。7) Eq. (23) (p. 55) 紧接 CPSO 增益后印出的闭环传函分子为 0.0599s^3+6.103s^2+10.53s+10.09、分母为 0.0004s^5+0.0454s^4+0.55s^3+7.509s^2+11.43s+10.09，与正文 CPSO 增益 1.0535/1.0112/0.3752 数值不一致。8) 另有 ±25%/±50% 时间常数鲁棒性分析见 Table 4 (p. 56)。"
+  },
+  {
+    "id": "W4213123014",
+    "fulltext_read": true,
+    "source_url": "https://mdpi-res.com/d_attachment/engproc/engproc-14-00021/article_deploy/engproc-14-00021.pdf",
+    "plant": {
+      "Ka": 10,
+      "Ta": 0.1,
+      "Ke": 1,
+      "Te": 0.4,
+      "Kg": 1,
+      "Tg": 1,
+      "Ks": 1,
+      "Ts": 0.01
+    },
+    "controller_form": "K_p + K_i/s + K_d s (Figure 3, p. 4; no derivative filter)",
+    "objective": "Integral time absolute error ITAE = ∫_0^T t|e(t)|dt (Eq. 2, p. 3)",
+    "error_signal": "e(t) in Eq. (2) (p. 3), explicit algebraic formula not printed in text; Figure 1(B) (p. 2) and Figure 3 (p. 4) show summing junction ΔV_e(s) = ΔV_ref(s) - ΔV_s(s), where text (p. 2) defines ΔVref(s), ΔVs(s), ΔVe(s), and ΔVt(s) as reference input voltage, sensor output voltage, error voltage, and generator terminal voltage",
+    "bounds": null,
+    "sim_time": null,
+    "settling_band": "2% (Table 2 header, p. 3: 'Settling Time 2% (s) Ts'; Table 3 header, p. 4: 'Ts + 2%')",
+    "population_iterations_runs": null,
+    "pid_sets": [
+      {
+        "algorithm": "PSO-ITAE",
+        "Kp": 0.7027,
+        "Ki": 0.5471,
+        "Kd": 0.37852,
+        "overshoot_percent": 1.718,
+        "peak_value": null,
+        "settling_time": 1.3466,
+        "rise_time": 0.1969,
+        "peak_time": null,
+        "objective_value": null,
+        "table": "Table 3 (p. 4)"
+      },
+      {
+        "algorithm": "CSO-ITAE",
+        "Kp": 0.6999,
+        "Ki": 0.54672,
+        "Kd": 0.37904,
+        "overshoot_percent": 1.7266,
+        "peak_value": null,
+        "settling_time": 1.3498,
+        "rise_time": 0.1967,
+        "peak_time": null,
+        "objective_value": null,
+        "table": "Table 3 (p. 4)"
+      },
+      {
+        "algorithm": "MFO-ITAE",
+        "Kp": 1.5643,
+        "Ki": 1.0713,
+        "Kd": 0.5132,
+        "overshoot_percent": 22.7511,
+        "peak_value": null,
+        "settling_time": 0.7518,
+        "rise_time": 0.1319,
+        "peak_time": null,
+        "objective_value": null,
+        "table": "Table 3 (p. 4)"
+      },
+      {
+        "algorithm": "WCO-ITAE",
+        "Kp": 1.4802,
+        "Ki": 1.0153,
+        "Kd": 0.4809,
+        "overshoot_percent": 21.2312,
+        "peak_value": null,
+        "settling_time": 0.7769,
+        "rise_time": 0.1386,
+        "peak_time": null,
+        "objective_value": null,
+        "table": "Table 3 (p. 4)"
+      },
+      {
+        "algorithm": "TLBO-ITAE",
+        "Kp": 1.2298,
+        "Ki": 1.8472,
+        "Kd": 0.3944,
+        "overshoot_percent": 16.3603,
+        "peak_value": null,
+        "settling_time": 0.8533,
+        "rise_time": 0.1623,
+        "peak_time": null,
+        "objective_value": null,
+        "table": "Table 3 (p. 4)"
+      },
+      {
+        "algorithm": "HCO-ITAE",
+        "Kp": 0.59,
+        "Ki": 0.42,
+        "Kd": 0.2,
+        "overshoot_percent": 0,
+        "peak_value": null,
+        "settling_time": 0.5131,
+        "rise_time": 0.3272,
+        "peak_time": null,
+        "objective_value": null,
+        "table": "Table 3 (p. 4)"
+      }
+    ],
+    "compares_with_gozde2011": false,
+    "comparison_sets": [],
+    "notes": "1) 原链接 www.mdpi.com/.../pdf 返回 HTTP 403，实际从 MDPI 官方 CDN mdpi-res.com 读取同一篇出版 PDF (Eng. Proc. 2022, 14, 21)。2) Table 1 (p. 2) 将传感器记作 KR=1、TR=0:01，且 TA=0:1、Te=0:4、TR=0:01 用冒号代替小数点；Figure 1(B) 与 Figure 3 传感器记为 Ks/(1+Ts*s) / Ks/(1+τs*s)；Eq. (1) 无控制器传函分母印为 0.0004s^4+0.0454s^3+0.555s^2+1.5s+11（印成 1.5s 而非 1.51s）。3) Table 3 (p. 4) 中 HCO-ITAE 增益原样印为 0.5900–0.4200–0.2000，上升时间列标题为 'Tr: 0.1→0.9'，调节时间列标题为 'Ts + 2%'。4) 文中未给出搜索上下界、ITAE 积分上限 T 的数值（Figure 4 步响应图横轴 0–2 s，Figure 2 无控制器横轴 0–12 s）及种群数/迭代数/运行次数，也无其他文献 PID 增益对比表。"
+  },
+  {
+    "id": "W4387675965",
+    "fulltext_read": true,
+    "source_url": "https://avesis.uludag.edu.tr/publication/details/f1a91210-9dd1-46ad-807a-1d3108dc748e/oai/document.pdf",
+    "plant": {
+      "Ka": 10,
+      "Ta": 0.1,
+      "Ke": 1,
+      "Te": 0.4,
+      "Kg": 1,
+      "Tg": 1,
+      "Ks": 1,
+      "Ts": 0.01
+    },
+    "controller_form": "C_FOPIDD2(s) = K_P + K_I/s^λ + K_D s^μ + K_D2 s^2 (Eq. 18, p. 5; 6 parameters: K_P, K_I, K_D, K_D2, λ, μ; fractional-order PID with double derivative, NOT a 3-gain integer-order PID)",
+    "objective": "ZLG-type objective function F(X) = (1 - e^{-φ})(OS/100 + E_ss) + e^{-φ}(T_s - T_r) (Eq. 21, p. 6; ref. [37] Gaing 2004), where φ is a balancing coefficient (numerical value of φ not stated in text); subject to constraints OS ≤ 1%, T_r ≤ 0.10 s, T_s ≤ 0.20 s, E_ss ≤ 10^{-4} pu, G_m ≥ 100 dB and P_m ≥ 60° (p. 6)",
+    "error_signal": null,
+    "bounds": "Table 3 (p. 7): K_P ∈ [0.001, 4], K_I ∈ [0.001, 4], K_D ∈ [0.001, 4], K_D2 ∈ [0.001, 4], λ ∈ [0.5, 1.5], μ ∈ [0.5, 1.5]",
+    "sim_time": null,
+    "settling_band": null,
+    "population_iterations_runs": "Population size = 30, iterations = 50, runs = 30 (p. 6: 'Fig. 6 provides the objective functions values obtained from 30 runs of the ARO and m-ARO algorithms... For the assessments, 50 iterations and a population size of 30 have been used.')",
+    "pid_sets": [],
+    "compares_with_gozde2011": false,
+    "comparison_sets": [],
+    "notes": "1) ScienceDirect DOI 链接受 Cloudflare 反爬限制，实际读取 Bursa Uludağ University AVESİS 开放仓储存档的期刊出版 PDF (e-Prime 6 (2023) 100325)。2) 本文作者优化和提出的控制器是 6 参数分数阶双微分 PID（FOPIDD2: K_P, K_I, K_D, K_D2, λ, μ），并非三增益整数阶 PID，因此 pid_sets 置空数组。原文 Table 3 (p. 7)、Table 4 (p. 8)、Table 2 (p. 7) 的 FOPIDD2 结果为：ARO (KP=2.6162, KI=2.6256, KD=3.0765, KD2=0.16940, λ=0.8447, μ=0.8266; OS=0.2106%, Tr=0.0340 s, Ts=0.0620 s, Ess=0, Best F=1.1643E-02)；m-ARO (KP=3.9125, KI=2.5641, KD=2.0802, KD2=0.15857, λ=1.0492, μ=0.9801; OS=0%, Tr=0.0330 s, Ts=0.0493 s, Ess=0, Best F=6.0018E-03)。3) 正文未给出 φ 取值、仿真时长（Fig. 9 横轴 0–8 s）、调节时间带宽，目标函数 Eq. (21) 不含误差积分项（Fig. 3/4 框图显示比较点为 +V_ref(s) 减传感器反馈）。4) 对比表 Table 7 (p. 10) 仅给出 6 种控制器的闭环传递函数（含 1 个 MOL-SPID [28]，未印出 Kp/Ki/Kd），Table 8 (p. 11) 仅给出 19 种控制器的 OS/Tr/Ts 未印出增益，且均未包含 Gozde & Taplamacioglu 2011。"
+  },
+  {
+    "id": "W4393238483",
+    "fulltext_read": false,
+    "source_url": null,
+    "plant": null,
+    "controller_form": null,
+    "objective": null,
+    "error_signal": null,
+    "bounds": null,
+    "sim_time": null,
+    "settling_band": null,
+    "population_iterations_runs": null,
+    "pid_sets": [],
+    "compares_with_gozde2011": null,
+    "comparison_sets": [],
+    "notes": "未能读到全文。DOI 链接 https://doi.org/10.1016/j.prime.2024.100523 跳转至 ScienceDirect (pii/S2772671124001050) 返回 HTTP 403 Cloudflare 反爬拦截；Elsevier 全文 API 需要 API Key；检索 OpenAlex、Unpaywall、OpenAIRE、DataCite、Semantic Scholar、Europe PMC、CORE 均无公开全文 PDF 镜像（仅可见摘要和元数据），故 fulltext_read 填 false，其余字段填 null / 空数组。"
+  },
+  {
+    "id": "W7124142408",
+    "fulltext_read": true,
+    "source_url": "https://mdpi-res.com/d_attachment/applsci/applsci-16-00856/article_deploy/applsci-16-00856.pdf",
+    "plant": {
+      "Ka": 10.0,
+      "Ta": 0.1,
+      "Ke": 1.0,
+      "Te": 0.4,
+      "Kg": 1.0,
+      "Tg": 1.0,
+      "Ks": 1.0,
+      "Ts": 0.01
+    },
+    "controller_form": "C_PID(s) = K_P + K_I/s + K_D s (Eq. 9, p. 6; Figure 5, p. 7; no derivative filter)",
+    "objective": "Hybrid objective function J = (γ × ITAE) + ZLG (Eq. 23, p. 10; also written 'μ × ITAE + ZLG' on p. 2 and 'μ.ITAE + ZLG' in Tables 8, 9, 12), with γ = 50 (p. 10: 'γ is set to 50 in this study [12,34]'), where ITAE = ∫_0^{t_sim} t|e(t)|dt (Eq. 21, p. 10) and ZLG = (1 - e^{-σ})(M_p + E_ss) + e^{-σ}(t_s - t_r) with σ = 1 (Eq. 22, p. 10: 'σ is expressed as weight coefficient and its value is assumed as 1')",
+    "error_signal": "Eq. (21) text (p. 10): 'e(t) is the difference between the terminal voltage of the synchronous generator and the reference voltage, i.e., the error.'; Figure 7 (p. 11) shows summing junction E(s) = V_ref(s) - V_s(s); Section 2 (p. 4): 'V_e represents the difference/error voltage resulting from the comparison between the rectified and filtered sensor measurement and the reference voltage level.'",
+    "bounds": "0.2 ≤ K_P ≤ 2.0, 0.2 ≤ K_I ≤ 2.0, 0.2 ≤ K_D ≤ 2.0 (Table 2, p. 11: 'Range of PID controller gain parameters', Lower Limit = 0.2, Upper Limit = 2.0 for K_P, K_I, K_D; Section 6, p. 11: 'lb = 0.2, ub = 2.0, dim = 3')",
+    "sim_time": "Optimization / nominal step t_sim: numerical value not stated in text (Fig. 9 x-axis 0–10 s, Fig. 10 & Fig. 13 x-axis 0–2 s); trajectory tracking scenario (Sec. 6.5, p. 19): 'In this scenario, the simulation period was determined as 10 s'; load disturbance scenario (Sec. 6.7, p. 22): 'during the 15 s simulation period'",
+    "settling_band": "±2% (Abstract p. 1: 'within the ±2% tolerance band'; Sec. 2 p. 5: 'between 0.98 and 1.02 p.u (±2% band)'; Sec. 6.4 p. 18 & Table 7 header: 't_s(s) ±2%'; Table 11 header: 't_s(s) ±2%')",
+    "population_iterations_runs": "N = 30, MaxFEs = 50 (defined on p. 8 as 'maximum number of iterations', Fig. 8 x-axis 0–50 iterations), 30 independent runs (Sec. 6, p. 11: 'N = 30, MaxFEs = 50, s = 20, C = 0.8 and l = 1.5. The proposed algorithm was run 30 independent times.')",
+    "pid_sets": [
+      {
+        "algorithm": "SFOA-based PID (proposed)",
+        "Kp": 0.5914,
+        "Ki": 0.4078,
+        "Kd": 0.1954,
+        "overshoot_percent": 0.023,
+        "peak_value": null,
+        "settling_time": 0.514,
+        "rise_time": 0.33,
+        "peak_time": 0.636,
+        "objective_value": 2.5288,
+        "table": "Table 4 (p. 13), Table 7 (p. 18), Table 8 (p. 19)"
+      }
+    ],
+    "compares_with_gozde2011": true,
+    "comparison_sets": [
+      {
+        "label": "ARO-based PID [30] (Gopi et al., 2024)",
+        "Kp": 1.0386,
+        "Ki": 0.6748,
+        "Kd": 0.3808
+      },
+      {
+        "label": "HS-DMOA-based PID [31] (Hesham et al., 2024)",
+        "Kp": 1.004,
+        "Ki": 0.3347,
+        "Kd": 0.2009
+      },
+      {
+        "label": "SA-WSO-based PID [32] (Ali, 2024)",
+        "Kp": 0.561,
+        "Ki": 0.444,
+        "Kd": 0.195
+      },
+      {
+        "label": "TSA-based PID [13] (Köse, 2020)",
+        "Kp": 1.1281,
+        "Ki": 0.9567,
+        "Kd": 0.5671
+      },
+      {
+        "label": "IKA-based PID [12] (Ekinci & Hekimoğlu, 2019)",
+        "Kp": 1.0426,
+        "Ki": 1.0093,
+        "Kd": 0.5999
+      },
+      {
+        "label": "WOA-based PID [11] (Mosaad et al., 2019)",
+        "Kp": 0.7847,
+        "Ki": 0.9961,
+        "Kd": 0.3061
+      },
+      {
+        "label": "GOA-based PID [10] (Hekimoğlu & Ekinci, 2018)",
+        "Kp": 1.3825,
+        "Ki": 1.4608,
+        "Kd": 0.5462
+      },
+      {
+        "label": "BBO-based PID [9] (Güvenç et al., 2016)",
+        "Kp": 1.2464,
+        "Ki": 0.5893,
+        "Kd": 0.4596
+      },
+      {
+        "label": "PSA-based PID [8] (Sahu et al., 2012)",
+        "Kp": 1.2771,
+        "Ki": 0.8471,
+        "Kd": 0.4775
+      },
+      {
+        "label": "ABC-based PID [7] (Gozde & Taplamacioglu, 2011)",
+        "Kp": 1.6524,
+        "Ki": 0.4083,
+        "Kd": 0.3654
+      }
+    ],
+    "notes": "1) 原链接 www.mdpi.com/.../pdf 返回 HTTP 403，实际从 MDPI 官方 CDN mdpi-res.com 读取同一篇出版 PDF (Appl. Sci. 2026, 16, 856)。2) Table 1 (pp. 4–5) 印为 10.00/0.10, 1.00/0.40, 1.00/1.00, 1.00/0.01。3) Table 2 (p. 11) 与 Sec. 6 声明 K_D 下界为 0.2，但所得最佳 K_D=0.1954 低于 0.2。4) SFOA-based PID 指标在表与正文多处有位数或数值差异：Table 7 (p. 18) 与 Table 11 (p. 21) 印为 MP(%)=0.023, tp=0.636 s, tr=0.330 s (0.1–0.9), ts=0.514 s (±2%), ESS=0.001 (Table 11 印 1.200E-03, Abstract 印 0.0012)；Abstract (p. 1)、Fig. 13 内嵌图 (p. 18)、Sec. 6.4 正文 (p. 18) 及 Sec. 7 结论 (p. 25) 印最大超调为 0.02307 / 0.02307%；峰值时间在 Table 7/Table 11/Abstract/Fig. 13 为 0.636 s，但在 Sec. 6.4 正文 (p. 18) 与 Sec. 7 结论 (p. 25) 印为 0.624 s；Table 8 (p. 19) 目标函数值为 ITAE=0.0489, ZLG=0.0826, μ.ITAE+ZLG=2.5288（Table 3 统计 30 次运行：Mean=2.5786, STD=0.0324, Minimum=2.5288, Maximum=2.6394）；Table 14 (p. 25) 鲁棒性表的 'Nominal Values' 行印为 Peak Value=1.0120 p.u, Tp=0.5800 s, Tr=0.2944 s, Ts=1.1338 s，与 Table 7 不一致；Fig. 13 内嵌图 MATLAB 标点可见 X=0.636, Y=1.00023。5) Table 4 末尾零原样印为 HS-DMOA: 1.0040, SA-WSO: 0.5610/0.4440/0.1950。6) Gozde & Taplamacioglu 2011 仅列了 ABC-based PID [7]（未列其 PSO 和 DE）：Table 4 (p. 14) Kp=1.6524, Ki=0.4083, Kd=0.3654；Table 7 (p. 18) MP(%)=25.035, tp=0.363 s, tr=0.156 s, ts=3.093 s, ESS=0.026；Table 8 (p. 19) ITAE=0.5265, ZLG=16.9080, μ.ITAE+ZLG=43.2326。7) Table 10–12 (pp. 21–22) 另对比了非三增益控制器 TLBO-PID-F [1]、HS-DMOA-PIDA [31]、WSO-based FOPID [32]。"
+  }
+]

@@ -1,0 +1,454 @@
+[
+  {
+    "id": "W4213123014",
+    "gains_recheck": [
+      {
+        "table": "Table 3. Optimized PID parameters and transient response analysis results. (p. 4)",
+        "row_name": "TLBO-ITAE",
+        "columns_raw": {
+          "Optimization Technique": "TLBO-ITAE",
+          "Controller Parameters Kp–Ki–Kd": "1.2298–1.8472–0.3944",
+          "Tr: 0.1→0.9": "0.1623",
+          "Ts + 2%": "0.8533",
+          "Mp (%)": "16.3603"
+        },
+        "Kp": 1.2298,
+        "Ki": 1.8472,
+        "Kd": 0.3944,
+        "peak_or_overshoot_raw": "16.3603",
+        "settling_time_raw": "0.8533",
+        "rise_time_raw": "0.1623",
+        "extraction_error": null
+      }
+    ],
+    "column_order": "Table 3 (p. 4) combines all three gains into a single column headed \"Controller Parameters Kp–Ki–Kd\", with values separated by en-dashes in the order Kp–Ki–Kd (e.g., \"1.2298–1.8472–0.3944\").",
+    "plant_as_simulated": "Table 1 \"Boundary values of the AVR system\" (p. 2), column \"Used Values in AVR System\": Amplifier KA = 10, TA = 0:1; Exciter Ke = 1, Te = 0:4; Generator Kg = 1, TG = 1; Sensor KR = 1, TR = 0:01 (colons printed in place of decimal points). Figure 1(B) (p. 2) and Figure 3 (p. 4) show standard feedback block diagram: forward path Amplifier Ka/(1+Ta s) [Fig. 3: K_A/(1+τ_A s)], Exciter Ke/(1+Te s) [K_E/(1+τ_E s)], Generator Kg/(1+Tg s) [K_G/(1+τ_G s)]; feedback path Sensor Ks/(1+Ts s) [K_s/(1+τ_s s)]. No saturation, limiter, extra block, or time delay is shown or mentioned. Eq. (1) (p. 2) prints the uncontrolled system transfer function as: G(s) = (0.1s + 10) / (0.0004s^4 + 0.0454s^3 + 0.555s^2 + 1.5s + 11) (denominator prints 1.5s rather than 1.51s).",
+    "controller_as_simulated": "Figure 3 \"AVR system with proposed OA-PID Controller\" (p. 4), block labeled \"PID Controller\": K_p + K_i/s + K_d s. No derivative filter N or alternative PID form is shown or mentioned anywhere in the text.",
+    "step_input": "Step amplitude and application time are not numerically stated in the text. Figure 4 \"Terminal voltage response curves of the AVR system with various optimization techniques\" (p. 4, title \"Closed-loop step responses of the used optimization techniques\") plots Amplitude (settling to 1) vs. Time(s) from 0 to 2, with curves starting from 0 at Time(s) = 0.",
+    "overshoot_definition": "Table 3 (p. 4) column header: \"Mp (%)\"; Table 2 (p. 3) column header: \"Overshoot Mp (%)\"; Abstract (p. 1): \"percentage overshoot Mp\". Unit is percent (%). Settling time column header in Table 3 is \"Ts + 2%\" (Table 2: \"Settling Time 2% (s) Ts\"); rise time header in Table 3 is \"Tr: 0.1→0.9\".",
+    "simulink_or_tf": "Not explicitly stated whether Simulink or transfer-function/script simulation was used. Verbatim related sentences: Section 1 (p. 1) \"Section 3 describes the implementation of the proposed optimizations techniques and provides comparison of the results of the numerical simulations.\"; Section 3 (p. 4) \"Table 3 shows the adjusted and optimal PID controller settings acquired by proposed optimization techniques and the transient response analysis results after the simulation procedure.\"",
+    "notes": "No extraction error on TLBO-ITAE: Table 3 (p. 4) literally prints \"1.2298–1.8472–0.3944\", Tr=0.1623, Ts=0.8533, Mp(%)=16.3603. For reference, the other rows in Table 3 are PSO-ITAE (0.7027–0.5471–0.37852; Tr=0.1969; Ts=1.3466; Mp=1.718), CSO-ITAE (0.6999–0.54672–0.37904; Tr=0.1967; Ts=1.3498; Mp=1.7266), MFO-ITAE (1.5643–1.0713–0.5132; Tr=0.1319; Ts=0.7518; Mp=22.7511), WCO-ITAE (1.4802–1.0153–0.4809; Tr=0.1386; Ts=0.7769; Mp=21.2312), and HCO-ITAE (0.5900–0.4200–0.2000; Tr=0.3272; Ts=0.5131; Mp=0). In Figure 4 (p. 4), the dark-blue curve labeled \"PSO-ITAE\" visibly peaks near 1.37 while Table 3 prints Mp (%)=1.718 for PSO-ITAE."
+  },
+  {
+    "id": "W4286202979",
+    "gains_recheck": [
+      {
+        "table": "Tabel 1 PID optimization value & Tabel 2 Transient Response of the AVR System (p. 1764)",
+        "row_name": "PID - CSA",
+        "columns_raw": {
+          "Tabel 1 Method": "PID - CSA",
+          "Tabel 1 P": "0.9265",
+          "Tabel 1 I": "0.645",
+          "Tabel 1 D": "0.2875",
+          "Tabel 2 Method": "PID - CSA",
+          "Tabel 2 Rise Time": "0.198",
+          "Tabel 2 Maximum Overshoot": "1.12",
+          "Tabel 2 Settling Time": "0.9",
+          "Tabel 2 Peak Time": "0.345"
+        },
+        "Kp": 0.9265,
+        "Ki": 0.645,
+        "Kd": 0.2875,
+        "peak_or_overshoot_raw": "1.12",
+        "settling_time_raw": "0.9",
+        "rise_time_raw": "0.198",
+        "peak_time_raw": "0.345",
+        "extraction_error": null
+      }
+    ],
+    "column_order": "Tabel 1 (p. 1764) header order: [\"Method\", \"P\", \"I\", \"D\"] (gains order: P, I, D).",
+    "plant_as_simulated": "Figure 1 \"The AVR system [27], [28]\" (p. 1763): forward path Amplifier K_a/(T_a s+1), Exciter K_e/(T_e s+1), Generator K_g/(T_g s+1); feedback path Sensor K_s/(T_s s+1). Figure 2 \"The AVR with PID-CSA\" (p. 1764): forward path Amplifier 10/(0.1s+1), Exciter 1/(0.4s+1), Generator 1/(s+1); feedback path Sensor K_s/(0.01s+1). The numerical value of K_s is NOT printed anywhere in the paper. No saturation, limiter, extra block, or time delay is shown in Figures 1–2 (Section 1 p. 1762 only mentions qualitatively that AVR is \"equipped with equipment such as tools used to limit the minimum or maximum amplifier that works automatically\").",
+    "controller_as_simulated": "Section 2.3 Eq. (9) (p. 1763): \"PID = k_p + k_i/s + s k_d\". Figure 2 (p. 1764) shows a block labeled \"PID Controller\". No derivative filter N is mentioned.",
+    "step_input": "Step amplitude and application time are not numerically stated in the text. Figure 4 \"Terminal voltage output graph of the AVR system for several algorithms\" (p. 1765, plot title \"Step Response\") plots Amplitude (settling to 1) vs. Time (second) from 0 to 2, starting from 0 at Time = 0.",
+    "overshoot_definition": "Tabel 2 (p. 1764) column header: \"Maximum Overshoot\" (no unit printed; same header in Tabel 3–6 on p. 1765). Printed values in Tabel 2 are 1.07 (WOA), 1.2 (GOA), 1.27 (PSO), 1.168 (SCA), and 1.12 (CSA), which match the peak Amplitude values (p.u.) plotted in Figure 4 (p. 1765). Settling time band is not stated in the paper.",
+    "simulink_or_tf": "Section 3 (p. 1764): \"CSA program code is written using Matlab/Simulink with an Intel i5 (2.2 GHz) processor and 8 GB Ram.\" and \"Initially, the AVR system was designed and set up. Simulations are run to obtain optimal parameter values using each method.\"",
+    "notes": "No extraction error: Tabel 1 and Tabel 2 (p. 1764) match verbatim. Note that K_s is left symbolic in Figure 2 (p. 1764) with no numerical value stated anywhere in the paper, and settling time tolerance band is not stated. Also note the text on p. 1764 reports percentage improvement numbers that do not match the arithmetic differences of Tabel 2, and Tabel 2 row \"PID - PSO [29]\" (gains P=1.7774, I=0.3827, D=0.3184 in Tabel 1) prints Rise Time=0.161, Maximum Overshoot=1.27, Settling Time=1, Peak Time=0.383."
+  },
+  {
+    "id": "W4392468475",
+    "gains_recheck": [
+      {
+        "table": "TABLE 1 Optimization techniques response using PID controller. (p. 9)",
+        "row_name": "EDO-PID",
+        "columns_raw": {
+          "Optimization (ISE)": "EDO-PID",
+          "Kp": "1",
+          "Ki": "0.3137",
+          "Kd": "0.1807",
+          "Max overshoot": "1.107",
+          "Rise time (sec)": "0.76",
+          "Settling time (1%)": "1.5"
+        },
+        "Kp": 1.0,
+        "Ki": 0.3137,
+        "Kd": 0.1807,
+        "peak_or_overshoot_raw": "1.107",
+        "settling_time_raw": "1.5",
+        "rise_time_raw": "0.76",
+        "extraction_error": null
+      },
+      {
+        "table": "TABLE 1 Optimization techniques response using PID controller. (p. 9)",
+        "row_name": "TS-PID",
+        "columns_raw": {
+          "Optimization (ISE)": "TS-PID",
+          "Kp": "1",
+          "Ki": "0.2971",
+          "Kd": "0.1821",
+          "Max overshoot": "1.099",
+          "Rise time (sec)": "0.76",
+          "Settling time (1%)": "1.075"
+        },
+        "Kp": 1.0,
+        "Ki": 0.2971,
+        "Kd": 0.1821,
+        "peak_or_overshoot_raw": "1.099",
+        "settling_time_raw": "1.075",
+        "rise_time_raw": "0.76",
+        "extraction_error": null
+      }
+    ],
+    "column_order": "TABLE 1 (p. 9) header order: [\"Optimization (ISE)\", \"Kp\", \"Ki\", \"Kd\", \"Max overshoot\", \"Rise time (sec)\", \"Settling time (1%)\"] (gains order: Kp, Ki, Kd).",
+    "plant_as_simulated": "Section 6 (p. 11): \"The AVR system’s main component parameters are KA = 10, KE = 1, KG = 1, KS = 1, TA = 0.1, TE = 0.4, TG = 1, and TS = 0.01 (Gaing, 2004).\" Section 2 (p. 4): \"these components neglect saturation and nonlinearity.\" FIGURE 12 \"The AVR system model with specific component parameters\" (p. 8) shows Amplifier 10/(1+0.1 S), Exciter 1/(1+S), Generator 1/(1+0.4 S) in series and Sensor 1/(1+0.01 S) in negative feedback (note Exciter and Generator time constants are swapped in Fig. 12 compared to text p. 11, with identical series product). Section 6.1 (p. 13) prints Eqs. (43)–(46): Eq. (43) ΔVt(s)/ΔVref(s) = ((s^2 Kd + s Kp + Ki)(KA KE KG KS)(1+s Ts)) / (s(1+sTa)(1+sTe)(1+sTg)(1+sTs) + (KA KE KG KS)(s^2 Kd + s Kp + Ki)); Eq. (44) G(s)H(s) = (0.01 Kd s^3 + (0.1 Kp + 10 Kd) s^2 + (0.1 Ki + 10 Kp) s + 10 Ki) / (0.0004 s^5 + 0.0454 s^4 + 0.555 s^3 + (1.51 + 10 Kd) s^2 + (1 + 10 Kp) s + 10 ki) [note 0.01 Kd typo for 0.1 Kd]; Eq. (45) (EDO): G(s)H(s) = (0.01807 s^3 + 1.907 s^2 + 10.03 s + 3.137) / (0.0004 s^5 + 0.0454 s^4 + 0.555 s^3 + 3.317 s^2 + 11 s + 3.137); Eq. (46) (TS): G(s)H(s) = (0.01821 s^3 + 1.921 s^2 + 10.03 s + 2.971) / (0.0004 s^5 + 0.0454 s^4 + 0.555 s^3 + 3.331 s^2 + 11 s + 2.971). No saturation, limiter, extra block, or delay is shown.",
+    "controller_as_simulated": "Section 3 Eq. (7) (p. 5): \"Gc(s) = KP + KI/S + KD s\". FIGURE 3 (p. 3), FIGURE 11 (p. 7), and FIGURE 12 (p. 8) show a single PID block containing \"K_P + K_I/S + K_D S\". No derivative filter N is mentioned.",
+    "step_input": "Section 6.1.1 (p. 13): \"The AVR model in Figure 12 is utilized, with a step voltage of one P.U.\" Application time is not stated in the text; FIGURE 12 (p. 8) shows a Simulink Step block. In FIGURE 13 (p. 9, left panel 0–10 s and zoomed right panel 0–3 s), the EDO and TS curves visibly remain at 0 slightly past t = 0 before rising, cross 0.85 around t ≈ 0.5 s, and peak near t ≈ 0.75 s.",
+    "overshoot_definition": "TABLE 1 (p. 9) column header: \"Max overshoot\" (no unit printed; values 1.107, 1.099, 1.226, 1.205, 1.221 are peak terminal voltage in p.u., matching FIGURE 13 p. 9 and TABLE 6 p. 16 column \"1 P.U. Step reference\"). Settling time header explicitly specifies 1% band: \"Settling time (1%)\" (Section 6.2 p. 16: \"reaches the desired value of terminal voltage with an error of ±1% (settling time)\").",
+    "simulink_or_tf": "Section 6 (p. 11–12): \"Using MATLAB R2021a, 64-bit/SIMULINK runs on a machine with an Intel Core i5 eighth Gen. processor running at 1.8 GHz and 8 GB of RAM. The AVR system mentioned above has been implemented.\" and \"The following case studies are performed on an AVR system model using MATLAB/SIMULINK:\". Section 6.1.2 (p. 15) additionally states: \"The EDO, TS, and root locus diagrams are derived from Equations 45, 46.\"",
+    "notes": "No extraction error: TABLE 1 (p. 9) matches verbatim. Notable details from the text/figures: (1) Settling time band is explicitly 1% (\"Settling time (1%)\"), not 2%. (2) In FIGURE 13 (p. 9), EDO and TS curves visibly lag behind SFS/GOA/TLBO and peak near t ≈ 0.75 s with Rise time (sec) = 0.76 printed in TABLE 1. (3) TABLE 2 (p. 10) lists closed-loop poles for EDO-PID (-100, -2.88+5.25i, -2.88+5.25i [sign typo], -6.95, -0.313) and TS-PID (-100, -2.91+5.28i, -2.91-5.28i, -6.9, -0.295)."
+  },
+  {
+    "id": "W4404128639",
+    "gains_recheck": [
+      {
+        "table": "Table 3. Optimization techniques response using PID controller. (p. 14); repeated in Table 6. Optimization techniques time indices response using PID controller. (p. 18)",
+        "row_name": "HS-DMOA-PID (Table 3); HS-DMOA-PID [6] (Table 6)",
+        "columns_raw": {
+          "Optimization method": "HS-DMOA-PID",
+          "Kp": "1.0040",
+          "Ki": "0.3347",
+          "Kd": "0.2009",
+          "Maximum overshoot": "1.08",
+          "Rise time (sec.)": "0.3",
+          "Settling time (sec.)": "1.1"
+        },
+        "Kp": 1.004,
+        "Ki": 0.3347,
+        "Kd": 0.2009,
+        "peak_or_overshoot_raw": "1.08",
+        "settling_time_raw": "1.1",
+        "rise_time_raw": "0.3",
+        "extraction_error": null
+      }
+    ],
+    "column_order": "Table 3 (p. 14) header order: [\"Optimization method\", \"Kp\", \"Ki\", \"Kd\", \"Maximum overshoot\", \"Rise time (sec.)\", \"Settling time (sec.)\"] (gains order: Kp, Ki, Kd). In Table 6 (p. 18, comparing with PIDA), header order is [\"Optimization method\", \"Ka\", \"Kd\", \"Kp\", \"Ki\", \"α\", \"β\", \"Maximum overshoot\", \"Rise time (sec.)\", \"Settling time (sec.)\"], with HS-DMOA-PID values N/A, Kd=0.2009, Kp=1.0040, Ki=0.3347, N/A, N/A, 1.08, 0.3, 1.1.",
+    "plant_as_simulated": "Table 2 \"Conventional and used time constants and gains of elements\" (p. 5), column \"Used value\": Amplifier Ka = 10, τa = 0.1 (sec); Field exciter Ke = 1, τe = 0.4 (sec); AC generator Kg = 1, τg = 1 (sec); Terminal voltage sensor Kv = 1, τv = 0.01 (sec). Fig. 2 (p. 5) shows Amplifier Ka/(1+sTa), Exciter Ke/(1+sTe), Generator Kg/(1+sTg), and feedback Sensor Ks/(1+sTs). Fig. 1(b) (p. 4) \"Employed Simulink-based model for AVR system with a PID controller\" shows Amplifier (num(s)/den(s)), Exciter (num(s)/den(s)), Generator (1/(s+1)), and feedback Sensor (num(s)/den(s)). Eq. (6) (p. 5) prints: Y(s) = [h(k_d s^2 + k_p s + k_i)(α_4 s + 1)] / [h(k_d s^2 + k_p s + k_i) + s(α_1 s + 1)(α_2 s + 1)(α_3 s + 1)(α_4 s + 1)] X(s). No saturation, limiter, extra block, or time delay is shown.",
+    "controller_as_simulated": "Eq. (4) (p. 5): \"Y(s) = (k_p + k_i/s + k_d s) X(s)\"; Eq. (5) (p. 5): \"y(t) = (k_p + K_i D_t^{-1} + k_d D_t) x(t)\"; Fig. 2 (p. 5): \"K_i/s + s K_d + K_p\". Fig. 1(b) (p. 4) Simulink diagram implements PID as three parallel branches from the error summing junction into a 3-input sum: (1) Simulink Derivative block (Δu/Δt) followed by gain Kd, (2) gain Kp, and (3) Integrator (1/s) followed by gain Ki (plus a fourth branch from error to a To Workspace block labeled \"df\"). No derivative filter N is shown or mentioned. (The paper separately studies a PIDA controller in Eqs. (9)–(12) and Table 6.)",
+    "step_input": "Results, \"PID time response analysis\" (p. 11): \"The AVR is applied with a step response of one Per Unit (p.u.).\" (Also Discussion, p. 18: \"The AVR model is utilized with a step response of one Per Unit (p.u.).\") Application time is not stated in text; Fig. 1(b) (p. 4) shows a Simulink Step block, and Fig. 6 (p. 13) plots Terminal Voltage (p.u.) vs. Time (seconds) from 0 to 10 starting from 0 at Time = 0.",
+    "overshoot_definition": "Table 3 (p. 14) and Table 6 (p. 18) column header: \"Maximum overshoot\" (no unit printed; values 1.08, 1.3, 1.28, 1.11, 1.14 are peak terminal voltage in p.u., consistent with Fig. 6 p. 13 and Table 11 p. 24 column header \"Maximum overshoot (p.u.)\"). Settling time band is not stated in the paper.",
+    "simulink_or_tf": "Fig. 1(b) caption (p. 4): \"(b) Employed Simulink-based model for AVR system with a PID controller.\" Also p. 11 (\"PID root locus\"): \"The root locus diagrams of HS-DMOA on the AVR system with a PID controller are shown in Fig. 8 below. They are obtained for the transfer functions Eq. (6).\"",
+    "notes": "No extraction error: Table 3 (p. 14) and Table 6 (p. 18) both print Kp=1.0040, Ki=0.3347, Kd=0.2009, Maximum overshoot=1.08, Rise time=0.3, Settling time=1.1. Note that in Fig. 6 (p. 13) and Table 3 (p. 14), all compared literature PID controllers also display unusually slow responses (e.g., HSA-PID tr=1.03, ts=8.1; LUS-PID tr=0.95, ts=7.6; TLBO-PID tr=0.94, ts=7.5; SMA-PID tr=0.57, ts=4.1; RSA-PID tr=0.55, ts=3.8; L-RSANM-PID tr=0.56, ts=4.1). Also note Table 4 (p. 16) prints non-conjugate poles for HS-DMOA-PID (-100, -3.96+4.80i, -2.91-5.28i, -2.52+0.32i, -0.295)."
+  },
+  {
+    "id": "W4309289603",
+    "gains_recheck": [
+      {
+        "table": "Table 2. Optimal values of the parameters determined using the SA–GTO algorithm proposed. & Table 3. The transient response metrics. (p. 12)",
+        "row_name": "Ideal PID (Table 2 row / Table 3 column)",
+        "columns_raw": {
+          "Table 2 Regulator": "Ideal PID",
+          "Table 2 Kp": "1.263847093",
+          "Table 2 Ki": "1.400111255",
+          "Table 2 Kd": "0.4484544985",
+          "Table 2 Kd2": "–",
+          "Table 2 N": "–",
+          "Table 3 tr1 (Ideal PID)": "0.148593626855451",
+          "Table 3 ts1 (Ideal PID)": "1.262884640998164",
+          "Table 3 Mp1 (Ideal PID)": "1.754445571697461",
+          "Table 3 ts2 (Ideal PID)": "1.882946431460990",
+          "Table 3 Mp2 (Ideal PID)": "5.387282031380347"
+        },
+        "Kp": 1.263847093,
+        "Ki": 1.400111255,
+        "Kd": 0.4484544985,
+        "peak_or_overshoot_raw": "Mp1 = 1.754445571697461 (for 0.95 -> 1.05 p.u. reference step); Mp2 = 5.387282031380347 (for 0.5 p.u. excitation voltage step)",
+        "settling_time_raw": "ts1 = 1.262884640998164; ts2 = 1.882946431460990",
+        "rise_time_raw": "tr1 = 0.148593626855451",
+        "extraction_error": null
+      }
+    ],
+    "column_order": "Table 2 (p. 12) header order: [\"Regulator\", \"Kp\", \"Ki\", \"Kd\", \"Kd2\", \"N\"] (gains order: Kp, Ki, Kd).",
+    "plant_as_simulated": "Section 2, Figure 4 (p. 5) & Eqs. (1)–(3) (pp. 5–6): DISO (double-input single-output) AVR model with inputs V_ref (generator reference voltage) and V_fa (additional field voltage summed between Exciter and Generator): W_A = K_A/(1+s T_A), W_E = K_E/(1+s T_E), W_G = K_G/(1+s T_G), W_S = K_S/(1+s T_S), and V_t(s) = W_tr · V_ref(s) + W_tf · V_fa(s), where W_tr = (W_G W_E W_A · REG)/(1 + W_G W_S W_E W_A · REG) and W_tf = W_G/(1 + W_G W_S W_E W_A · REG). The nominal numerical values of K_A, T_A, K_E, T_E, K_G, T_G, K_S, T_S are NEVER printed anywhere in the paper. Section 5 (Tables 2–3) has no excitation voltage limitation (Section 6 adds V_exc < V_exc_max only for PIDD2). No saturation block or time delay is shown in Figure 4.",
+    "controller_as_simulated": "Figure 2 \"Types of regulators in AVR loops\" (p. 3): Ideal PID controller: \"C(s) = K_p + K_i/s + K_d s\" (no derivative filter N; used for the Ideal PID row in Tables 2–3). Paper also evaluates Real PID controller: \"C(s) = K_p + K_i/s + K_d (N / (1 + N/s))\" (Table 2 p. 12 gives Kp=1.120196097, Ki=1.200245817, Kd=0.4066544346, N=895.0548956) and PIDD2 controller: \"C(s) = K_p + K_i/s + K_{d1} s + K_{d2} s^2\" (Table 2 p. 12).",
+    "step_input": "NOT a 0 to 1 p.u. step! Section 4.1 (p. 8): \"including the generator voltage response analysis when the voltage’s reference value is changed within the limits of the allowed values (from 0.95 to 1.05 p.u).\" Section 5 (p. 12): \"Index 1 refers to the transient process caused by the change of the generator reference voltage value, and index 2 refers to the transient process caused by the step change in the excitation voltage.\" and \"In all investigations, it was assumed that the step change of the excitation voltage is 0.5 p.u.\" Figure 6 (p. 12, x-axis Time (s) from 8 to 26) shows the reference step from 0.95 to 1.05 p.u. occurring at t = 10 s and the 0.5 p.u. excitation disturbance occurring at t = 15 s.",
+    "overshoot_definition": "Table 3 (p. 12) row labels: \"Mp1\" and \"Mp2\" (no unit symbol printed in Table 3, Table 4, or Table 6). Section 5 (p. 12) refers to \"overshoot\" and Section 4.1 Eq. (5) (p. 9) denotes it as OS1 and OS2. In Figure 6 (p. 12, y-axis \"Generator voltage [pu]\"), the Ideal PID curve steps from 0.95 to 1.05 pu and peaks near 1.068 pu (corresponding to Mp1 = 1.754445571697461), then peaks near 1.106 pu on the 0.5 p.u. disturbance (corresponding to Mp2 = 5.387282031380347). Settling time band is not stated.",
+    "simulink_or_tf": "Paper does not explicitly state whether Simulink or a MATLAB transfer-function/script implementation was used. Section 2 (pp. 5–6) derives explicit Laplace transfer functions Eqs. (1)–(4), and Section 5 (p. 12) refers only to \"Simulation Results\".",
+    "notes": "No row/column extraction error in the raw numbers from Tables 2–3 (p. 12): every digit of Kp, Ki, Kd, tr1, ts1, Mp1 matches verbatim. However, the paper explicitly does NOT simulate a 0→1 p.u. step: it simulates a 0.95→1.05 p.u. step at t = 10 s (amplitude 0.1 p.u., final value 1.05 p.u.) plus a 0.5 p.u. excitation step at t = 15 s, and nominal plant parameter values are never printed in the paper."
+  },
+  {
+    "id": "W4400812627",
+    "gains_recheck": [
+      {
+        "table": "Table 4. PID controller parameters (p. 3076) & Table 5. Results for different controllers: transient response (p. 3077)",
+        "row_name": "PSO-GWO-PID (proposed)",
+        "columns_raw": {
+          "Table 4 Controller": "PSO-GWO-PID (proposed)",
+          "Table 4 KP": "1.1035",
+          "Table 4 KI": "0.9122",
+          "Table 4 KD": "0.4378",
+          "Table 5 Controllers": "PSO-GWO-PID (proposed)",
+          "Table 5 Mp%": "15.3719 (peak=1.1621)",
+          "Table 5 ts": "0.8043",
+          "Table 5 tr": "0.1358",
+          "Table 5 tp": "0.3017",
+          "Table 5 ITAE": "0.0383"
+        },
+        "Kp": 1.1035,
+        "Ki": 0.9122,
+        "Kd": 0.4378,
+        "peak_or_overshoot_raw": "15.3719 (peak=1.1621)",
+        "settling_time_raw": "0.8043",
+        "rise_time_raw": "0.1358",
+        "peak_time_raw": "0.3017",
+        "extraction_error": null
+      }
+    ],
+    "column_order": "Table 4 (p. 3076) header order: [\"Controller\", \"KP\", \"KI\", \"KD\"] (gains order: KP, KI, KD).",
+    "plant_as_simulated": "Section 2.1 Eqs. (1)–(4) (p. 3072): Ga(s) = Ka/(1+sTa), Ge(s) = Ke/(1+sTe), Gg(s) = Kg/(1+sTg), Gs(s) = Ks/(1+sTs). Eq. (7) (p. 3074): G_AVR(s) = Vt(s)/Vref(s) = (G_PID(s) Ge(s) Ga(s) Gg(s)) / (1 + G_PID(s) Ga(s) Ge(s) Gg(s) Gs(s)). Table 1 \"Constants of the AVR system\" (p. 3073), \"Values\": Ka = 10, Ta = 0.1, Ke = 1, Te = 0.4 (range printed as 0.5 <= Te <= 1), Kg = 1, Tg = 1, Ks = 1, Ts = 0.01. Figure 4 (p. 3074) shows standard closed-loop feedback with no saturation, limiter, extra block, or time delay. (Section 4.2 Figure 7 adds ±10% load disturbances at 4 s and 6 s only for the separate disturbance rejection test.)",
+    "controller_as_simulated": "Section 2.2.1 Eq. (6) (p. 3073): \"G_PID(s) = K_P + K_I/s + K_D s\". Figure 3 \"PID structure\" (p. 3074) shows parallel branches K_P, K_I/s, K_D s entering a summing junction Σ. No derivative filter N is shown or mentioned.",
+    "step_input": "Section 2.1 (p. 3072): \"To analyze the dynamic behavior of this system, a unit response is carried out.\" Section 4.1 (p. 3076): \"Figure 6 presents the simulation results that show the step response of the terminal voltage of the studied AVR system under the impact of all controllers.\" Step application time is not explicitly stated in text; Figure 6 (p. 3076) plots Terminal Voltage V_t (p.u.) vs. Time (seconds) from 0 to 2, starting from 0 at Time = 0 and settling to 1.",
+    "overshoot_definition": "Table 5 (p. 3077) column header: \"Mp%\" (Section 3.2 p. 3075: \"maximum overshoot percentage (Mp%)\"). Each cell prints both a percentage and a parenthetical peak value: \"15.3719 (peak=1.1621)\" for PSO-GWO-PID (proposed). Settling time band is not stated in the paper.",
+    "simulink_or_tf": "Abstract (p. 3070): \"using MATLAB-Simulink tool\". Section 4 (p. 3076): \"The testing system was established by configuring it as a Simulink model in MATLAB (R2021a) software, running on a computer equipped with an Intel Core i7 processor and 32GB of RAM. Furthermore, the proposed algorithm PSO-GWO code is executed as an m MATLAB file, connecting with the Simulink model representing the AVR system under study to facilitate the optimization procedure.\"",
+    "notes": "No extraction error: Table 4 (p. 3076) and Table 5 (p. 3077) match verbatim. Note an internal inconsistency printed inside Table 5 (p. 3077) itself across all five rows: PSO-GWO-PID prints \"15.3719 (peak=1.1621)\", PSO-PID [7] prints \"35.7944 (peak=1.3256)\", DE-PID [6] prints \"38.5483 (peak=1.3563)\", BBO-PID [8] prints \"20.1538 (peak=1.1848)\", and ABC-PID [6] prints \"31.1159 (peak=1.2772)\" (in every row, 1 + Mp%/100 does not equal the printed peak value)."
+  },
+  {
+    "id": "W7212134445",
+    "gains_recheck": [
+      {
+        "table": "Table 3. Optimized PID parameters & Table 4: Time-domain analysis (p. 2034)",
+        "row_name": "PSO",
+        "columns_raw": {
+          "Table 3 Algorithm": "PSO",
+          "Table 3 KP": "1.4783",
+          "Table 3 KI": "1.0154",
+          "Table 3 KD": "0.4765",
+          "Table 4 Rise Time (sec)": "0.137197",
+          "Table 4 Settling Time (sec)": "0.803009",
+          "Table 4 Overshoot (%)": "21.950634",
+          "Table 4 Peak Time (sec)": "0.310644",
+          "Table 4 ESS": "1.289366e-07"
+        },
+        "Kp": 1.4783,
+        "Ki": 1.0154,
+        "Kd": 0.4765,
+        "peak_or_overshoot_raw": "21.950634",
+        "settling_time_raw": "0.803009",
+        "rise_time_raw": "0.137197",
+        "peak_time_raw": "0.310644",
+        "extraction_error": null
+      },
+      {
+        "table": "Table 3. Optimized PID parameters & Table 4: Time-domain analysis (p. 2034)",
+        "row_name": "DBO",
+        "columns_raw": {
+          "Table 3 Algorithm": "DBO",
+          "Table 3 KP": "1.3433",
+          "Table 3 KI": "0.9252",
+          "Table 3 KD": "0.4330",
+          "Table 4 Rise Time (sec)": "0.145199",
+          "Table 4 Settling Time (sec)": "0.798496",
+          "Table 4 Overshoot (%)": "19.910387",
+          "Table 4 Peak Time (sec)": "0.326020",
+          "Table 4 ESS": "1.330238e-07"
+        },
+        "Kp": 1.3433,
+        "Ki": 0.9252,
+        "Kd": 0.433,
+        "peak_or_overshoot_raw": "19.910387",
+        "settling_time_raw": "0.798496",
+        "rise_time_raw": "0.145199",
+        "peak_time_raw": "0.326020",
+        "extraction_error": null
+      },
+      {
+        "table": "Table 3. Optimized PID parameters & Table 4: Time-domain analysis (p. 2034)",
+        "row_name": "GOA",
+        "columns_raw": {
+          "Table 3 Algorithm": "GOA",
+          "Table 3 KP": "1.2670",
+          "Table 3 KI": "0.8716",
+          "Table 3 KD": "0.4063",
+          "Table 4 Rise Time (sec)": "0.163107",
+          "Table 4 Settling Time (sec)": "0.853230",
+          "Table 4 Overshoot (%)": "16.376125",
+          "Table 4 Peak Time (sec)": "0.355569",
+          "Table 4 ESS": "1.341553e-07"
+        },
+        "Kp": 1.267,
+        "Ki": 0.8716,
+        "Kd": 0.4063,
+        "peak_or_overshoot_raw": "16.376125",
+        "settling_time_raw": "0.853230",
+        "rise_time_raw": "0.163107",
+        "peak_time_raw": "0.355569",
+        "extraction_error": null
+      },
+      {
+        "table": "Table 3. Optimized PID parameters & Table 4: Time-domain analysis (p. 2034)",
+        "row_name": "DRA",
+        "columns_raw": {
+          "Table 3 Algorithm": "DRA",
+          "Table 3 KP": "1.2544",
+          "Table 3 KI": "0.8671",
+          "Table 3 KD": "0.3952",
+          "Table 4 Rise Time (sec)": "0.1409",
+          "Table 4 Settling Time (sec)": "0.7884",
+          "Table 4 Overshoot (%)": "21.4603",
+          "Table 4 Peak Time (sec)": "0.3240",
+          "Table 4 ESS": "7.07779e-08"
+        },
+        "Kp": 1.2544,
+        "Ki": 0.8671,
+        "Kd": 0.3952,
+        "peak_or_overshoot_raw": "21.4603",
+        "settling_time_raw": "0.7884",
+        "rise_time_raw": "0.1409",
+        "peak_time_raw": "0.3240",
+        "extraction_error": null
+      },
+      {
+        "table": "Table 3. Optimized PID parameters & Table 4: Time-domain analysis (p. 2034)",
+        "row_name": "DPSO",
+        "columns_raw": {
+          "Table 3 Algorithm": "DPSO",
+          "Table 3 KP": "1.04576",
+          "Table 3 KI": "0.73106",
+          "Table 3 KD": "0.32475",
+          "Table 4 Rise Time (sec)": "0.164036",
+          "Table 4 Settling Time (sec)": "0.760835",
+          "Table 4 Overshoot (%)": "7.609371",
+          "Table 4 Peak Time (sec)": "0.43088",
+          "Table 4 ESS": "1.303185e-07"
+        },
+        "Kp": 1.04576,
+        "Ki": 0.73106,
+        "Kd": 0.32475,
+        "peak_or_overshoot_raw": "7.609371",
+        "settling_time_raw": "0.760835",
+        "rise_time_raw": "0.164036",
+        "peak_time_raw": "0.43088",
+        "extraction_error": null
+      }
+    ],
+    "column_order": "Table 3 (p. 2034) header order: [\"Algorithm\", \"PID parameters -> KP\", \"PID parameters -> KI\", \"PID parameters -> KD\"] (gains order: KP, KI, KD).",
+    "plant_as_simulated": "NON-STANDARD INTERCONNECTION (sensor placed in forward path with unity feedback): Table 1 & Table 2 (p. 2033) give Amplifier G_A(s)=K_A/(1+sT_A) with K_A=10, T_A=0.1; Exciter G_E(s)=K_E/(1+sT_E) with K_E=1, T_E=0.4; Generator G_G(s)=K_G/(1+sT_G) with K_G=1, T_G=1; Sensor G_S(s)=K_S/(1+sT_S) with K_S=1, T_S=0.01. Eq. (5) (p. 2033) multiplies all four subsystems into one forward plant: G_AVR(s) = (K_A * K_E * K_G * K_S) / ((1+sT_A)*(1+sT_E)*(1+sT_G)*(1+sT_S)). Eq. (6) (p. 2033): G_AVR(s) = 10 / ((0.1s+1)*(0.4s+1)*(s+1)*(0.01s+1)). Eq. (8) (p. 2033) forms unity negative feedback: T(s) = (G_C(s) * G_AVR(s)) / (1 + G_C(s) * G_AVR(s)) (no (1+0.01s) zero in numerator). No saturation, limiter, or time delay is mentioned.",
+    "controller_as_simulated": "Section 3 Eq. (7) (p. 2033): \"G_C(s) = K_P + K_I/s + s K_D\". No derivative filter N is mentioned.",
+    "step_input": "Section 4 (p. 2035): \"Figure 2 represents the step response of the AVR system, including all controllers. Visualize Figure 2, which indicates that from 1 second onward, the reference value is 1 per-unit (p.u.), and the system reaches complete balance thereafter.\" Figure 2 (p. 2035, title \"Step Response of AVR System\") plots System output vs. Time (sec) from 0 to 5, starting from 0.0 at Time = 0 and settling to 1.0.",
+    "overshoot_definition": "Table 4 (p. 2034) column header: \"Overshoot (%)\" (unit is percent). Settling time band is not stated in the paper.",
+    "simulink_or_tf": "Section 4 (p. 2034): \"All optimizers were coded in the “MATLAB” platform, student version, on a “DESKTOP (Windows 11 (64-bit)) equipped with an Intel(R) Core (TM) i5-7200U CPU @2.70 GHz and 12 GB of RAM”.\" Simulink is not mentioned anywhere in the paper; Section 3 (p. 2033) writes the closed-loop transfer function T(s) explicitly in Eqs. (6)–(8).",
+    "notes": "No extraction error: all 5 rows of Table 3 and Table 4 (p. 2034) match verbatim. Key plant difference: Eqs. (5), (6), and (8) (p. 2033) put G_S(s)=1/(0.01s+1) in the forward path inside G_AVR(s) with unity feedback instead of in the feedback path. Also note in Figure 2 (p. 2035), the purple DPSO curve visually peaks near ~1.18–1.20 alongside the other curves, whereas Table 4 prints Overshoot (%) = 7.609371 for DPSO."
+  },
+  {
+    "id": "W4283731458",
+    "gains_recheck": [
+      {
+        "table": "Table 2 (p. 89) & Table 3 (p. 90)",
+        "row_name": "PSO/PID (Table 2 row) / PSO/PID algorithm (Table 3 column)",
+        "columns_raw": {
+          "Table 2 Methods/Performance Index": "PSO/PID",
+          "Table 2 Ki": "1.8898",
+          "Table 2 Kp": "1.1453",
+          "Table 2 Kd": ".98754",
+          "Table 3 Overshoot (%)": "3.1236",
+          "Table 3 Rise time (s)": "1.772",
+          "Table 3 Peak time (s)": "3.645",
+          "Table 3 Settling time (s)": "4.202",
+          "Table 3 Steady state error": ".0259"
+        },
+        "Kp": 1.1453,
+        "Ki": 1.8898,
+        "Kd": 0.98754,
+        "peak_or_overshoot_raw": "3.1236",
+        "settling_time_raw": "4.202",
+        "rise_time_raw": "1.772",
+        "peak_time_raw": "3.645",
+        "extraction_error": null
+      },
+      {
+        "table": "Table 2 (p. 89) & Table 3 (p. 90)",
+        "row_name": "Z-N/PID tunning method (Table 2 row) / Z-N/PID tuning method (Table 3 column)",
+        "columns_raw": {
+          "Table 2 Methods/Performance Index": "Z-N/PID tunning method",
+          "Table 2 Ki": "4.6978",
+          "Table 2 Kp": "1.9098",
+          "Table 2 Kd": "1.3847",
+          "Table 3 Overshoot (%)": "3.5778",
+          "Table 3 Rise time (s)": "7.794",
+          "Table 3 Peak time (s)": "15.864",
+          "Table 3 Settling time (s)": "26.683",
+          "Table 3 Steady state error": ".0345"
+        },
+        "Kp": 1.9098,
+        "Ki": 4.6978,
+        "Kd": 1.3847,
+        "peak_or_overshoot_raw": "3.5778",
+        "settling_time_raw": "26.683",
+        "rise_time_raw": "7.794",
+        "peak_time_raw": "15.864",
+        "extraction_error": null
+      }
+    ],
+    "column_order": "In Table 2 (p. 89), the three gains are stacked vertically inside a single unnamed column (adjacent to \"Methods/Performance Index\") in top-to-bottom order [\"Ki\", \"Kp\", \"Kd\"] (matching Table 1 p. 87 \"[Ki, Kp, Kd]\" and Figure 6 p. 88 \"Update values of Ki, Kp, Kd parameters\").",
+    "plant_as_simulated": "NON-STANDARD PLANT WITH ACTUATOR SATURATION & RATE LIMITER: Individual AVR block parameters (Ka, Ta, Ke, Te, Kg, Tg, Ks, Ts) are never numerically listed in the paper. Figure 6 \"Implementation of the EHHOA/PID model architecture for the AVR System\" (p. 88), Figure 7 \"System Block Diagram from MATLAB/Simulink\" (p. 88), and Figure 8 \"Diagram of the transfer function for a sub-system of AVR\" (p. 88) show that after the PID controller inside a unity negative feedback loop, the forward path is a subsystem (\"Plant & Actuator2\") containing: (1) \"Actuator Model\" consisting of a \"Limit\" (Saturation) block in series with a \"Rate\" (Rate Limiter) block (numerical saturation/rate limits are not printed anywhere in the paper), followed by (2) \"Plant\" transfer function block \"(.1s+10) / (.0004s^4+.045s^3+.555s^2+1.51s+11)\" (note .045s^3 printed instead of .0454s^3, and this uncontrolled closed-loop AVR transfer function is placed inside an outer unity negative feedback loop).",
+    "controller_as_simulated": "Section 2.2 Eq. (1) (p. 83) and Figure 6 (p. 88): \"C(s) = K_p + K_i/s + K_d s\". Section 2.2 Eq. (2) (p. 83) also prints: \"U(s) = K_p e(t) + T_i ∫ e(t)dt + T_d × de(t)dt + P_0\". Figure 7 (p. 88) Simulink diagram uses a Simulink \"PID\" block labeled \"Controller2\" (no filter coefficient N is stated in text).",
+    "step_input": "Step amplitude and application time are not numerically stated in the text. Figure 7 (p. 88) shows a Simulink \"Step2\" input block; Figure 9 \"Comparison of step responses for various tuning optimization algorithms\" (p. 89) plots \"system step response\" (0 to 1) vs. \"Time (s)\" (0 to 100), starting at Time = 0 and approaching 1.",
+    "overshoot_definition": "Table 3 (p. 90) row label: \"Overshoot (%)\" (Figure 10 p. 89 y-axis: \"Percentage Overshoot %\"). Unit is percent (%). Settling time band is not stated in the paper.",
+    "simulink_or_tf": "Abstract (p. 81): \"The proposed algorithm was implemented through Simulink in the MATLAB environment\". Section 3.3 (p. 88): \"The model was designed using MATLAB@2013 using Simulink models, and the system block design shown in Figure 7 and in Figure 8 there is a sub-system to block which contains the transfer function for the AVR system.\" Section 4 (p. 88): \"The MATLAB 2013a/Simulink environment software package was loaded on a PC with an Intel® i5 2.50 GHz processor and 16.00 GB of RAM, and the simulations of transient response and robustness analysis for HHO, PSO, Z-N, and EHHOA were carried out.\"",
+    "notes": "No extraction error: last time correctly respected the vertical Ki, Kp, Kd order in Table 2 (p. 89) and copied Table 3 (p. 90) verbatim. The plant simulated in Figures 6–8 (p. 88) is fundamentally different from the standard AVR model (includes Actuator Model Limit + Rate Limiter blocks with unspecified limits, plus the uncontrolled closed-loop TF (.1s+10)/(.0004s^4+.045s^3+.555s^2+1.51s+11) placed inside a unity feedback loop)."
+  },
+  {
+    "id": "W4400358305",
+    "gains_recheck": [
+      {
+        "table": "Section 4 text (p. 1740), Table 2 (p. 1740), & Table 3 (p. 1741)",
+        "row_name": "With MFO Optimization (Table 2 column) / With [MFO Optimization] (Table 3 column)",
+        "columns_raw": {
+          "Text (p. 1740)": "KP =3.01, Ki=1.21, Kd=1.24",
+          "Table 2 & Table 3 Overshoot level": "20%",
+          "Table 2 & Table 3 Study state error": "4.6 %",
+          "Table 2 & Table 3 Study state time": "1.25 sec"
+        },
+        "Kp": 3.01,
+        "Ki": 1.21,
+        "Kd": 1.24,
+        "peak_or_overshoot_raw": "20%",
+        "settling_time_raw": "Not labeled as settling time; Table 2 & Table 3 print row \"Study state time\": \"1.25 sec\"",
+        "rise_time_raw": null,
+        "extraction_error": null
+      },
+      {
+        "table": "Section 4 text (p. 1740) & Table 3 (p. 1741)",
+        "row_name": "With WOA Optimization (Table 3 column; garbled header prints \"MFO With\" / \"WOA\")",
+        "columns_raw": {
+          "Text (p. 1740)": "KP =2.85, Ki=1.4, Kd=1.6",
+          "Table 3 Overshoot level": "26%",
+          "Table 3 Study state error": "4.8 %",
+          "Table 3 Study state time": "1.3 sec"
+        },
+        "Kp": 2.85,
+        "Ki": 1.4,
+        "Kd": 1.6,
+        "peak_or_overshoot_raw": "26%",
+        "settling_time_raw": "Not labeled as settling time; Table 3 prints row \"Study state [time]\": \"1.3 sec\"",
+        "rise_time_raw": null,
+        "extraction_error": null
+      }
+    ],
+    "column_order": "PID gains are not placed in a table; in text (p. 1739 baseline \"Kp=5, Ki=1.9 , Kd=2\"; p. 1740 MFO \"KP =3.01, Ki=1.21, Kd=1.24\"; p. 1740 WOA \"KP =2.85, Ki=1.4, Kd=1.6\") and Table 1 (p. 1739, \"3(Kp, Ki, Kd)\"), the order is [\"KP\", \"Ki\", \"Kd\"].",
+    "plant_as_simulated": "Fig. 2 \"AVR system model\" (p. 1736): forward path Amplifier 10/(1+0.1s), Exciter 1/(1+0.4s), Generator 1/(1+s); feedback path Sensor 1/(1+0.01s). Text (p. 1736): \"In figure-2, a system model of AVR is shown where time constants are used and saturation or other nonlinearities are avoided, similar to literature studies [2-8].\" The unnumbered block diagram at the top of p. 1737 (referred to in text as Figure 3) shows PID controller -> AVR system -> summing junction with \"disturbance\" (+) -> ΔVt(s), and Sensor in feedback. Eq. (6) (p. 1737) prints a typo-ridden transfer function: HΔVt(s) = [k_1(k_p s^2 + k_d s + k_i)(τ_4 s + 1)] / [s(τ_1 s + 1)(τ_2 s + 1)(τ_3 s + 1)(τ_4 s + 1) + k_1(k_d s^2 + k_p s + k_i)] ΔVref(s) (numerator swaps kp and kd relative to denominator).",
+    "controller_as_simulated": "Unnumbered block diagram at top of p. 1737 (referred to as Figure 3): \"K_p + K_i/s + K_d s\" (block labeled \"PID controller\"). No derivative filter N is shown or mentioned.",
+    "step_input": "Step amplitude and application time are not numerically stated in the text. However, Fig. 6 (p. 1739, Simulink Scope screenshot with yellow reference line and purple output) and Fig. 9 (p. 1740, MFO output voltage) both clearly show the step input jumping from 0 to 1 at t = 1 sec (flat at 0 from t = 0 to t = 1, x-axis 0 to 10).",
+    "overshoot_definition": "Table 2 (p. 1740) and Table 3 (p. 1741) row label: \"Overshoot level\", with values printed in percent: \"39%\" (Without Optimization), \"20%\" (With MFO Optimization), \"26%\" (With WOA Optimization). In Fig. 9 (p. 1740, MFO), the curve visibly peaks right at 1.2 on the vertical axis (final value 1). Table 2 & Table 3 also report \"Study state error\" (5.05%, 4.6 %, 4.8 %) and \"Study state time\" (1.4 sec, 1.25 sec, 1.3 sec), without defining settling band.",
+    "simulink_or_tf": "Text does not explicitly name MATLAB/Simulink (only says \"The simulation model of the AVR is shown in figure 2 and the PID based control scheme is shown in the figure 3\", p. 1739, and \"The simulation of AVR system optimization has been done with MFO and WOA method\", p. 1741). Visually, Fig. 6 (p. 1739) is a MATLAB/Simulink Scope plot (black background with \"Time offset: 0\" and step at t = 1 s).",
+    "notes": "No extraction error: gains on p. 1740 and Overshoot level in Tables 2–3 (pp. 1740–1741) match verbatim. Note that (1) Figs. 6 and 9 show the step applied at t = 1 s (default Simulink Step time), (2) Tables 2–3 print \"Study state time\" (1.4 sec, 1.25 sec, 1.3 sec) rather than settling time and omit rise time, and (3) Eq. (6) (p. 1737) prints (kp s^2 + kd s + ki) in the numerator and (kd s^2 + kp s + ki) in the denominator, while the objective function equation on p. 1737 is missing from the published PDF."
+  }
+]

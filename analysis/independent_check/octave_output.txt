@@ -1,0 +1,9 @@
+set                            Kp       Ki       Kd   ITSE(tight)  ITSE(default ode45)
+KA  (Ekinci 2019)          1.0685   1.0018   0.5103   0.006167     0.006167
+GOA (Hekimoglu 2018)       1.3825   1.4608   0.5462   0.006331     0.006331
+SSA (Ekinci 2018)          1.3381   1.1204   0.6361   0.005600     0.005600
+grid-search minimiser      1.4381   1.2204   0.7361   0.005531     0.005531
+KA  (Ekinci 2019)      start ITSE = 0.006166  ->  ITSE = 0.005531 at (1.4381, 1.2204, 0.7361)
+GOA (Hekimoglu 2018)   start ITSE = 0.006330  ->  ITSE = 0.005531 at (1.4381, 1.2204, 0.7361)
+SSA (Ekinci 2018)      start ITSE = 0.005600  ->  ITSE = 0.005531 at (1.4381, 1.2204, 0.7361)
+

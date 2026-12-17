@@ -1,0 +1,322 @@
+[
+  {
+    "id": "W3159532527",
+    "fulltext_read": true,
+    "source_url": "https://scientiairanica.sharif.edu/article_22237_6f247cd63dfa21405ac32e9c203656ff.pdf",
+    "plant": {
+      "Ka": 10,
+      "Ta": 0.1,
+      "Ke": 1,
+      "Te": 0.4,
+      "Kg": 0.7,
+      "Tg": 1,
+      "Ks": 1,
+      "Ts": 0.01
+    },
+    "controller_form": "G_PID(s) = Kp + Ki/s + Kd*s (Eq. (1), p. 3319; no derivative filter N)",
+    "objective": "F_obj = (1 - e^{-β}) × (M_p + E_SS) + e^{-β} × (t_s - t_r) (Eq. (2), p. 3319, citing [50] Gaing 2004; text states 'the range of β is between 0.8 and 1.5', exact β value used is not stated)",
+    "error_signal": null,
+    "bounds": null,
+    "sim_time": null,
+    "settling_band": null,
+    "population_iterations_runs": "Population size and independent run count not stated. Section 3.3 (p. 3320): 'The maximum iteration is set to 200 for all algorithms except GA and SA. GA termination criterion varied from other algorithms based on MATLAB Optimtool and it could achieve its optimum response at maximum 60 iterations. Moreover, SA could not optimize the objective function in less than four digits after the decimal point after 457 iterations, but we set the maximum iterations at 2000 to evaluate its behavior.'",
+    "pid_sets": [],
+    "compares_with_gozde2011": false,
+    "comparison_sets": [],
+    "notes": "Non-standard plant: Section 2 (pp. 3318-3319) states KA = 10, τA = 0.1 sec, KE = 1, τE = 0.4 sec, KG = 0.7, τG = 1 sec, KR = 1, τR = 0.01 seconds (sensor denoted KR, τR). Because KG = 0.7 (not standard Kg = 1), pid_sets is left empty per instructions. Note also a discrepancy in Fig. 1 (p. 3319), which prints the Exciter block as 10/(1+0.4s) (while Generator is 0.7/(1+s) and text says KE = 1). In Fig. 1, the summing junction shows Vref(S) (+) minus Ve(s) (-) yielding Vs(s) into the PID controller, and no explicit e(t) formula is printed. No PID gain bounds, simulation duration, or settling time band are reported (Fig. 2 plots 0-7 s; Fig. 4 plots 0-1.50 s). Gozde & Taplamacioglu 2011 is cited as Ref. [27] for ABC, but its PID gains are not tabulated. For reference, Table 1 (p. 3320) verbatim results under the non-standard KG = 0.7 plant are: GA (Kp=0.8679, Ki=0.6055, Kd=0.3050, Fobj=0.3669, Mp%=0, Tr=0.3113, Ts=1.1283, iter=55); SA (Kp=0.8254, Ki=0.5715, Kd=0.2685, Fobj=0.0869, Mp%=0, Tr=0.3415, Ts=0.5330, iter=457); ABC (Kp=0.8611, Ki=0.6014, Kd=0.2916, Fobj=0.0811, Mp%=0, Tr=0.3119, Ts=0.4962, iter=79); PSO (Kp=0.8648, Ki=0.6026, Kd=0.2924, Fobj=0.2206, Mp%=0, Tr=0.3254, Ts=0.5095, iter=26); WOA (Kp=0.8258, Ki=0.6325, Kd=0.2811, Fobj=0.0807, Mp%=0, Tr=0.3326, Ts=0.5201, iter=136); SSA (Kp=0.8403, Ki=0.5539, Kd=0.2714, Fobj=0.0871, Mp%=0, Tr=0.3366, Ts=0.5236, iter=166); ALO (Kp=0.8593, Ki=0.6076, Kd=0.2919, Fobj=0.0806, Mp%=0, Tr=0.3193, Ts=0.4965, iter=151); DA (Kp=0.7787, Ki=0.5219, Kd=0.2398, Fobj=0.0963, Mp%=0, Tr=0.3740, Ts=0.5863, iter=142)."
+  },
+  {
+    "id": "W4214711877",
+    "fulltext_read": false,
+    "source_url": "https://acikerisim.duzce.edu.tr/items/409bb844-4604-49a8-ad82-8500455ea848",
+    "plant": null,
+    "controller_form": null,
+    "objective": null,
+    "error_signal": null,
+    "bounds": null,
+    "sim_time": null,
+    "settling_band": null,
+    "population_iterations_runs": null,
+    "pid_sets": [],
+    "compares_with_gozde2011": null,
+    "comparison_sets": [],
+    "notes": "Full text could not be accessed. The provided handle URL (https://hdl.handle.net/20.500.12684/12788) redirects to Düzce University repository (https://acikerisim.duzce.edu.tr/items/409bb844-4604-49a8-ad82-8500455ea848), where the deposited file 12788.pdf is marked info:eu-repo/semantics/closedAccess (locked) and returns HTTP 401 Unauthorized. The publisher DOI (https://doi.org/10.1016/j.cie.2022.108032, Computers & Industrial Engineering, Elsevier) is paywalled, and no other open-access full-text PDF was found via OpenAlex, Unpaywall, or web search."
+  },
+  {
+    "id": "W4382175495",
+    "fulltext_read": true,
+    "source_url": "https://cdn.techscience.press/files/energy/2023/TSP_EE-120-7/TSP_EE_29024/TSP_EE_29024.pdf",
+    "plant": {
+      "Ka": 10,
+      "Ta": 0.1,
+      "Ke": 1.0,
+      "Te": 0.4,
+      "Kg": 1.0,
+      "Tg": 1.0,
+      "Ks": 1.0,
+      "Ts": 0.01
+    },
+    "controller_form": "Kp + Ki/s + Kd*s (Eq. (8), p. 1524; Fig. 8, p. 1525; no derivative filter N)",
+    "objective": "J(Kp, Ki, Kd) = ITAE + mZLG = ∫_0^{Tsim} t e(t) d(t) + α * (1 - e^{-β})(Mp + Ess) + e^{-β}(ts - tr) (Eq. (10), p. 1525; β = 1, α tested at 1, 3, 5, 10; ranges stated as α ∈ [1, 10] and β ∈ [0.5, 1.5])",
+    "error_signal": null,
+    "bounds": "0.2 ≤ Kp, Ki, Kd ≤ 2 (Section 5, p. 1524: 'The range of all PID controller parameters are the same and is given as 0.2 ≤ Kp, Ki, Kd ≤ 2.')",
+    "sim_time": "5 s (Section 5, p. 1525: 'Finally, Tsim is the simulation time that is set to 5 s.')",
+    "settling_band": "2% (Table 4, p. 1530, column header: 'Ts (2% band)'; Table 6, pp. 1533-1534, column header: 'Ts (2% band)')",
+    "population_iterations_runs": "Population size = 30, total number of iterations = 50, independent runs = 30 (Section 5, p. 1526: 'The population size and the total number of iterations are chosen as 30 and 50, respectively. All three algorithms are run 30 times.'; Section 3.2-3.3, pp. 1521-1522: for ORSAPS, MDS-type PS is applied every 10 iterations with PS max iterations = 50 or Dist < 10^-5)",
+    "pid_sets": [
+      {
+        "algorithm": "ORSAPS-PID (α=1)",
+        "Kp": 0.654,
+        "Ki": 0.4504,
+        "Kd": 0.2186,
+        "overshoot_percent": 1.5568,
+        "peak_value": null,
+        "settling_time": 0.4391,
+        "rise_time": 0.2921,
+        "peak_time": null,
+        "objective_value": 0.1107,
+        "table": "Table 2 (p. 1526), Table 3 (p. 1527), Table 4 (p. 1530)"
+      },
+      {
+        "algorithm": "ORSAPS-PID (α=3)",
+        "Kp": 0.6015,
+        "Ki": 0.4133,
+        "Kd": 0.2012,
+        "overshoot_percent": 0.0534,
+        "peak_value": null,
+        "settling_time": 0.4998,
+        "rise_time": 0.3221,
+        "peak_time": null,
+        "objective_value": 0.1191,
+        "table": "Table 2 (p. 1526), Table 3 (p. 1527), Table 4 (p. 1530)"
+      },
+      {
+        "algorithm": "ORSAPS-PID (α=5)",
+        "Kp": 0.6008,
+        "Ki": 0.4154,
+        "Kd": null,
+        "overshoot_percent": 0.0692,
+        "peak_value": null,
+        "settling_time": 0.5,
+        "rise_time": 0.3223,
+        "peak_time": null,
+        "objective_value": 0.1203,
+        "table": "Table 2 (p. 1526), Table 3 (p. 1527), Table 4 (p. 1530)"
+      },
+      {
+        "algorithm": "ORSAPS-PID (α=10)",
+        "Kp": 0.6,
+        "Ki": 0.4102,
+        "Kd": 0.2,
+        "overshoot_percent": 0.0355,
+        "peak_value": null,
+        "settling_time": 0.5025,
+        "rise_time": 0.3236,
+        "peak_time": null,
+        "objective_value": 0.121,
+        "table": "Table 2 (p. 1526), Table 3 (p. 1527), Table 4 (p. 1530)"
+      },
+      {
+        "algorithm": "ORSA-PID (α=1)",
+        "Kp": 0.6437,
+        "Ki": 0.4421,
+        "Kd": 0.2141,
+        "overshoot_percent": 1.3262,
+        "peak_value": null,
+        "settling_time": 0.4499,
+        "rise_time": 0.2982,
+        "peak_time": null,
+        "objective_value": 0.1114,
+        "table": "Table 2 (p. 1526), Table 3 (p. 1527), Table 4 (p. 1530)"
+      },
+      {
+        "algorithm": "ORSA-PID (α=3)",
+        "Kp": 0.6086,
+        "Ki": 0.4267,
+        "Kd": 0.2064,
+        "overshoot_percent": 0.1621,
+        "peak_value": null,
+        "settling_time": 0.4875,
+        "rise_time": 0.3153,
+        "peak_time": null,
+        "objective_value": 0.1202,
+        "table": "Table 2 (p. 1526), Table 3 (p. 1527), Table 4 (p. 1530)"
+      },
+      {
+        "algorithm": "ORSA-PID (α=5)",
+        "Kp": 0.5875,
+        "Ki": 0.402,
+        "Kd": 0.1918,
+        "overshoot_percent": 0.0822,
+        "peak_value": null,
+        "settling_time": 0.52,
+        "rise_time": 0.3346,
+        "peak_time": null,
+        "objective_value": 0.1232,
+        "table": "Table 2 (p. 1526), Table 3 (p. 1527), Table 4 (p. 1530)"
+      },
+      {
+        "algorithm": "ORSA-PID (α=10)",
+        "Kp": 0.5723,
+        "Ki": 0.3987,
+        "Kd": 0.1848,
+        "overshoot_percent": 0.0535,
+        "peak_value": null,
+        "settling_time": 0.54,
+        "rise_time": 0.3461,
+        "peak_time": null,
+        "objective_value": 0.1269,
+        "table": "Table 2 (p. 1526), Table 3 (p. 1527), Table 4 (p. 1530)"
+      },
+      {
+        "algorithm": "RSA-PID (α=1)",
+        "Kp": 0.6341,
+        "Ki": 0.4389,
+        "Kd": 0.2094,
+        "overshoot_percent": null,
+        "peak_value": null,
+        "settling_time": null,
+        "rise_time": null,
+        "peak_time": null,
+        "objective_value": 0.1123,
+        "table": "Table 2 (p. 1526), Table 3 (p. 1527)"
+      },
+      {
+        "algorithm": "RSA-PID (α=3)",
+        "Kp": 0.5922,
+        "Ki": 0.4148,
+        "Kd": 0.1962,
+        "overshoot_percent": null,
+        "peak_value": null,
+        "settling_time": null,
+        "rise_time": null,
+        "peak_time": null,
+        "objective_value": 0.1222,
+        "table": "Table 2 (p. 1526), Table 3 (p. 1527)"
+      },
+      {
+        "algorithm": "RSA-PID (α=5)",
+        "Kp": 0.6033,
+        "Ki": 0.4206,
+        "Kd": 0.204,
+        "overshoot_percent": null,
+        "peak_value": null,
+        "settling_time": null,
+        "rise_time": null,
+        "peak_time": null,
+        "objective_value": 0.1232,
+        "table": "Table 2 (p. 1526), Table 3 (p. 1527)"
+      },
+      {
+        "algorithm": "RSA-PID (α=10)",
+        "Kp": 0.5569,
+        "Ki": 0.3849,
+        "Kd": 0.1763,
+        "overshoot_percent": null,
+        "peak_value": null,
+        "settling_time": null,
+        "rise_time": null,
+        "peak_time": null,
+        "objective_value": 0.1294,
+        "table": "Table 2 (p. 1526), Table 3 (p. 1527)"
+      }
+    ],
+    "compares_with_gozde2011": false,
+    "comparison_sets": [],
+    "notes": "1) In Table 2 (p. 1526), ORSAPS-PID (α=5) Kd is literally printed as '02011' (missing decimal point); recorded as null in pid_sets to avoid guessing. 2) Although Section 5 (p. 1524) states bounds as 0.2 ≤ Kp, Ki, Kd ≤ 2, Table 2 reports Kd < 0.2 for ORSA-PID (α=5: 0.1918; α=10: 0.1848) and RSA-PID (α=3: 0.1962; α=10: 0.1763). 3) Eq. (10) (p. 1525) literally prints 't e(t) d(t)' without absolute value bars for the ITAE term; no explicit formula for e(t) is printed in text (Fig. 6/p. 1523 shows ΔVe(s) = ΔVref(s) - ΔVs(s) and Fig. 8 shows Reference voltage (+) minus Sensor output (-) = error). 4) Table 4 (p. 1530) tabulates transient response metrics for ORSAPS-PID and ORSA-PID (all α) and four literature controllers (L-RSANM-PID [1], SMA-PID [5], hSOSSA-PID [14], CS-PID [8]) but does not tabulate RSA-PID transient metrics and does not print Kp, Ki, Kd for the four literature controllers (hence comparison_sets is empty). Objective values for RSA-PID in pid_sets come from Table 3 (p. 1527, 'Best (Min)' column). Table 4 also reports separate ITAE and ZLG columns in addition to J."
+  },
+  {
+    "id": "W4404128639",
+    "fulltext_read": true,
+    "source_url": "https://www.nature.com/articles/s41598-024-77120-3.pdf",
+    "plant": {
+      "Ka": 10,
+      "Ta": 0.1,
+      "Ke": 1,
+      "Te": 0.4,
+      "Kg": 1,
+      "Tg": 1,
+      "Ks": 1,
+      "Ts": 0.01
+    },
+    "controller_form": "Y(s) = (kp + ki/s + kds) X(s) (Eq. (4), p. 5; Fig. 2, p. 5 shows Ki/s + sKd + Kp; no derivative filter N; paper also studies a 6-parameter PIDA controller in Eqs. (9)-(12), excluded from pid_sets)",
+    "objective": null,
+    "error_signal": null,
+    "bounds": null,
+    "sim_time": null,
+    "settling_band": null,
+    "population_iterations_runs": "Iterations = 100 (Results, p. 11: 'Figure 7 shows the progress of the HS-DMOA algorithm towards finding the optimal solution over one hundred iterations.'; Fig. 7 x-axis: 0 to 100). Population size (HMS / x) and number of independent runs are not reported.",
+    "pid_sets": [
+      {
+        "algorithm": "HS-DMOA-PID",
+        "Kp": 1.004,
+        "Ki": 0.3347,
+        "Kd": 0.2009,
+        "overshoot_percent": null,
+        "peak_value": 1.08,
+        "settling_time": 1.1,
+        "rise_time": 0.3,
+        "peak_time": null,
+        "objective_value": null,
+        "table": "Table 3 (p. 14); repeated in Table 6 (p. 18)"
+      }
+    ],
+    "compares_with_gozde2011": false,
+    "comparison_sets": [
+      {
+        "label": "HSA-PID [6] (Mosaad et al., 2018)",
+        "Kp": 0.8683,
+        "Ki": 0.9325,
+        "Kd": 0.9419
+      },
+      {
+        "label": "LUS-PID [6] (Mosaad et al., 2018)",
+        "Kp": 0.9519,
+        "Ki": 0.9997,
+        "Kd": 0.8993
+      },
+      {
+        "label": "TLBO-PID [6] (Mosaad et al., 2018)",
+        "Kp": 0.9685,
+        "Ki": 1,
+        "Kd": 0.89825
+      },
+      {
+        "label": "SMA-PID [61]",
+        "Kp": 0.6173,
+        "Ki": 0.4166,
+        "Kd": 0.2035
+      },
+      {
+        "label": "RSA-PID [62]",
+        "Kp": 0.6105,
+        "Ki": 0.4692,
+        "Kd": 0.1988
+      },
+      {
+        "label": "L-RSANM-PID [62]",
+        "Kp": 0.6294,
+        "Ki": 0.4275,
+        "Kd": 0.2079
+      }
+    ],
+    "notes": "1) Table 2 (p. 5) denotes sensor parameters as Kv = 1, τv = 0.01 (sec) (while Fig. 2 labels the sensor block Ks/(1+sTs)). 2) Table 3 (p. 14) prints HS-DMOA-PID Kp as '1.0040' (four decimal places). 3) Table 3 column header is 'Maximum overshoot' with value 1.08 for HS-DMOA-PID (and 1.3, 1.28, 1.28, 1.11, 1.14, 1.11 for compared methods); as shown by Fig. 6 (p. 13) and Table 11's header 'Maximum overshoot (p.u.)', these are peak terminal voltage values in p.u. rather than percentage overshoot, so 1.08 is placed in peak_value and overshoot_percent is left null without conversion. 4) The exact objective function formula used for HS-DMOA optimization is never specified in the paper (p. 2 only mentions ISE, IAE, ITSE in general; Fig. 7 plots 'Best fitness function' vs iteration without formula). No numeric gain bounds, simulation duration for optimization, or settling time band are reported (Fig. 6 plots step response over 0-10 s). 5) Citation numbering in Table 3 appears shifted by +1 relative to the References list: Table 3 prints SMA-PID^61, RSA-PID^62, L-RSANM-PID^62, whereas Ref. [60] is Izci & Ekinci 2021 (SMA), Ref. [61] is Ekinci et al. 2022 (L-RSANM), and Ref. [62] is Abualigah et al. 2021 (Aquila optimizer). 6) The paper also optimizes a PIDA controller (HS-DMOA-PIDA in Table 6, p. 18), which is excluded from pid_sets."
+  },
+  {
+    "id": "W7214903749",
+    "fulltext_read": false,
+    "source_url": "https://doi.org/10.1109/access.2026.3738982",
+    "plant": null,
+    "controller_form": null,
+    "objective": null,
+    "error_signal": null,
+    "bounds": null,
+    "sim_time": null,
+    "settling_band": null,
+    "population_iterations_runs": null,
+    "pid_sets": [],
+    "compares_with_gozde2011": null,
+    "comparison_sets": [],
+    "notes": "Full text could not be accessed. The DOI https://doi.org/10.1109/access.2026.3738982 redirects to IEEE Xplore (https://ieeexplore.ieee.org/document/11716599/), which blocks automated access with anti-bot responses (HTTP 202 empty body on the document page; HTTP 418 script challenge on stampPDF/getPDF.jsp). OpenAlex, DOAJ, Semantic Scholar, and Unpaywall list no other open-access repository hosting the full-text PDF."
+  }
+]

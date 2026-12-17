@@ -1,0 +1,232 @@
+[
+  {
+    "id": "W3196016565",
+    "fulltext_read": false,
+    "source_url": null,
+    "plant": null,
+    "controller_form": null,
+    "objective": null,
+    "error_signal": null,
+    "bounds": null,
+    "sim_time": null,
+    "settling_band": null,
+    "population_iterations_runs": null,
+    "pid_sets": [],
+    "compares_with_gozde2011": null,
+    "comparison_sets": [],
+    "notes": "未能获取全文。给定全文链接 https://doi.org/10.25405/ncl.34432080 重定向至 Newcastle University Figshare（outputs.ncl.ac.uk/.../34432080），经 API 核实为仅含元数据的记录（is_metadata_record=true，files=[]，无 PDF 附件）；DOI https://doi.org/10.1177/01423312211037967 为 SAGE 付费期刊（Transactions of the Institute of Measurement and Control, 2022, 44(2): 435-456）；Uludag 大学机构库 AVESIS（https://avesis.uludag.edu.tr/publication/showdocument/813dc630-bd64-4a6a-b982-334cbfdb8cfd）仅提供第 1 页单张 JPEG 预览图（含摘要与引言开头）。另据第 1 页摘要，本文对 AVR 系统采用的是 PIDD2（proportional–integral–derivative plus second order derivative）控制器，对直流电机采用 FOPID 控制器，而非三增益 PID。"
+  },
+  {
+    "id": "W4283731458",
+    "fulltext_read": true,
+    "source_url": "https://sic.ici.ro/documents/105/Art.-8-Issue-2-2022.pdf",
+    "plant": null,
+    "controller_form": "C(s) = Kp + Ki/s + Kd*s (Eq. (1), p. 83; Fig. 6, p. 88); Eq. (2) (p. 83) 另印作 U(s) = Kp*e(t) + Ti∫e(t)dt + Td×de(t)dt + P0",
+    "objective": "ITAE (Fig. 6, p. 88 框图顶框印有 \"Using ITAE Objective function on MATLAB@2013Simulink model\"；正文未写出 ITAE 显式公式；Section 4 p. 89 及 Table 2 同时报告了 IAE、ITAE、ISE、ITSE 四个误差指标，Fig. 7 框图含 ITAE2、IAE3、ISE2、MSE2)",
+    "error_signal": "Section 2.2 (p. 83): \"The difference between the measured plant variable and the desired set-point is calculated by a PID controller as an 'error' value... The tracking error, which is the difference between the desired input value and the actual output, is represented by the variable e(t).\" (Fig. 3 中 E(s) = R(s) - Y(s))",
+    "bounds": "Table 1 (p. 87): \"Lower bound for [Ki, Kp, Kd]\" = [0.001, 0.001, 0.001]; \"Upper bound for [Ki, Kp, Kd]\" = [5,5,5]",
+    "sim_time": null,
+    "settling_band": null,
+    "population_iterations_runs": "Table 1 (p. 87): Number of hawks (POPU. size) = 50; Maximum number of iterations = 50; Section 3.3 (p. 88) & Section 4 (p. 89): \"The enhanced Harris Hawk algorithm (EHHOA) was independently run 50 times.\" / \"EHHOA and other comparative approaches were run independently for 50 times.\"",
+    "pid_sets": [
+      {
+        "algorithm": "EHHOA/PID (proposed)",
+        "Kp": 0.56776,
+        "Ki": 0.87635,
+        "Kd": 0.65356,
+        "overshoot_percent": null,
+        "peak_value": null,
+        "settling_time": 5.854,
+        "rise_time": 3.339,
+        "peak_time": null,
+        "objective_value": 36.02,
+        "table": "Table 2 (p. 89) & Table 3 (p. 90)"
+      },
+      {
+        "algorithm": "HHO/PID",
+        "Kp": 0.0504,
+        "Ki": 1.0688,
+        "Kd": 0.6300,
+        "overshoot_percent": null,
+        "peak_value": null,
+        "settling_time": 16.234,
+        "rise_time": 9.021,
+        "peak_time": null,
+        "objective_value": 4712,
+        "table": "Table 2 (p. 89) & Table 3 (p. 90)"
+      },
+      {
+        "algorithm": "PSO/PID",
+        "Kp": 1.1453,
+        "Ki": 1.8898,
+        "Kd": 0.98754,
+        "overshoot_percent": 3.1236,
+        "peak_value": null,
+        "settling_time": 4.202,
+        "rise_time": 1.772,
+        "peak_time": 3.645,
+        "objective_value": 156.5,
+        "table": "Table 2 (p. 89) & Table 3 (p. 90)"
+      },
+      {
+        "algorithm": "Z-N/PID tuning method",
+        "Kp": 1.9098,
+        "Ki": 4.6978,
+        "Kd": 1.3847,
+        "overshoot_percent": 3.5778,
+        "peak_value": null,
+        "settling_time": 26.683,
+        "rise_time": 7.794,
+        "peak_time": 15.864,
+        "objective_value": 35120,
+        "table": "Table 2 (p. 89) & Table 3 (p. 90)"
+      }
+    ],
+    "compares_with_gozde2011": false,
+    "comparison_sets": [],
+    "notes": "1. 原给全文链接 https://sic.ici.ro/wp-content/uploads/2022/06/Art.-8-Issue-2-2022.pdf 返回 404，经 DOI 页获取有效全文 PDF：https://sic.ici.ro/documents/105/Art.-8-Issue-2-2022.pdf。2. 对象结构异常：全文未列出 Ka、Ta、Ke、Te、Kg、Tg、Ks、Ts 的具体数值，故 plant 填 null；Fig. 6 与 Fig. 8 (p. 88) 中前向通道在 PID 之后串联了 Actuator Model（含 Limit 限幅与 Rate 速率限制，未标数值）以及 Plant 传递函数 (.1s+10)/(.0004s^4+.045s^3+.555s^2+1.51s+11)（注意三次项印作 .045s^3 而非 .0454s^3，且该式为无控标准 AVR 闭环传递函数被直接置于单位负反馈环内）。因作者意在研究 AVR 的三增益 PID 并自行在 MATLAB 2013a/Simulink 中运行了全部 4 种方法，故将 4 组结果暂录入 pid_sets 并在此特别说明对象差异。3. Table 2 (p. 89) 增益排列顺序为 Ki、Kp、Kd，原文省略前导 0 印作：EHHOA (Ki=.87635, Kp=.56776, Kd=.65356)、HHO (Ki=1.0688, Kp=.0504, Kd=.6300)、PSO (Ki=1.8898, Kp=1.1453, Kd=.98754)、Z-N (Ki=4.6978, Kp=1.9098, Kd=1.3847)。Table 2 的四项指标 (IAE / ITAE / ISE / ITSE) 原样为：EHHOA (7.113 / 36.02 / 313.8 / 5.153)、HHO (94.46 / 4712 / 6925 / 89.24)、PSO (150 / 1.565e+02 / 1.002+06 [原文漏印 e] / 54.909)、Z-N (704 / 3.512e+04 / 3.767e+05 / 1770.98)；objective_value 按 Fig. 6 录入 ITAE 值（原文 1.565e+02、3.512e+04 写作 JSON 数值 156.5、35120）。4. Table 3 (p. 90) 中 HHO/PID 与 EHHOA/PID 的 Overshoot (%) 印作 \"No Overshoot\"、Peak time (s) 印作 \"No peak\"，故填 null；Steady state error 印作 Z-N=.0345、PSO=.0259、HHO=0、EHHOA=0（注：Fig. 13 纵轴刻度为 0–0.0004，与 Table 3 数值不一致）。5. 正文未说明仿真时长与调节时间带宽（Fig. 9 阶跃响应横轴为 0–100 s）；Figs. 14–17 另给出时间常数 ±25%、±50% 鲁棒性曲线，Table 4 为 12 个基准函数 F1–F12 结果。"
+  },
+  {
+    "id": "W4389960993",
+    "fulltext_read": true,
+    "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=10366297",
+    "plant": null,
+    "controller_form": "文中未印出控制器传递函数显式公式（Fig. 3 p. 693 仅标作 Controller Gc(s)，输入 Kp、Ki、Kd）；Section III.A (p. 693) 约束语句中另提及微分滤波时间常数 tf：\"and for derivative filter time constant (tf): 0 < tf < 0.01\"（全文未报告 tf 的具体取值）",
+    "objective": "Integral Time Absolute Error (ITAE): f(t) = min ∫_0^∞ t |Vref - Vo| dt (Eq. (9), p. 693)",
+    "error_signal": "Eq. (9) (p. 693) 积分项为 |Vref - Vo|；Fig. 2 (p. 692) 比较点输出 Ve = Vref - 传感器反馈；Fig. 3 (p. 693) 比较点输入标为 Vref (+) 与 -Vo，输出 Ve",
+    "bounds": "Section III.A (p. 693) 仅给出符号形式约束：\"Kpmin <= Kp <= Kpmax; Kimin <= Ki <= Kimax; Kdmin <= Kd <= Kdmax and for derivative filter time constant (tf): 0 < tf < 0.01\"，未给出 Kp、Ki、Kd 的具体数值上下界",
+    "sim_time": null,
+    "settling_band": null,
+    "population_iterations_runs": "Section III.A (p. 693): \"25 simulation runs were carried out to find the optimal PID coefficients. PID coefficients are likely represented by a three-dimensional solution space, and each run has a population size of 50 and a maximum of 100 iterations. The breeding probability is set at 0.5.\"",
+    "pid_sets": [
+      {
+        "algorithm": "NMR Algorithm (proposed)",
+        "Kp": 0.9487,
+        "Ki": 0.7096,
+        "Kd": 0.3713,
+        "overshoot_percent": 9.07,
+        "peak_value": null,
+        "settling_time": 0.906,
+        "rise_time": 0.182,
+        "peak_time": null,
+        "objective_value": null,
+        "table": "Section III.A (p. 693) & Table 2 (p. 696)"
+      }
+    ],
+    "compares_with_gozde2011": false,
+    "comparison_sets": [],
+    "notes": "1. 原给 ielx7 PDF 链接返回 HTTP 418，全文通过 IEEE Xplore 官方开放获取 PDF 接口 https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=10366297 读取（共 12 页，pp. 689-700）。2. 对象参数未逐项印出：Section II.A (p. 692) Eqs. (1)-(4) 仅写符号形式（Gex, Gvs, Gg, Ga），称 \"The standard range and proposed values of the AVR system are given in [8] and [21]\"，并直接给出无控 AVR 传递函数 Eq. (5)：G_AVR(s) = Vo(s)/Vref(s) = (0.1s + 10) / (0.0004s^4 + 0.0454s^3 + 0.555s^2 + 1.51s + 11)，故 plant 填 null。3. 控制器形式存疑之处：Section III.A (p. 693) 一方面在约束中写明 \"and for derivative filter time constant (tf): 0 < tf < 0.01\"，另一方面紧接称 \"three-dimensional solution space\" 并仅报告三个增益 Kp = 0.9487, Ki = 0.7096, Kd = 0.3713（未给出 tf 数值，且 Table 2 闭环极点数为 5 个：-101.02, -0.19±0.57i, -5.75±9.98i）。4. Table 2 (p. 696) 列出对比控制器 TSA [19] (%Os=10.4, Tr=0.201, Ts=0.926)、Improved Kidney-Inspired(IKI) [36] (%Os=15.01, Tr=0.128, Ts=0.753)、AOA [14] (%Os=4.25, Tr=0.233, Ts=0.921)、SA-MRFO [18] (%Os=1.88, Tr=0.241, Ts=1.83)，但均未列出其 PID 增益，故 comparison_sets 为空；另注意 Table 2 中引用编号与文末参考文献不一致（参考文献中 TSA 为 [21]、AOA 为 [16]、SA-MRFO 为 [20]）。5. 正文未给出优化仿真时长与调节时间带宽（Eq. (9) 积分上限为 ∞；Fig. 9 横轴 0–10 sec，Fig. 11 与 Fig. 12 横轴 0–5 s；Fig. 11 插图标注 \"Rise time (3% tolerance)\"；Fig. 4 仅以曲线展示 NMRA 与 TSA 适应度收敛，未印精确数值）。6. 无控 AVR 指标正文与表不一致：p. 696 正文称 Ts = 6.99 sec，而 Table 1 印作 Ts(s) = 5.73。"
+  },
+  {
+    "id": "W4400358305",
+    "fulltext_read": true,
+    "source_url": "https://kuey.net/index.php/kuey/article/download/6559/4808",
+    "plant": {
+      "Ka": 10,
+      "Ta": 0.1,
+      "Ke": 1,
+      "Te": 0.4,
+      "Kg": 1,
+      "Tg": 1,
+      "Ks": 1,
+      "Ts": 0.01
+    },
+    "controller_form": "Kp + Ki/s + Kd*s (p. 1737 顶部未编号框图，正文称为 Figure 3)",
+    "objective": null,
+    "error_signal": "p. 1737: \"Where, ΔVe(n) is the error between the reference voltage and measured voltage for the nth sample, and N is the total number of samples collected.\" (Fig. 2 p. 1736 与 p. 1737 框图中比较点为 ΔVref(s) (+) 减 ΔVs(s) (-)，输出 ΔVe(s))",
+    "bounds": "Table 1 Simulation Parameters (p. 1739): No of parameters = 3(Kp, Ki, Kd); Lower bound of the variable = [0.1 0 -2]; Upper bound of the variable = [10 5 2]",
+    "sim_time": null,
+    "settling_band": null,
+    "population_iterations_runs": "Table 1 Simulation Parameters (p. 1739): Solution size = 20; No. of iteration = 60; Initial solution = Random selection (未报告独立运行次数；p. 1739 正文称 MFO 约 50 iterations 收敛，p. 1740 称 WOA 用 35 iteration)",
+    "pid_sets": [
+      {
+        "algorithm": "MFO",
+        "Kp": 3.01,
+        "Ki": 1.21,
+        "Kd": 1.24,
+        "overshoot_percent": 20,
+        "peak_value": null,
+        "settling_time": null,
+        "rise_time": null,
+        "peak_time": null,
+        "objective_value": null,
+        "table": "p. 1740 (text) & Table 2 (p. 1740) & Table 3 (p. 1741)"
+      },
+      {
+        "algorithm": "WOA",
+        "Kp": 2.85,
+        "Ki": 1.4,
+        "Kd": 1.6,
+        "overshoot_percent": 26,
+        "peak_value": null,
+        "settling_time": null,
+        "rise_time": null,
+        "peak_time": null,
+        "objective_value": null,
+        "table": "p. 1740 (text) & Table 3 (p. 1741)"
+      }
+    ],
+    "compares_with_gozde2011": false,
+    "comparison_sets": [],
+    "notes": "1. 对象参数来自 Fig. 2 (p. 1736) 框图：Amplifier 10/(1+0.1s)、Exciter 1/(1+0.4s)、Generator 1/(1+s)、Sensor 1/(1+0.01s)。2. 目标函数公式在发表 PDF 中缺失：p. 1737 原文印作 \"Mathematically, it is defined as Where, ΔVe(n) is the error between the reference voltage and measured voltage for the nth sample, and N is the total number of samples collected.\" 公式漏印，故 objective 填 null。3. Table 2 (p. 1740) 与 Table 3 (p. 1741) 仅给出三项指标：Overshoot level (Without Optimization=39%, With MFO=20%, With WOA=26%)、Study state error (5.05%, 4.6 %, 4.8 %)、Study state time (1.4 sec, 1.25 sec, 1.3 sec)。因表头印作 \"Study state time\" 而非明确标为 settling time，故 settling_time 填 null 并将原文指标抄录于此；未优化基准增益为 Kp=5, Ki=1.9, Kd=2 (p. 1739)。4. 摘要提及与 Genetic Algorithm (GA) 对比且第 2 节介绍 GA，但第 4 节结果与表格中未给出任何 GA 或其他文献的 PID 增益与对比数据；参考文献第 13 条列出 Gozde & Taplamacioglu 2011，但正文与表格未对比。5. 排版错误较多：Eq. (6) (p. 1737) 分子印作 k1(kp*s^2+kd*s+ki)(τ4*s+1) 而分母印作 k1(kd*s^2+kp*s+ki)；Table 3 (p. 1741) 列标题排版错位；Figs. 6–10 坐标轴刻度模糊不清，正文亦未给出仿真时长与调节时间带宽。"
+  },
+  {
+    "id": "W7221548119",
+    "fulltext_read": true,
+    "source_url": "https://dergipark.org.tr/en/download/article-file/6258246",
+    "plant": {
+      "Ka": 10,
+      "Ta": 0.1,
+      "Ke": 1,
+      "Te": 0.4,
+      "Kg": 1,
+      "Tg": 1,
+      "Ks": 1,
+      "Ts": 0.01
+    },
+    "controller_form": "G_PID(s) = U(s)/E(s) = KP + KI/s + KD*s = (KD*s^2 + KP*s + KI)/s (Eq. (12), p. 251)",
+    "objective": "Composite multi-criteria objective function (following [30]): F_cost = (1 - e^(-θ)) * ((o_s + e_ss)/100) + e^(-θ) * ((t_set - t_rise)/T_ref) (Eq. (30), p. 254), where o_s and e_ss denote percentage overshoot and percentage steady-state error, T_ref = 1 s, and θ = 1 (corresponding to weights of approximately 0.6321 and 0.3679)",
+    "error_signal": "Ve(s) = Vref(s) - Vs(s) (Eq. (1), p. 250); e(t) = v_ref(t) - v_s(t) (Eq. (10), p. 250), where v_ref(t) denotes the reference-voltage signal and v_s(t) denotes the measured feedback signal",
+    "bounds": "Section IV.D (p. 252): \"The PID parameters were constrained to the common feasible interval 0.02 <= KP, KI, KD <= 2.\"; Section V.A Eq. (31) (p. 254): \"0.01 <= KP, KI, KD <= 2\" (两处下界印出不一致)",
+    "sim_time": "50 s (Section V.A, p. 254: \"For each candidate PID controller, the continuous-time AVR response was simulated over T_sim = 50 s.\")",
+    "settling_band": "±2% (Section V.A, p. 254: \"The settling time t_set is determined using the ±2% tolerance band, whereas t_rise is defined according to the 10%-90% rise-time criterion.\")",
+    "population_iterations_runs": "Section IV.D (p. 252-253): population size N = 20, maximum number of iterations T_max = 50, phase-selection probability G_p = 0.5, 25 independent runs (\"The optimization was performed over 25 independent runs, using independent stochastic initializations, and the best solution among these runs was retained...\"; max 1020 objective-function evaluations per run, 25,500 evaluations over all 25 runs)",
+    "pid_sets": [
+      {
+        "algorithm": "SFOA-PID (proposed)",
+        "Kp": 0.6329,
+        "Ki": 0.5165,
+        "Kd": 0.2275,
+        "overshoot_percent": 1.1624,
+        "peak_value": null,
+        "settling_time": 0.4405,
+        "rise_time": 0.2900,
+        "peak_time": null,
+        "objective_value": 0.0627,
+        "table": "Table I (p. 255) & Table II (p. 256)"
+      }
+    ],
+    "compares_with_gozde2011": false,
+    "comparison_sets": [
+      {
+        "label": "RSA-PID [10] (Ekinci et al., 2022)",
+        "Kp": 0.6105,
+        "Ki": 0.4692,
+        "Kd": 0.1988
+      },
+      {
+        "label": "GA-PID [11] (Elsisi, 2021)",
+        "Kp": 0.6140,
+        "Ki": 0.4560,
+        "Kd": 0.1950
+      },
+      {
+        "label": "SOS-PID [12] (Çelik & Durgut, 2018)",
+        "Kp": 0.5693,
+        "Ki": 0.4097,
+        "Kd": 0.1750
+      }
+    ],
+    "notes": "1. 正文两处搜索下界不一致：Section IV.D (p. 252) 印作 0.02 <= KP, KI, KD <= 2，而 Section V.A Eq. (31) (p. 254) 印作 0.01 <= KP, KI, KD <= 2。2. Section V (pp. 253-254) 明确说明 RSA-PID [10]、GA-PID [11]、SOS-PID [12] 增益直接采自原文献而未在本研究重新优化，仅在同一标准 AVR 模型下重新评估性能，故列于 comparison_sets；Table II (p. 256) 给出的评估指标为：SFOA-PID (t_rise=0.2900, t_set=0.4405, os=1.1624%, e_ss=4.7740E-13%, F_cost=0.0627)、RSA-PID [10] (0.3171, 0.4777, 1.6982%, 1.6098E-12%, 0.0698)、GA-PID [11] (0.3189, 0.4783, 1.9794%, 2.5535E-12%, 0.0712)、SOS-PID [12] (0.3526, 0.5359, 1.3004%, 7.8826E-13%, 0.0757)。3. 参考文献 [1] 引用了 Gozde & Taplamacioglu (2011) 作为 AVR 基准背景，但对比表未列出其 ABC/PSO/DE 增益。4. 文中若干小笔误：Fig. 3 (p. 253) 流程图末尾印作 [KP, KI, KP]^T；Section V.C 正文 (p. 257) 将相角裕度与幅值裕度数值写反（称 phase margin 从 4.6176° 增至 26.4043°、gain margin 从 16.1028 dB 增至 68.3451 dB），而摘要 (p. 248) 与 Table III (p. 257) 列头显示 p_marg [deg] 为 16.1028 -> 68.3451、g_marg [dB] 为 4.6176 -> 26.4043（Table III Open-loop 行数字换行误拆作 16.10284 与 .6176）。"
+  }
+]

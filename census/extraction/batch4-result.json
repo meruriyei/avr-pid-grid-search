@@ -1,0 +1,267 @@
+[
+  {
+    "id": "W3149782872",
+    "fulltext_read": true,
+    "source_url": "https://ijpeds.iaescore.com/index.php/IJPEDS/article/download/21292/13467",
+    "plant": null,
+    "controller_form": "u(s) = (Kp + Ki/s) e(s) (Eq. (14), p. 1220; time domain Eq. (13): u(t) = Kp*e(t) + Ki*integral_0^t e(t) dt; 2-gain PI controller without derivative term)",
+    "objective": "F = sum_{i=1}^{n} (Vref_i - Vt_i)^2 (quadratic output error between the reference voltage and the terminal voltage, Eq. (17), p. 1221)",
+    "error_signal": "e(t) = Vref(t) - Vt(t) (Eq. (11), p. 1219)",
+    "bounds": null,
+    "sim_time": null,
+    "settling_band": null,
+    "population_iterations_runs": "Population size = 10 (Table 1 for PSO, p. 1221; Table 2 for GA, p. 1222); stopping criterion Tolerance = 10^-6 (iterations reported in Table 3, p. 1222: PSO-PI = 186, GA-PI = 313); independent runs not stated",
+    "pid_sets": [],
+    "compares_with_gozde2011": false,
+    "comparison_sets": [],
+    "notes": "Not the standard 4-block linear AVR plant and not a 3-gain PID controller: Section 2 uses a nonlinear 5th-order salient-pole synchronous generator model in Park d-q coordinates with damper windings, inductive loads (L1: RL1=30 Ohm, LL1=0.1 H; L2 at t=1 s: RL2=10 Ohm, LL2=0.2 H; L3 at t=2 s: RL3=80 Ohm, LL3=0.1 H), and a buck DC-chopper (Vs = alpha * Vinput), solved via 4th-order Runge-Kutta using generator parameters from ref [23] (parameter values not printed in paper). Controller is a 2-gain PI controller (Kp, Ki only), so pid_sets is empty. Reported PI results: (1) Fixed reference Vref = 220 V (r.m.s.), Table 3 (p. 1222): PSO-PI Kp=0.00815, Ki=0.72149 (186 iterations, 5252.8656 s); GA-PI Kp=0.00809, Ki=0.71850 (313 iterations, 11428.5708 s); (2) Varied ramp reference (t0=0.06 s, Eq. (18), p. 1225), Table 4 (p. 1225): PSO-PI Kp=0.0169, Ki=0.2805; Table 5 (p. 1225): Varied reference voltage Overshoot%=1.89, Settling time=0.29 s, Rise time=0.02 s vs Fixed reference voltage Overshoot%=6.59, Settling time=0.34 s, Rise time=0.02 s. Bounds are mentioned in Section 5.2 (p. 1222: 'the lower and upper bound of the gains (Kp and Ki) are the same for both algorithms') without numerical values. Simulation duration t_s (Eq. (18), p. 1225) is not stated numerically in text (Figures 6, 7, and 12 show x-axis Time(s) from 0 to 3.5 s with curves plotted up to 3 s). Gozde & Taplamacioglu 2011 is cited as [6] in Section 1 only."
+  },
+  {
+    "id": "W4309289603",
+    "fulltext_read": true,
+    "source_url": "https://mdpi-res.com/d_attachment/fractalfract/fractalfract-06-00682/article_deploy/fractalfract-06-00682.pdf",
+    "plant": null,
+    "controller_form": "Ideal PID: C(s) = Kp + Ki/s + Kd*s; Real PID: C(s) = Kp + Ki/s + Kd*(N/(1 + N/s)) (with derivative filter coefficient N); PIDD2: C(s) = Kp + Ki/s + Kd1*s + Kd2*s^2 (Figure 2, p. 3)",
+    "objective": "Section 5 (no excitation voltage limit, Eq. (5), p. 9): OF = (1 - e^(-beta))*(50*OS1 + ESS1) + e^(-beta)*(ts1 - tr1) + IAE2 + 10*(OS2 + ts2) (numerical value of beta not stated); Section 6 (with excitation voltage limit, Eq. (17), p. 17): OFn = OF if Vexc < Vexc_max for all points, else infinity",
+    "error_signal": "Section 1.1 (p. 2): 'e denotes the error signal, i.e., the difference between the reference voltage Vref and the terminal voltage Vt'; Section 2 Eq. (1) (p. 5): E = Vref(s) - WS*Vt(s)",
+    "bounds": "0.1 to 5 for Kp, Ki, Kd (and Kd2), and 100 to 1000 for N in Real PID — Section 5, p. 12: 'For each regulator, the allowed parameter limits were from 0.1 to 5, except for N in the real PID regulator, whose limits were taken from 100 to 1000.'",
+    "sim_time": null,
+    "settling_band": null,
+    "population_iterations_runs": "Section 5, p. 12 (controller optimization): 'maximum iterations number = 100, and the population size = 50' (runs not stated); Section 7, p. 19 (algorithm testing for SA-GTO, GTO, HBA): 'the numbers of population and iterations are set to 100, and 50 independent runs are executed.'",
+    "pid_sets": [
+      {
+        "algorithm": "SA-GTO (Ideal PID)",
+        "Kp": 1.263847093,
+        "Ki": 1.400111255,
+        "Kd": 0.4484544985,
+        "overshoot_percent": 1.754445571697461,
+        "peak_value": null,
+        "settling_time": 1.262884640998164,
+        "rise_time": 0.148593626855451,
+        "peak_time": null,
+        "objective_value": null,
+        "table": "Table 2 & Table 3 (p. 12)"
+      }
+    ],
+    "compares_with_gozde2011": true,
+    "comparison_sets": [
+      {
+        "label": "IKIA [28] (Ideal PID, #1)",
+        "Kp": 1.0426,
+        "Ki": 1.0093,
+        "Kd": 0.5999
+      },
+      {
+        "label": "WOA [13] (Ideal PID, #2)",
+        "Kp": 0.7847,
+        "Ki": 0.9961,
+        "Kd": 0.3061
+      },
+      {
+        "label": "SA-MRFO [6] (Ideal PID, #3)",
+        "Kp": 0.6778,
+        "Ki": 0.3802,
+        "Kd": 0.2663
+      },
+      {
+        "label": "DE [21] (Ideal PID, #4)",
+        "Kp": 1.6524,
+        "Ki": 0.4083,
+        "Kd": 0.3654
+      },
+      {
+        "label": "BF-GA [10] (Ideal PID, #5)",
+        "Kp": 0.6823,
+        "Ki": 0.6138,
+        "Kd": 0.2678
+      },
+      {
+        "label": "BF-GA [10] (Ideal PID, #6)",
+        "Kp": 0.68,
+        "Ki": 0.5221,
+        "Kd": 0.244
+      },
+      {
+        "label": "BF-GA [10] (Ideal PID, #7)",
+        "Kp": 0.6727,
+        "Ki": 0.4786,
+        "Kd": 0.2298
+      }
+    ],
+    "notes": "1) Plant parameters: Section 2 Eq. (2) (p. 6) and Figure 4 (p. 5) define the 4 first-order blocks WA=KA/(1+sTA), WE=KE/(1+sTE), WG=KG/(1+sTG), WS=KS/(1+sTS) in a DISO AVR model (inputs: Vref and additional field voltage Vfa), and Table 4 (p. 15) varies TA, TE, TG, TS by +-30%, but the nominal numerical values of KA, TA, KE, TE, KG, TG, KS, TS are never printed anywhere in the paper, so plant is null. 2) Test scenario is DISO (not standard 0->1 p.u. SISO step): step change of reference voltage from 0.95 to 1.05 p.u. (subscript 1) plus 0.5 p.u. step disturbance in excitation voltage Vfa (subscript 2). In Table 3 (p. 12) for SA-GTO Ideal PID, tr1=0.148593626855451, ts1=1.262884640998164, Mp1=1.754445571697461 (printed without '%' unit), and excitation-disturbance metrics are ts2=1.882946431460990, Mp2=5.387282031380347. 3) Non-3-gain controllers excluded from pid_sets: Table 2 (p. 12) also reports SA-GTO Real PID (Kp=1.120196097, Ki=1.200245817, Kd=0.4066544346, N=895.0548956) and SA-GTO PIDD2 (Kp=4.825180395, Ki=5.000000000, Kd=1.8100162290, Kd2=0.2140057958); Table 7 (p. 18) reports excitation-limited SA-GTO PIDD2 for Vexc_max=3.505 and 1.600 p.u. 4) Gozde & Taplamacioglu 2011 comparison: Table 5 (p. 15) row #4 lists 'DE' [21] (Ref [21] is Gozde & Taplamacioglu 2011) with Ideal PID gains Kp=1.6524, Ki=0.4083, Kd=0.3654; Table 6 (p. 17) row #4 lists its DISO metrics: tr1=0.1572, ts1=2.4050, Mp1=2.3068, second ts1 column=8.3521, second Mp1 column=5.3198 (note: both Table 4 and Table 6 print duplicate column headers 'ts1, Mp1' for the last two columns instead of 'ts2, Mp2'). 5) Table 5 also prints exact trailing zeros for #6 (Kp=0.6800, Kd=0.2440) and a stray period on #3 Kd ('0.2663.'); Table 5 additionally lists Real PID rows #8-#12 (with N) and PIDD2 rows #13-#14 (with Kd2) omitted from comparison_sets. 6) Section 7 Table 8 (p. 20) reports statistical fitness values (SA-GTO Best=286.792714912089, GTO Best=286.792714912101, HBA Best=286.792714912099) without specifying which regulator type was tested, so objective_value in pid_sets is null. 7) Simulation duration is not stated in text (Figure 6 p. 12 plots 8 to 26 s; Figures 11-12 pp. 18-19 plot 0 to 12 s)."
+  },
+  {
+    "id": "W4389239106",
+    "fulltext_read": false,
+    "source_url": null,
+    "plant": null,
+    "controller_form": null,
+    "objective": null,
+    "error_signal": null,
+    "bounds": null,
+    "sim_time": null,
+    "settling_band": null,
+    "population_iterations_runs": null,
+    "pid_sets": [],
+    "compares_with_gozde2011": null,
+    "comparison_sets": [],
+    "notes": "Could not access full text: DOI https://doi.org/10.1016/j.prime.2023.100380 redirects to ScienceDirect (https://www.sciencedirect.com/science/article/pii/S2772671123002759), which returned HTTP 403; Elsevier API (https://api.elsevier.com/content/article/pii/S2772671123002759) returned metadata only (view=FULL returned HTTP 401); OpenAlex (any_repository_has_fulltext: false), EuropePMC, and web search yielded no directly accessible open-access full-text PDF or HTML copy."
+  },
+  {
+    "id": "W4400812627",
+    "fulltext_read": true,
+    "source_url": "https://beei.org/index.php/EEI/article/download/8186/3859",
+    "plant": {
+      "Ka": 10,
+      "Ta": 0.1,
+      "Ke": 1,
+      "Te": 0.4,
+      "Kg": 1,
+      "Tg": 1,
+      "Ks": 1,
+      "Ts": 0.01
+    },
+    "controller_form": "G_PID(s) = K_P + K_I/s + K_D*s (Eq. (6), p. 3073; Figure 3, p. 3074)",
+    "objective": "min(ITAE) = integral_0^{t_sim} (|Vref(t) - Vt(t)|).t.dt (ITAE: integral of time-weighted absolute error, Eq. (15), p. 3075)",
+    "error_signal": "e(t) = Vref(t) - Vt(t) (Eq. (14), p. 3075)",
+    "bounds": "0.1 to 2.5 — Section 3.2, Eq. (16) and text, p. 3076: 'Kcpmin <= Kcpi <= Kcpmax ... This study has opted to use a gain range extending from 0.1 to 2.5 in order to enable meaning ful comparisons with other studies in the literature and to identify the ideal PID controller characteristics.'",
+    "sim_time": null,
+    "settling_band": null,
+    "population_iterations_runs": null,
+    "pid_sets": [
+      {
+        "algorithm": "PSO-GWO-PID (proposed)",
+        "Kp": 1.1035,
+        "Ki": 0.9122,
+        "Kd": 0.4378,
+        "overshoot_percent": 15.3719,
+        "peak_value": 1.1621,
+        "settling_time": 0.8043,
+        "rise_time": 0.1358,
+        "peak_time": 0.3017,
+        "objective_value": 0.0383,
+        "table": "Table 4 (p. 3076) & Table 5 (p. 3077)"
+      }
+    ],
+    "compares_with_gozde2011": true,
+    "comparison_sets": [
+      {
+        "label": "PSO-PID [7]",
+        "Kp": 1.7774,
+        "Ki": 0.3827,
+        "Kd": 0.3184
+      },
+      {
+        "label": "ABC-PID [6]",
+        "Kp": 1.6524,
+        "Ki": 0.4083,
+        "Kd": 0.3654
+      },
+      {
+        "label": "BBO-PID [8]",
+        "Kp": 1.2464,
+        "Ki": 0.5893,
+        "Kd": 0.4562
+      },
+      {
+        "label": "DE-PID [6]",
+        "Kp": 1.9499,
+        "Ki": 0.443,
+        "Kd": 0.3427
+      }
+    ],
+    "notes": "1) Gozde & Taplamacioglu 2011 comparison (Table 4 p. 3076 & Table 5 p. 3077): PSO-PID [7]: Kp=1.7774, Ki=0.3827, Kd=0.3184, Mp%=35.7944 (peak=1.3256), ts=1.2536, tr=0.1516, tp=0.3831, ITAE=0.1111; ABC-PID [6]: Kp=1.6524, Ki=0.4083, Kd=0.3654, Mp%=31.1159 (peak=1.2772), ts=0.9209, tr=0.1461, tp=0.3602, ITAE=0.0964; DE-PID [6]: Kp=1.9499, Ki=0.4430 (exact printed 4 decimals), Kd=0.3427, Mp%=38.5483 (peak=1.3563), ts=1.5235, tr=0.1433, tp=0.3669, ITAE=0.1082. Also BBO-PID [8]: Kp=1.2464, Ki=0.5893, Kd=0.4562, Mp%=20.1538 (peak=1.1848), ts=0.8178, tr=0.1403, tp=0.3192, ITAE=0.0648. Note reference-numbering mismatch in the paper: in References (p. 3079), [6] is Guvenc et al. 2016 (BBO), [7] is Gaing 2004 (PSO), and [8] is Gozde & Taplamacioglu 2011 (ABC/PSO/DE), whereas Tables 4-5 label ABC-PID [6], DE-PID [6], PSO-PID [7], BBO-PID [8]. 2) Table 1 (p. 3073) prints range '0.5 <= Te <= 1' alongside selected value Te=0.4. 3) Simulation duration t_sim is not stated numerically in text (Figure 6 p. 3076 plots 0 to 2 s; Figure 8 p. 3077 plots 0 to 8 s; Figure 2 p. 3073 plots 0 to 15 s). 4) Population size, MaxIter, and number of runs are not stated (Section 3.1.3 p. 3075 only states c1, c2, and c3 are set to 0.5). 5) Text on p. 3076 mentions 'both objective functions' although Table 5 only reports ITAE."
+  },
+  {
+    "id": "W7212134445",
+    "fulltext_read": true,
+    "source_url": "https://www.svedbergopen.com/index.php/ijaiml/article/download/1693/1096",
+    "plant": {
+      "Ka": 10,
+      "Ta": 0.1,
+      "Ke": 1,
+      "Te": 0.4,
+      "Kg": 1,
+      "Tg": 1,
+      "Ks": 1,
+      "Ts": 0.01
+    },
+    "controller_form": "G_C(s) = K_P + K_I/s + s*K_D (Eq. (7), p. 2033)",
+    "objective": "ITAE = integral_0^t t*|e(t)| dt (Integral Time Absolute Error, Eq. (9) & Eq. (10): min f(K_P, K_I, K_D) = integral_0^t t*|e(t)| dt, p. 2034)",
+    "error_signal": null,
+    "bounds": "0.01 <= K_P, K_I, K_D <= 2 — Section 3, p. 2034: 'subject to constrained is: 0.01 <= K_P, K_I, K_D <= 2.'",
+    "sim_time": null,
+    "settling_band": null,
+    "population_iterations_runs": "N (number of populations) = 50; T (maximum iteration count) = 100; 30 independent trials — Section 4, p. 2034: 'N (number of populations) = 50. T (maximum iteration count) = 100. All outcomes for objective function are presented and evaluated based on the average performance of approaches across continuous 30 independent trials.'",
+    "pid_sets": [
+      {
+        "algorithm": "PSO",
+        "Kp": 1.4783,
+        "Ki": 1.0154,
+        "Kd": 0.4765,
+        "overshoot_percent": 21.950634,
+        "peak_value": null,
+        "settling_time": 0.803009,
+        "rise_time": 0.137197,
+        "peak_time": 0.310644,
+        "objective_value": 0.0328,
+        "table": "Table 3, Table 4 (p. 2034) & Table 5 (p. 2035)"
+      },
+      {
+        "algorithm": "DBO",
+        "Kp": 1.3433,
+        "Ki": 0.9252,
+        "Kd": 0.433,
+        "overshoot_percent": 19.910387,
+        "peak_value": null,
+        "settling_time": 0.798496,
+        "rise_time": 0.145199,
+        "peak_time": 0.32602,
+        "objective_value": 0.0328,
+        "table": "Table 3, Table 4 (p. 2034) & Table 5 (p. 2035)"
+      },
+      {
+        "algorithm": "GOA",
+        "Kp": 1.267,
+        "Ki": 0.8716,
+        "Kd": 0.4063,
+        "overshoot_percent": 16.376125,
+        "peak_value": null,
+        "settling_time": 0.85323,
+        "rise_time": 0.163107,
+        "peak_time": 0.355569,
+        "objective_value": 0.0328,
+        "table": "Table 3, Table 4 (p. 2034) & Table 5 (p. 2035)"
+      },
+      {
+        "algorithm": "DRA",
+        "Kp": 1.2544,
+        "Ki": 0.8671,
+        "Kd": 0.3952,
+        "overshoot_percent": 21.4603,
+        "peak_value": null,
+        "settling_time": 0.7884,
+        "rise_time": 0.1409,
+        "peak_time": 0.324,
+        "objective_value": 0.0329,
+        "table": "Table 3, Table 4 (p. 2034) & Table 5 (p. 2035)"
+      },
+      {
+        "algorithm": "DPSO",
+        "Kp": 1.04576,
+        "Ki": 0.73106,
+        "Kd": 0.32475,
+        "overshoot_percent": 7.609371,
+        "peak_value": null,
+        "settling_time": 0.760835,
+        "rise_time": 0.164036,
+        "peak_time": 0.43088,
+        "objective_value": 0.0328,
+        "table": "Table 3, Table 4 (p. 2034) & Table 5 (p. 2035)"
+      }
+    ],
+    "compares_with_gozde2011": false,
+    "comparison_sets": [],
+    "notes": "1) Plant interconnection as printed in Section 3 (p. 2033): Eq. (5)-(6) multiply all four blocks including the sensor into G_AVR(s) = (KA*KE*KG*KS)/((1+sTA)*(1+sTE)*(1+sTG)*(1+sTS)) = 10/((0.1s+1)*(0.4s+1)*(s+1)*(0.01s+1)), and Eq. (8) writes closed-loop T(s) = (G_C(s)*G_AVR(s))/(1 + G_C(s)*G_AVR(s)). 2) All 5 algorithms (PSO, DBO, GOA, DRA, DPSO) were coded and run by the authors in MATLAB under N=50, T=100, 30 trials (Section 4, p. 2034); no external literature PID gains are tabulated. 3) Exact printed trailing zeros in Tables 3-4: DBO Kd=0.4330, peak_time=0.326020; GOA Kp=1.2670, settling_time=0.853230; DRA peak_time=0.3240. Table 4 also reports E_SS: PSO=1.289366e-07, DBO=1.330238e-07, GOA=1.341553e-07, DRA=7.07779e-08, DPSO=1.303185e-07. 4) objective_value in pid_sets records 'Best' from Table 5 (p. 2035); Table 5 also reports Mean/Worst/Std dev: PSO (0.0333 / 0.0348 / 0.0007), DBO (0.0330 / 0.0335 / 0.0002), GOA (0.0329 / 0.0333 / 0.0001), DRA (0.0330 / 0.0334 / 0.0002), DPSO (0.0329 / 0.0334 / 0.0001). 5) Error signal formula e(t) is not explicitly printed in the text (Section 4 p. 2035 states reference value is 1 p.u. and Figure 3 plots Error Variation Over Time). 6) Simulation duration is not stated numerically in text (Figures 2-3 p. 2035 plot Time(sec) from 0 to 5). 7) Figure 1 (p. 2033) plots c1, c2, alpha up to Iteration# 500 while Section 4 sets T=100. 8) Gozde & Taplamacioglu 2011 is cited as [7] in Section 1 only."
+  }
+]

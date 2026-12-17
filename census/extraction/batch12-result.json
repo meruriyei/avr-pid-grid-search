@@ -1,0 +1,215 @@
+[
+ {
+  "id": "W4389239106",
+  "fulltext_read": true,
+  "source_url": "原文/census/21_2023_ZOA_ZebraOptimization_AVR_ePrime.pdf（2026-12-06 由 Claude 读 PDF 文本层提取）",
+  "plant": {
+   "Ka": 10,
+   "Ta": 0.1,
+   "Ke": 1,
+   "Te": 0.4,
+   "Kg": 1,
+   "Tg": 1,
+   "Ks": 1,
+   "Ts": 0.01
+  },
+  "controller_form": "Kp + Ki/s + Kd s",
+  "objective": "ZLG = (1 - e^-γ)(Mp + Ess) + e^-γ(ts - tr)（式 5；γ 的取值未找到）",
+  "error_signal": null,
+  "bounds": "0 ≤ Kp, Ki, Kd ≤ 2.5（第 III 节）",
+  "sim_time": null,
+  "settling_band": null,
+  "population_iterations_runs": "最大迭代 100（表 3）",
+  "pid_sets": [
+   {
+    "algorithm": "ZOA",
+    "Kp": 0.6265,
+    "Ki": 0.4045,
+    "Kd": 0.248,
+    "overshoot_percent": null,
+    "peak_value": 1.0001,
+    "settling_time": 1.4103,
+    "rise_time": 0.2832,
+    "peak_time": null,
+    "objective_value": null,
+    "table": "表 4（增益）、表 5 Nominal 行（指标）"
+   },
+   {
+    "algorithm": "OOA",
+    "Kp": 0.5349,
+    "Ki": 0.4559,
+    "Kd": 0.2036,
+    "overshoot_percent": null,
+    "peak_value": 1.017,
+    "settling_time": 0.9031,
+    "rise_time": 0.3476,
+    "peak_time": null,
+    "objective_value": null,
+    "table": "表 4、表 5 Nominal 行"
+   }
+  ],
+  "compares_with_gozde2011": false,
+  "comparison_sets": [],
+  "notes": "表 5 的列按 ZOA、OOA 交替排列：Tr 0.2832/0.3476，Ts 1.4103/0.9031，峰值 1.0001/1.0170。"
+ },
+ {
+  "id": "W4393238483",
+  "fulltext_read": true,
+  "source_url": "原文/census/24_2024_ARO_ArtificialRabbits_AVR_ePrime.pdf（Claude 提取）",
+  "plant": {
+   "Ka": 10,
+   "Ta": 0.1,
+   "Ke": 1,
+   "Te": 0.4,
+   "Kg": 1,
+   "Tg": 1,
+   "Ks": 1,
+   "Ts": 0.01
+  },
+  "controller_form": "Kp + Ki/s + Kd s",
+  "objective": "ZLG = (1 - e^-β)(Mp + Ess) + e^-β(ts - tr)（式 5；β 的取值未找到）",
+  "error_signal": null,
+  "bounds": null,
+  "sim_time": null,
+  "settling_band": null,
+  "population_iterations_runs": null,
+  "pid_sets": [
+   {
+    "algorithm": "ARO",
+    "Kp": 1.0386,
+    "Ki": 0.6748,
+    "Kd": 0.3808,
+    "overshoot_percent": 11.1214,
+    "peak_value": 1.1112,
+    "settling_time": 0.9252,
+    "rise_time": 0.1747,
+    "peak_time": 0.355,
+    "objective_value": null,
+    "table": "表 5（增益）、表 6（指标）"
+   }
+  ],
+  "compares_with_gozde2011": true,
+  "comparison_sets": [
+   {
+    "label": "ABC [32]（表 1 文献综览）",
+    "Kp": 1.6524,
+    "Ki": 0.4083,
+    "Kd": 0.3654
+   }
+  ],
+  "notes": "搜索范围由文献增益的统计得到，正文未给出确切上下界。表 1 是文献综览表，其中列有 Gozde 2011 的 ABC 增益。"
+ },
+ {
+  "id": "W4214711877",
+  "fulltext_read": true,
+  "source_url": "原文/census/22_2022_LFD-FDB_ImprovedLevyFlight_AVR_CIE.pdf（Claude 提取）",
+  "plant": {
+   "Ka": 10,
+   "Ta": 0.1,
+   "Ke": 1,
+   "Te": 0.4,
+   "Kg": 1,
+   "Tg": 1,
+   "Ks": 1,
+   "Ts": 0.01
+  },
+  "controller_form": "Kp + Ki/s + Kd s（另研究 PIDF、FOPID、PIDD2）",
+  "objective": "式 (10)（PID 用；ZLG 型）",
+  "error_signal": null,
+  "bounds": "PID：Kp、Ki、Kd 均为 [0.2, 2]（表 12）",
+  "sim_time": null,
+  "settling_band": "±5%（表 13 表头）",
+  "population_iterations_runs": "种群 30",
+  "pid_sets": [
+   {
+    "algorithm": "FDB-LFD",
+    "Kp": 0.669,
+    "Ki": 0.5753,
+    "Kd": 0.2566,
+    "overshoot_percent": 1.51,
+    "peak_value": null,
+    "settling_time": 0.362,
+    "rise_time": 0.263,
+    "peak_time": null,
+    "objective_value": null,
+    "table": "表 13"
+   },
+   {
+    "algorithm": "DE",
+    "Kp": 0.6579,
+    "Ki": 0.4466,
+    "Kd": 0.2081,
+    "overshoot_percent": 2.48,
+    "peak_value": null,
+    "settling_time": 0.408,
+    "rise_time": 0.298,
+    "peak_time": null,
+    "objective_value": null,
+    "table": "表 13"
+   },
+   {
+    "algorithm": "BMO",
+    "Kp": 0.6614,
+    "Ki": 0.5544,
+    "Kd": 0.2498,
+    "overshoot_percent": 1.31,
+    "peak_value": null,
+    "settling_time": 0.37,
+    "rise_time": 0.269,
+    "peak_time": null,
+    "objective_value": null,
+    "table": "表 13"
+   },
+   {
+    "algorithm": "HHO",
+    "Kp": 0.6485,
+    "Ki": 0.5028,
+    "Kd": 0.2349,
+    "overshoot_percent": 0.964,
+    "peak_value": null,
+    "settling_time": 0.389,
+    "rise_time": 0.282,
+    "peak_time": null,
+    "objective_value": null,
+    "table": "表 13"
+   },
+   {
+    "algorithm": "MFO",
+    "Kp": 0.6587,
+    "Ki": 0.5517,
+    "Kd": 0.2487,
+    "overshoot_percent": 1.31,
+    "peak_value": null,
+    "settling_time": 0.372,
+    "rise_time": 0.27,
+    "peak_time": null,
+    "objective_value": null,
+    "table": "表 13"
+   }
+  ],
+  "compares_with_gozde2011": false,
+  "comparison_sets": [],
+  "notes": "表 13 的五组均为作者自己运行的算法。"
+ },
+ {
+  "id": "W4353048390",
+  "fulltext_read": true,
+  "source_url": "原文/census/23_2023_SCM-DE_SelfCompetitiveMutation_AVR_DAJ.pdf（Claude 提取）",
+  "plant": {
+   "Ka": 10,
+   "Ta": 0.1,
+   "Ke": 1,
+   "Te": 0.4,
+   "Kg": 1,
+   "Tg": 1,
+   "Ks": 1,
+   "Ts": 0.01
+  },
+  "controller_form": "带一阶低通滤波的 PID，五个设计变量 Kp、Ki、Kd、N、T（式 18–19）",
+  "objective": "式 (25) 一类的加权式，β 取 0.1–2",
+  "pid_sets": [],
+  "compares_with_gozde2011": false,
+  "comparison_sets": [],
+  "notes": "控制器有五个待定参数（含滤波的 N 和 T），不是三增益 PID；按 F3 排除。"
+ }
+]

@@ -1,0 +1,455 @@
+[
+  {
+    "id": "W3131569472",
+    "fulltext_read": true,
+    "source_url": "原文/census/01_2021_HHO_PerformanceIndices_HHO_AVR_Springer_AIS.pdf",
+    "plant": {
+      "Ka": 10,
+      "Ta": 0.1,
+      "Ke": 1,
+      "Te": 0.4,
+      "Kg": 1,
+      "Tg": 1,
+      "Ks": 1,
+      "Ts": 0.01
+    },
+    "controller_form": "k_p + k_i/S + k_d S (Table 1, p. 209); k_p + k_i/s + k_d s (Fig. 3, p. 210); no derivative filter",
+    "objective": "Five performance criteria compared using HHO (Section 4, pp. 214-215): (1) ITAE = ∫_0^∞ t|e(t)|dt (Eq. 12); (2) ISE = ∫_0^∞ e(t)^2 dt (Eq. 13); (3) IAE = ∫_0^∞ |e(t)|dt (Eq. 14); (4) ITSE = ∫_0^∞ t e(t)^2 dt (Eq. 15); (5) Objective function [1] W(k) = (1 - e^{-β})(M_p + E_ss) + e^{-β}(t_s - t_r) (Eq. 17), where β ranges from 0.8 to 1.5 and is evaluated at β = 1 and β = 1.5",
+    "error_signal": "e(t) = V_ref(s) - V_s (Eq. 16, p. 214; also Fig. 3 and Fig. 5)",
+    "bounds": "0 <= k_p <= 1.5, 0 <= k_i <= 1, 0 <= k_d <= 1 (Table 1, p. 209; Section 4, p. 214: 'Range of k_p, k_d, k_i [1] are shown in Table 1.')",
+    "sim_time": null,
+    "settling_band": null,
+    "population_iterations_runs": "Population size = 50; Iterations = 50 and 100 (Table 2, p. 222; Table 3, p. 223); independent runs not stated",
+    "pid_sets": [
+      {
+        "algorithm": "HHO-PID (ITAE, 50 iterations)",
+        "Kp": 1.2913,
+        "Ki": 0.88829,
+        "Kd": 0.4147,
+        "overshoot_percent": 17.629,
+        "peak_value": null,
+        "settling_time": 0.8346,
+        "rise_time": 0.1559,
+        "peak_time": null,
+        "objective_value": 0.0327,
+        "table": "Table 3 (p. 223)"
+      },
+      {
+        "algorithm": "HHO-PID (ITAE, 100 iterations)",
+        "Kp": 1.2904,
+        "Ki": 0.88693,
+        "Kd": 0.4144,
+        "overshoot_percent": 17.605,
+        "peak_value": null,
+        "settling_time": 0.8348,
+        "rise_time": 0.1559,
+        "peak_time": null,
+        "objective_value": 0.0327,
+        "table": "Table 3 (p. 223)"
+      },
+      {
+        "algorithm": "HHO-PID (ITSE, 50 iterations)",
+        "Kp": 1.3418,
+        "Ki": 1,
+        "Kd": 0.6742,
+        "overshoot_percent": 20.857,
+        "peak_value": null,
+        "settling_time": 1.053,
+        "rise_time": 0.1139,
+        "peak_time": null,
+        "objective_value": 0.0056,
+        "table": "Table 3 (p. 223)"
+      },
+      {
+        "algorithm": "HHO-PID (ITSE, 100 iterations)",
+        "Kp": 1.3418,
+        "Ki": 1,
+        "Kd": 0.6741,
+        "overshoot_percent": 20.866,
+        "peak_value": null,
+        "settling_time": 1.053,
+        "rise_time": 0.1139,
+        "peak_time": null,
+        "objective_value": 0.0056,
+        "table": "Table 3 (p. 223)"
+      },
+      {
+        "algorithm": "HHO-PID (ISE, 50 iterations)",
+        "Kp": 1.2311,
+        "Ki": 1,
+        "Kd": 1,
+        "overshoot_percent": 27.404,
+        "peak_value": null,
+        "settling_time": 1.3655,
+        "rise_time": 0.0876,
+        "peak_time": null,
+        "objective_value": 0.0688,
+        "table": "Table 3 (p. 223)"
+      },
+      {
+        "algorithm": "HHO-PID (ISE, 100 iterations)",
+        "Kp": 1.2307,
+        "Ki": 1,
+        "Kd": 1,
+        "overshoot_percent": 27.4,
+        "peak_value": null,
+        "settling_time": 1.3656,
+        "rise_time": 0.0876,
+        "peak_time": null,
+        "objective_value": 0.0687,
+        "table": "Table 3 (p. 223)"
+      },
+      {
+        "algorithm": "HHO-PID (IAE, 50 iterations)",
+        "Kp": 1.5,
+        "Ki": 1,
+        "Kd": 0.6455,
+        "overshoot_percent": 22.522,
+        "peak_value": null,
+        "settling_time": 0.687,
+        "rise_time": 0.1155,
+        "peak_time": null,
+        "objective_value": 0.1597,
+        "table": "Table 3 (p. 223)"
+      },
+      {
+        "algorithm": "HHO-PID (IAE, 100 iterations)",
+        "Kp": 15,
+        "Ki": 1,
+        "Kd": 0.6455,
+        "overshoot_percent": 22.522,
+        "peak_value": null,
+        "settling_time": 0.687,
+        "rise_time": 0.1155,
+        "peak_time": null,
+        "objective_value": 0.1597,
+        "table": "Table 3 (p. 223)"
+      },
+      {
+        "algorithm": "HHO-PID (Objective function β = 1, 50 iterations)",
+        "Kp": 0.6691,
+        "Ki": 0.57836,
+        "Kd": 0.2573,
+        "overshoot_percent": 1.5174,
+        "peak_value": null,
+        "settling_time": 0.3934,
+        "rise_time": 0.2622,
+        "peak_time": null,
+        "objective_value": 6.1612,
+        "table": "Table 3 (p. 223)"
+      },
+      {
+        "algorithm": "HHO-PID (Objective function β = 1, 100 iterations)",
+        "Kp": 0.6218,
+        "Ki": 0.4525,
+        "Kd": 0.2166,
+        "overshoot_percent": 0.361,
+        "peak_value": null,
+        "settling_time": 0.4655,
+        "rise_time": 0.3033,
+        "peak_time": null,
+        "objective_value": 4.1351,
+        "table": "Table 3 (p. 223)"
+      },
+      {
+        "algorithm": "HHO-PID (Objective function β = 1.5, 50 iterations)",
+        "Kp": 0.6046,
+        "Ki": 0.4229,
+        "Kd": 0.2039,
+        "overshoot_percent": 0.1283,
+        "peak_value": null,
+        "settling_time": 0.4937,
+        "rise_time": 0.3189,
+        "peak_time": null,
+        "objective_value": 4.2219,
+        "table": "Table 3 (p. 223)"
+      },
+      {
+        "algorithm": "HHO-PID (Objective function β = 1.5, 100 iterations)",
+        "Kp": 0.6274,
+        "Ki": 0.46702,
+        "Kd": 0.2209,
+        "overshoot_percent": 0.5037,
+        "peak_value": null,
+        "settling_time": 0.4566,
+        "rise_time": 0.2983,
+        "peak_time": null,
+        "objective_value": 4.1471,
+        "table": "Table 3 (p. 223)"
+      }
+    ],
+    "compares_with_gozde2011": false,
+    "comparison_sets": [
+      {
+        "label": "GA-PID [1] (β = 1, 50 generations, Table 2)",
+        "Kp": 0.8861,
+        "Ki": 0.7984,
+        "Kd": 0.3158
+      },
+      {
+        "label": "GA-PID [1] (β = 1, 100 generations, Table 2)",
+        "Kp": 0.7722,
+        "Ki": 0.7201,
+        "Kd": 0.3196
+      },
+      {
+        "label": "GA-PID [1] (β = 1.5, 50 generations, Table 2)",
+        "Kp": 0.7717,
+        "Ki": 0.593,
+        "Kd": 0.3507
+      },
+      {
+        "label": "GA-PID [1] (β = 1.5, 100 generations, Table 2)",
+        "Kp": 0.8372,
+        "Ki": 0.6973,
+        "Kd": 0.3927
+      }
+    ],
+    "notes": "Plant values come from Fig. 5 (p. 215); Table 1 (p. 209) lists parameter ranges with a typo '0.02 <= Te <= 1' in the Amplifier row instead of Ta. Table 2 (p. 222) prints 'p' in the first column header instead of 'β' and gives 5-digit gains for the 4 HHO-PID objective-function rows whereas Table 3 (p. 223) truncates several to 4 digits: Table 2 values are (β=1, 50 gen) kp=0.6691, ki=0.57836, kd=0.25734; (β=1, 100 gen) kp=0.62188, ki=0.45259, kd=0.21664; (β=1.5, 50 gen) kp=0.60469, ki=0.4229, kd=0.20396; (β=1.5, 100 gen) kp=0.6274, ki=0.46702, kd=0.22098. In Table 3, row 'IAE (100 iterations)' literally prints kp = 15 (likely a typo for 1.5, given bound 0 <= kp <= 1.5 and identical metrics to IAE 50 iterations). Table 2 GA-PID [1] Ki for (β=1.5, 50 gen) is printed as 0.5930. Simulation time is not stated in text (Eqs. 12-15 use upper limit ∞; step response plots show x-axes of 1.5 s, 2.5 s, 4 s, and 0-120 for Fig. 8). Settling band is not stated. Gozde & Taplamacioglu (2011) is cited in References [2, 9] and Table 1 caption, but not listed in any comparison table."
+  },
+  {
+    "id": "W4401900052",
+    "fulltext_read": true,
+    "source_url": "原文/census/06_2024_HH_HyperHeuristic_AVR_NCA.pdf",
+    "plant": {
+      "Ka": 10,
+      "Ta": 0.1,
+      "Ke": 1,
+      "Te": 0.4,
+      "Kg": 1,
+      "Tg": 1,
+      "Ks": 1,
+      "Ts": 0.01
+    },
+    "controller_form": "G_PID(s) = U(s)/E(s) = K_p + K_i/s + K_d s (Eq. 30, p. 21331; Fig. 6a); paper also studies PIDF (Eq. 31, with filter N), FOPID (Eq. 32), and PIDD^2 (Eq. 33)",
+    "objective": "For PID (and PIDF): OF_1 = (1 - e^{-β})(OS/α + E_ss) + e^{-β}(t_s - t_r) (Eq. 34, p. 21332), where α = 90 and β = 1 [16, 38]. (For FOPID and PIDD^2, Eq. 35 uses OF_2 = w_1 (∫ t|e(t)|dt) + w_2 OS + w_3 |E_ss| + w_4 t_s with w_1 = 1, w_2 = 0.02, w_3 = 1, w_4 = 5.)",
+    "error_signal": "E(s) = V_ref(s) - V_s(s) (Fig. 4, p. 21330); V_error(s) = V_ref(s) - V_s(s) (Fig. 7, p. 21333)",
+    "bounds": "PID: K_p ∈ [0.2, 2], K_i ∈ [0.2, 2], K_d ∈ [0.2, 2] (Table 14, p. 21351: 'Constraints of control variables for controllers'; Section 4.2, p. 21340)",
+    "sim_time": null,
+    "settling_band": "±5% (Table 15 header, p. 21352: 't_s(± %5)'; also Tables 16, 23)",
+    "population_iterations_runs": "Maximum number of iterations = 50, maximum population size = 30 (Section 4.2, p. 21340: 'the maximum number of iterations in the proposed algorithm is set to 50 and the maximum population size to 30.'); independent runs for AVR not stated (51 independent runs is stated for CEC-17/CEC-20 benchmarks in Section 4.1, p. 21332)",
+    "pid_sets": [
+      {
+        "algorithm": "HH-FDB-SHADE",
+        "Kp": 0.6689,
+        "Ki": 0.449,
+        "Kd": 0.2611,
+        "overshoot_percent": 0.02,
+        "peak_value": null,
+        "settling_time": 0.365,
+        "rise_time": 0.263,
+        "peak_time": null,
+        "objective_value": 0.03754,
+        "table": "Table 15 (p. 21352)"
+      }
+    ],
+    "compares_with_gozde2011": false,
+    "comparison_sets": [
+      {
+        "label": "FDB-LFD [38]",
+        "Kp": 0.669,
+        "Ki": 0.5753,
+        "Kd": 0.2566
+      },
+      {
+        "label": "DE [38, 44]",
+        "Kp": 0.6579,
+        "Ki": 0.4466,
+        "Kd": 0.2081
+      },
+      {
+        "label": "BMO [38, 45]",
+        "Kp": 0.6614,
+        "Ki": 0.5544,
+        "Kd": 0.2498
+      },
+      {
+        "label": "HHO [38, 46]",
+        "Kp": 0.6485,
+        "Ki": 0.5028,
+        "Kd": 0.2349
+      },
+      {
+        "label": "MFO [38, 47]",
+        "Kp": 0.6587,
+        "Ki": 0.5517,
+        "Kd": 0.2487
+      }
+    ],
+    "notes": "Plant values are printed in Fig. 7 (p. 21333); Eq. (29) on p. 21330 has typographical errors in the denominator ('+' instead of multiplication). In Table 15 (p. 21352), the 5 benchmark algorithms (FDB-LFD, DE, BMO, HHO, MFO) are taken from reference [38] (Bakir et al., 2022) per Section 4.2.1 (p. 21340), so only HH-FDB-SHADE is in pid_sets. Printed trailing zeros in Table 15: HH-FDB-SHADE Ki = 0.4490; FDB-LFD Kp = 0.6690. Rise time header in Table 15 is 't_r(0.1 -> 0.9)'. The paper also optimizes PIDF (Table 17), FOPID (Table 19), and PIDD^2 (Table 21), excluded from pid_sets as non-3-gain PID, and reports PID robustness analysis under ±25%/±50% time-constant variations in Table 16 (p. 21352). Simulation time is not explicitly stated in text (step response plots Figs. 12, 13, 20 show x-axis 0 to 3 s). Gozde & Taplamacioglu (2011) is only cited in Introduction [19], not in comparison tables."
+  },
+  {
+    "id": "W4401247922",
+    "fulltext_read": true,
+    "source_url": "原文/census/10_2024_MSF_MemoryBasedSmoothedFunctional_AVR_ISIEA.pdf",
+    "plant": {
+      "Ka": 10,
+      "Ta": 0.1,
+      "Ke": 1,
+      "Te": 0.4,
+      "Kg": 1,
+      "Tg": 1,
+      "Ks": 1,
+      "Ts": 0.01
+    },
+    "controller_form": "C(s) = (K_p + K_i/s + K_d s) (Eq. 1, p. 2; Fig. 1, p. 2); no derivative filter",
+    "objective": "Function of demerit (FOD): FOD = (M_p + E_ss)(1 - e^{-β}) + (T_s - T_r)e^{-β} (Eq. 5, p. 3), where β is set to 1.0 [11]",
+    "error_signal": "ΔX_e(t) = ΔX_ref(t) - ΔX_s(t) (Fig. 1, p. 2; Section II, p. 2: 'calculation of error voltage ΔX_e(t) is computed based on the disparity between ΔX_s(t) and ΔX_ref(t)')",
+    "bounds": "K_p, K_i, K_d ∈ [0.2, 2.0] (Table I, p. 2; Section IV, p. 3: 'the lower bound l_b = 0.2, the upper bound u_b = 2.0')",
+    "sim_time": "10 seconds (Section IV, p. 3: 'ΔX_ref(t) is adopted based on a unit step function with a simulation time of 10 seconds, which has been adopted by many previous research works.')",
+    "settling_band": "5% (Section III, p. 3: 'Next, the setlling time is set when the output voltage entering 5% prior its final steady state value.')",
+    "population_iterations_runs": "Single-agent optimizer (1 agent, 3 fitness evaluations per iteration); k_max = 250 iterations; 750 NFE (Section IV, p. 3); independent runs not stated (single initial point K_p = 1, K_i = 1, K_d = 1)",
+    "pid_sets": [
+      {
+        "algorithm": "Proposed MSFA-PID",
+        "Kp": 0.6793,
+        "Ki": 0.4723,
+        "Kd": 0.2747,
+        "overshoot_percent": null,
+        "peak_value": 1.003,
+        "settling_time": 0.3494,
+        "rise_time": 0.252,
+        "peak_time": null,
+        "objective_value": 0.038,
+        "table": "Table II (p. 4)"
+      }
+    ],
+    "compares_with_gozde2011": true,
+    "comparison_sets": [
+      {
+        "label": "BBO-PID [4]",
+        "Kp": 1.2464,
+        "Ki": 0.5893,
+        "Kd": 0.4596
+      },
+      {
+        "label": "GOA-PID [5]",
+        "Kp": 1.3825,
+        "Ki": 1.4608,
+        "Kd": 0.5462
+      },
+      {
+        "label": "IKA-PID [14]",
+        "Kp": 1.0426,
+        "Ki": 1.0093,
+        "Kd": 0.5999
+      },
+      {
+        "label": "SFSA-PID [15]",
+        "Kp": 1.2837,
+        "Ki": 1.3392,
+        "Kd": 0.778
+      },
+      {
+        "label": "SCA-PID [16]",
+        "Kp": 0.9826,
+        "Ki": 0.8337,
+        "Kd": 0.4982
+      },
+      {
+        "label": "ABC-PID [17]",
+        "Kp": 1.6524,
+        "Ki": 0.4083,
+        "Kd": 0.3654
+      }
+    ],
+    "notes": "Table II (p. 4) column 'M_p (V)' reports peak terminal voltage in V (e.g., 1.003 for Proposed MSFA-PID), not overshoot percentage. Gozde & Taplamacioglu (2011) [17] entry in Table II: ABC-PID [17], Kp = 1.6524, Ki = 0.4083, Kd = 0.3654, Ts = 0.920 s, Tr = 0.156 s, Mp = 1.250 V, FOD = 0.438, NFE = 15000 (PSO and DE from Gozde 2011 are not listed). Printed trailing zero in Table II: SFSA-PID [15] Kd = 0.7780. Section III (p. 3) text says 'β from Eq. (4)' which is a typo for Eq. (5)."
+  },
+  {
+    "id": "W7123712953",
+    "fulltext_read": true,
+    "source_url": "原文/census/14_2025_CKO_CubatureKalman_AVR_ICSPC.pdf",
+    "plant": {
+      "Ka": 10,
+      "Ta": 0.1,
+      "Ke": 1,
+      "Te": 0.4,
+      "Kg": 1,
+      "Tg": 1,
+      "Ks": 1,
+      "Ts": 0.01
+    },
+    "controller_form": "C(s) = (K_p + K_i/s + K_d s) (Eq. 1, p. 142; Fig. 1, p. 142); no derivative filter",
+    "objective": "Min of J(K_p, K_i, K_d) = (1 - e^{-β})(M_p + E_ss) + e^{-β}(t_s - t_r) (Eq. 7, Section IV, p. 144), where β was fixed at 1.0 within the range [0.5, 1.5] [16]",
+    "error_signal": "ΔV_e(s) = ΔV_ref(s) - ΔV_s(s) (Section II, p. 142: 'feedback error between the sensor output signal ΔV_s(s) and the reference voltage signal ΔV_ref(s). The error voltage ΔV_e(s) is obtained by calculating the difference between these two signals'; Fig. 1 labels signals ΔX_e(t) = ΔX_ref(t) - ΔX_s(t))",
+    "bounds": "K_p, K_i, K_d ∈ [0.2, 2.0] (Table I, p. 142: 'BOUNDARY VALUE OF AVR SYSTEM WITH PID CONTROLLER'; Section III, p. 143: '0.2 to 2 corresponding to the lower and upper bounds of the search space')",
+    "sim_time": null,
+    "settling_band": null,
+    "population_iterations_runs": "Single-agent metaheuristic (CKO); 4,000 iterations (Section III, p. 143; note Fig. 4 x-axis shows 10^0 to 10^3); 25 trials (i = 1, 2, ..., 25, with exponentially decreasing fixed neighborhood radius δ_i per trial, Section III, p. 143)",
+    "pid_sets": [
+      {
+        "algorithm": "PID-CKO",
+        "Kp": null,
+        "Ki": null,
+        "Kd": null,
+        "overshoot_percent": null,
+        "peak_value": 1.002,
+        "settling_time": 0.356,
+        "rise_time": 0.257,
+        "peak_time": 0.473,
+        "objective_value": 0.038,
+        "table": "Table II (p. 144)"
+      }
+    ],
+    "compares_with_gozde2011": true,
+    "comparison_sets": [
+      {
+        "label": "PID-SCA [13]",
+        "Kp": null,
+        "Ki": null,
+        "Kd": null
+      },
+      {
+        "label": "PID-BBO [7]",
+        "Kp": null,
+        "Ki": null,
+        "Kd": null
+      },
+      {
+        "label": "PID-ABC [14]",
+        "Kp": null,
+        "Ki": null,
+        "Kd": null
+      },
+      {
+        "label": "PID-DE [14]",
+        "Kp": null,
+        "Ki": null,
+        "Kd": null
+      },
+      {
+        "label": "PID-ZN [14]",
+        "Kp": null,
+        "Ki": null,
+        "Kd": null
+      }
+    ],
+    "notes": "No numerical PID gains (Kp, Ki, Kd) are printed anywhere in this paper, neither for the proposed PID-CKO nor for any of the 5 compared controllers (Table I only says 'optimized values' and Table II omits gain columns). Table II labels the peak amplitude column 'Maximum Overshoot', but all printed values (1.002, 1.114, 1.160, 1.250, 1.330, 1.515) are peak values (confirmed by Fig. 5), not overshoot percentages. Table II prints PID-CKO Best J Value as 0.0380 (Fig. 4 annotation shows J:0.038022); text reports average J = 0.0410 and standard deviation = 0.0036 across trials. Table II compares with Gozde & Taplamacioglu (2011) [14] (ABC, DE, and ZN; gains not printed, metrics taken from [14]): PID-ABC [14]: Maximum Overshoot (peak) = 1.250, Settling Time = 0.920, Rise Time = 0.156, Peak Time = 0.360, Best J Value = 0.4391; PID-DE [14]: Maximum Overshoot (peak) = 1.330, Settling Time = 0.952, Rise Time = 0.152, Peak Time = 0.360, Best J Value = 0.5029; PID-ZN [14]: Maximum Overshoot (peak) = 1.515, Settling Time = 2.324, Rise Time = 0.237, Peak Time = 0.644, Best J Value = 1.0936. Inconsistency: Section III (p. 143) states 4,000 iterations for AVR, whereas Fig. 4 convergence plot x-axis ends at 10^3 (1,000 iterations). Simulation time and settling band are not stated (Fig. 5 step response x-axis is 0 to 2.0 s). Fig. 6 caption on p. 145 erroneously repeats 'AVR System Integrated with a PID Controller' for the Bode diagram."
+  },
+  {
+    "id": "W7242012675",
+    "fulltext_read": true,
+    "source_url": "原文/census/18_2026_NAPS_OptimalController_AVR_NAPS.pdf",
+    "plant": {
+      "Ka": 10,
+      "Ta": 0.1,
+      "Ke": 1,
+      "Te": 0.4,
+      "Kg": 1,
+      "Tg": 1,
+      "Ks": 1,
+      "Ts": 0.02
+    },
+    "controller_form": "Proposed controllers are non-PID optimal controllers: Linear Quadratic Tracker (LQT) u*(t) = -(1/2) R^{-1} b (K(t)X*(t) + S(t)) (Eq. 21, p. 4) and Steepest Descent (SD) u*(t+1) = u(t) - τ (∂H/∂u)(t) (Eq. 22, p. 4); a baseline PID (k_p = 0.2, k_i = 0.15, k_d = 0.06; transfer function formula not printed) is used for comparison",
+    "objective": "J = (x_1(t_f) - r(t_f))^T H (x_1(t_f) - r(t_f)) + ∫_{t_0}^{t_f} ((x_1(t) - r(t))^T Q (x_1(t) - r(t)) + u^T(t) R u(t)) dt (Eq. 8, p. 3), with H = diag(35, 0, 0, 0), Q = diag(15, 0, 0, 0), R = 0.2 (Section IV.A, p. 4); used for LQT and SD (not for PID optimization)",
+    "error_signal": "x_1(t) - r(t) (Eq. 8, p. 3), where x_1 = y = V_S (measured terminal voltage) and r(t) = 1 p.u. (Section II.E & III, p. 3)",
+    "bounds": null,
+    "sim_time": "5 seconds with a step size of 0.01 for each iteration (Section IV, p. 4: 'For both linear quadratic tracking and steepest descent methods, the simulation time is 5 seconds with a step size of 0.01 for each iteration.'; disturbance simulations in Section IV.B, Figs. 5-10 run for 10 seconds)",
+    "settling_band": null,
+    "population_iterations_runs": null,
+    "pid_sets": [],
+    "compares_with_gozde2011": false,
+    "comparison_sets": [],
+    "notes": "Excluded from pid_sets for two reasons: (1) Non-standard AVR plant: Table I (p. 3) sets Ts = 0.02 s instead of standard 0.01 s (confirmed by state-space coefficients in Eq. 6: a_0 = 63.5, a_1 = 712.5, a_2 = 1900, a_3 = 1250, with loop gain V_S(s)/u(s) in Eq. 5 and output y = V_S); (2) Proposed controllers are Linear Quadratic Tracker (LQT) and Steepest Descent (SD) optimal controllers, not metaheuristic-tuned 3-gain PID. For reference, Section IV.A (p. 4) manually sets a comparison PID with k_p = 0.2, k_i = 0.15, k_d = 0.06 (tuned so initial control effort matches LQT) on this Ts = 0.02 s plant; Table II (p. 5) reports PID: Settling Time = 2.8 s, Overshoot = 0.44%, Control effort (initial) = 8.8 p.u., RMSE = 0.28 (vs. LQT: 0.44 s, 0%, 8.37 p.u., 0.17; SD with τ = 0.001: 1.26 s, 2.68%, 1.35 p.u., 0.22). Abstract and Sections I, IV.B, V mention ANSI C84.1 ±5% voltage tolerance, but the settling time band definition is not explicitly stated. Section IV.B also tests random external load disturbance (-0.028 p.u. to 0.024 p.u.) over 10 s."
+  }
+]

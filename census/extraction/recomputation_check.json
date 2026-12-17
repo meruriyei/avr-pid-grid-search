@@ -1,0 +1,3161 @@
+[
+ {
+  "id": "W3137650503",
+  "year": 2021,
+  "title": "Chaotic-based particle swarm optimization algorithm for opti",
+  "alg": "CPSO-PID (Proposed)",
+  "g": [
+   1.0535,
+   1.0112,
+   0.3752
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.1311,
+   0.564,
+   0.1743
+  ],
+  "calc": [
+   1.1312,
+   0.5645,
+   0.5186,
+   0.1737
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W3137650503",
+  "year": 2021,
+  "title": "Chaotic-based particle swarm optimization algorithm for opti",
+  "alg": "PSO-PID",
+  "g": [
+   1.3541,
+   0.9266,
+   0.4378
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.1882,
+   0.815,
+   0.149
+  ],
+  "calc": [
+   1.1884,
+   0.8146,
+   0.7002,
+   0.1491
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4213123014",
+  "year": 2022,
+  "title": "Comparative Study of Optimization Techniques Based PID Tunin",
+  "alg": "PSO-ITAE",
+  "g": [
+   0.7027,
+   0.5471,
+   0.37852
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.01718,
+   1.3466,
+   0.1969
+  ],
+  "calc": [
+   1.018,
+   1.3458,
+   0.9168,
+   0.1962
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4213123014",
+  "year": 2022,
+  "title": "Comparative Study of Optimization Techniques Based PID Tunin",
+  "alg": "CSO-ITAE",
+  "g": [
+   0.6999,
+   0.54672,
+   0.37904
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.017266,
+   1.3498,
+   0.1967
+  ],
+  "calc": [
+   1.0173,
+   1.3499,
+   0.9192,
+   0.1962
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4213123014",
+  "year": 2022,
+  "title": "Comparative Study of Optimization Techniques Based PID Tunin",
+  "alg": "MFO-ITAE",
+  "g": [
+   1.5643,
+   1.0713,
+   0.5132
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.227511,
+   0.7518,
+   0.1319
+  ],
+  "calc": [
+   1.2275,
+   0.7518,
+   0.683,
+   0.1317
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4213123014",
+  "year": 2022,
+  "title": "Comparative Study of Optimization Techniques Based PID Tunin",
+  "alg": "WCO-ITAE",
+  "g": [
+   1.4802,
+   1.0153,
+   0.4809
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.212312,
+   0.7769,
+   0.1386
+  ],
+  "calc": [
+   1.2124,
+   0.7769,
+   0.6945,
+   0.1383
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4213123014",
+  "year": 2022,
+  "title": "Comparative Study of Optimization Techniques Based PID Tunin",
+  "alg": "TLBO-ITAE",
+  "g": [
+   1.2298,
+   1.8472,
+   0.3944
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.163603,
+   0.8533,
+   0.1623
+  ],
+  "calc": [
+   1.205,
+   1.4919,
+   1.0525,
+   0.1598
+  ],
+  "repro": false,
+  "peak_ok": false,
+  "ts_ok": false
+ },
+ {
+  "id": "W4213123014",
+  "year": 2022,
+  "title": "Comparative Study of Optimization Techniques Based PID Tunin",
+  "alg": "HCO-ITAE",
+  "g": [
+   0.59,
+   0.42,
+   0.2
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.0,
+   0.5131,
+   0.3272
+  ],
+  "calc": [
+   1.0022,
+   0.5126,
+   0.4544,
+   0.3269
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W7124142408",
+  "year": 2026,
+  "title": "A Novel Superb Fairy-Wren Optimization Algorithm Based PID C",
+  "alg": "SFOA-based PID (propos",
+  "g": [
+   0.5914,
+   0.4078,
+   0.1954
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.00023,
+   0.514,
+   0.33
+  ],
+  "calc": [
+   1.0005,
+   0.5137,
+   0.4579,
+   0.3302
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4389239106",
+  "year": 2023,
+  "title": "Performance analysis of voltage profile improvement in AVR s",
+  "alg": "ZOA",
+  "g": [
+   0.6265,
+   0.4045,
+   0.248
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.0001,
+   1.4103,
+   0.2832
+  ],
+  "calc": [
+   1.0006,
+   1.4103,
+   0.9317,
+   0.2826
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4389239106",
+  "year": 2023,
+  "title": "Performance analysis of voltage profile improvement in AVR s",
+  "alg": "OOA",
+  "g": [
+   0.5349,
+   0.4559,
+   0.2036
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.017,
+   0.9031,
+   0.3476
+  ],
+  "calc": [
+   1.017,
+   0.9034,
+   0.4965,
+   0.3472
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4393238483",
+  "year": 2024,
+  "title": "Artificial rabbits optimization algorithm based tuning of PI",
+  "alg": "ARO",
+  "g": [
+   1.0386,
+   0.6748,
+   0.3808
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.1112,
+   0.9252,
+   0.1747
+  ],
+  "calc": [
+   1.1118,
+   0.925,
+   0.742,
+   0.1741
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4214711877",
+  "year": 2022,
+  "title": "Improved Lévy flight distribution algorithm with FDB-based g",
+  "alg": "FDB-LFD",
+  "g": [
+   0.669,
+   0.5753,
+   0.2566
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.0151,
+   0.362,
+   0.263
+  ],
+  "calc": [
+   1.0152,
+   0.3938,
+   0.3616,
+   0.262
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4214711877",
+  "year": 2022,
+  "title": "Improved Lévy flight distribution algorithm with FDB-based g",
+  "alg": "DE",
+  "g": [
+   0.6579,
+   0.4466,
+   0.2081
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.0248,
+   0.408,
+   0.298
+  ],
+  "calc": [
+   1.0248,
+   0.6592,
+   0.4083,
+   0.2975
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4214711877",
+  "year": 2022,
+  "title": "Improved Lévy flight distribution algorithm with FDB-based g",
+  "alg": "BMO",
+  "g": [
+   0.6614,
+   0.5544,
+   0.2498
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.0131000000000001,
+   0.37,
+   0.269
+  ],
+  "calc": [
+   1.0131,
+   0.4043,
+   0.3702,
+   0.2681
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4214711877",
+  "year": 2022,
+  "title": "Improved Lévy flight distribution algorithm with FDB-based g",
+  "alg": "HHO",
+  "g": [
+   0.6485,
+   0.5028,
+   0.2349
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.00964,
+   0.389,
+   0.282
+  ],
+  "calc": [
+   1.0098,
+   0.4272,
+   0.3892,
+   0.2817
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4214711877",
+  "year": 2022,
+  "title": "Improved Lévy flight distribution algorithm with FDB-based g",
+  "alg": "MFO",
+  "g": [
+   0.6587,
+   0.5517,
+   0.2487
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.0131000000000001,
+   0.372,
+   0.27
+  ],
+  "calc": [
+   1.0131,
+   0.4068,
+   0.3721,
+   0.2695
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W3200559814",
+  "year": 2021,
+  "title": "Design of Optimal Controllers for Automatic Voltage Regulati",
+  "alg": "AOA (SPID)",
+  "g": [
+   0.6821,
+   0.6271,
+   0.2708
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.019393,
+   0.3746,
+   0.251
+  ],
+  "calc": [
+   1.0195,
+   0.3742,
+   0.3453,
+   0.2503
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4286202979",
+  "year": 2022,
+  "title": "Cooperation search algorithm for tuning automatic voltage re",
+  "alg": "PID - CSA",
+  "g": [
+   0.9265,
+   0.645,
+   0.2875
+  ],
+  "std": false,
+  "stable": true,
+  "printed": [
+   1.12,
+   0.9,
+   0.198
+  ],
+  "calc": [
+   1.0986,
+   0.9038,
+   0.5863,
+   0.2122
+  ],
+  "repro": false,
+  "peak_ok": false,
+  "ts_ok": true
+ },
+ {
+  "id": "W4392468475",
+  "year": 2024,
+  "title": "Development of AVR controller performance using exponential ",
+  "alg": "EDO-PID",
+  "g": [
+   1.0,
+   0.3137,
+   0.1807
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.107,
+   1.5,
+   0.76
+  ],
+  "calc": [
+   1.1727,
+   3.7017,
+   1.4464,
+   0.2482
+  ],
+  "repro": false,
+  "peak_ok": false,
+  "ts_ok": false
+ },
+ {
+  "id": "W4392468475",
+  "year": 2024,
+  "title": "Development of AVR controller performance using exponential ",
+  "alg": "TS-PID",
+  "g": [
+   1.0,
+   0.2971,
+   0.1821
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.099,
+   1.075,
+   0.76
+  ],
+  "calc": [
+   1.1689,
+   4.0108,
+   1.457,
+   0.248
+  ],
+  "repro": false,
+  "peak_ok": false,
+  "ts_ok": false
+ },
+ {
+  "id": "W4382175495",
+  "year": 2023,
+  "title": "Determination of AVR System PID Controller Parameters Using ",
+  "alg": "ORSAPS-PID (α=1)",
+  "g": [
+   0.654,
+   0.4504,
+   0.2186
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.015568,
+   0.4391,
+   0.2921
+  ],
+  "calc": [
+   1.0156,
+   0.4391,
+   0.4024,
+   0.2922
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4382175495",
+  "year": 2023,
+  "title": "Determination of AVR System PID Controller Parameters Using ",
+  "alg": "ORSAPS-PID (α=3)",
+  "g": [
+   0.6015,
+   0.4133,
+   0.2012
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.000534,
+   0.4998,
+   0.3221
+  ],
+  "calc": [
+   1.0005,
+   0.4998,
+   0.4466,
+   0.3221
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4382175495",
+  "year": 2023,
+  "title": "Determination of AVR System PID Controller Parameters Using ",
+  "alg": "ORSAPS-PID (α=10)",
+  "g": [
+   0.6,
+   0.4102,
+   0.2
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.000355,
+   0.5025,
+   0.3236
+  ],
+  "calc": [
+   1.0004,
+   0.5025,
+   0.4488,
+   0.3236
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4382175495",
+  "year": 2023,
+  "title": "Determination of AVR System PID Controller Parameters Using ",
+  "alg": "ORSA-PID (α=1)",
+  "g": [
+   0.6437,
+   0.4421,
+   0.2141
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.013262,
+   0.4499,
+   0.2982
+  ],
+  "calc": [
+   1.0133,
+   0.4499,
+   0.411,
+   0.2982
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4382175495",
+  "year": 2023,
+  "title": "Determination of AVR System PID Controller Parameters Using ",
+  "alg": "ORSA-PID (α=3)",
+  "g": [
+   0.6086,
+   0.4267,
+   0.2064
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.001621,
+   0.4875,
+   0.3153
+  ],
+  "calc": [
+   1.0016,
+   0.4876,
+   0.437,
+   0.3153
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4382175495",
+  "year": 2023,
+  "title": "Determination of AVR System PID Controller Parameters Using ",
+  "alg": "ORSA-PID (α=5)",
+  "g": [
+   0.5875,
+   0.402,
+   0.1918
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.000822,
+   0.52,
+   0.3346
+  ],
+  "calc": [
+   1.0008,
+   0.52,
+   0.4638,
+   0.3345
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4382175495",
+  "year": 2023,
+  "title": "Determination of AVR System PID Controller Parameters Using ",
+  "alg": "ORSA-PID (α=10)",
+  "g": [
+   0.5723,
+   0.3987,
+   0.1848
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.000535,
+   0.54,
+   0.3461
+  ],
+  "calc": [
+   1.0006,
+   0.54,
+   0.4799,
+   0.3461
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4382175495",
+  "year": 2023,
+  "title": "Determination of AVR System PID Controller Parameters Using ",
+  "alg": "RSA-PID (α=1)",
+  "g": [
+   0.6341,
+   0.4389,
+   0.2094
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   null,
+   null,
+   null
+  ],
+  "calc": [
+   1.0123,
+   0.4599,
+   0.4193,
+   0.3041
+  ],
+  "repro": false,
+  "peak_ok": false,
+  "ts_ok": false
+ },
+ {
+  "id": "W4382175495",
+  "year": 2023,
+  "title": "Determination of AVR System PID Controller Parameters Using ",
+  "alg": "RSA-PID (α=3)",
+  "g": [
+   0.5922,
+   0.4148,
+   0.1962
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   null,
+   null,
+   null
+  ],
+  "calc": [
+   1.0012,
+   0.5105,
+   0.4559,
+   0.3289
+  ],
+  "repro": false,
+  "peak_ok": false,
+  "ts_ok": false
+ },
+ {
+  "id": "W4382175495",
+  "year": 2023,
+  "title": "Determination of AVR System PID Controller Parameters Using ",
+  "alg": "RSA-PID (α=5)",
+  "g": [
+   0.6033,
+   0.4206,
+   0.204
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   null,
+   null,
+   null
+  ],
+  "calc": [
+   1.0012,
+   0.4956,
+   0.4427,
+   0.3191
+  ],
+  "repro": false,
+  "peak_ok": false,
+  "ts_ok": false
+ },
+ {
+  "id": "W4382175495",
+  "year": 2023,
+  "title": "Determination of AVR System PID Controller Parameters Using ",
+  "alg": "RSA-PID (α=10)",
+  "g": [
+   0.5569,
+   0.3849,
+   0.1763
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   null,
+   null,
+   null
+  ],
+  "calc": [
+   1.0001,
+   0.5644,
+   0.4997,
+   0.3602
+  ],
+  "repro": false,
+  "peak_ok": false,
+  "ts_ok": false
+ },
+ {
+  "id": "W4404128639",
+  "year": 2024,
+  "title": "Enhancement of AVR system performance by using hybrid harmon",
+  "alg": "HS-DMOA-PID",
+  "g": [
+   1.004,
+   0.3347,
+   0.2009
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.08,
+   1.1,
+   0.3
+  ],
+  "calc": [
+   1.1554,
+   3.3607,
+   1.3523,
+   0.2401
+  ],
+  "repro": false,
+  "peak_ok": false,
+  "ts_ok": false
+ },
+ {
+  "id": "W4309289603",
+  "year": 2022,
+  "title": "Optimal PID Controllers for AVR Systems Using Hybrid Simulat",
+  "alg": "SA-GTO (Ideal PID)",
+  "g": [
+   1.263847093,
+   1.400111255,
+   0.4484544985
+  ],
+  "std": null,
+  "stable": true,
+  "printed": [
+   1.0175444557169746,
+   1.262884640998164,
+   0.148593626855451
+  ],
+  "calc": [
+   1.184,
+   1.2531,
+   0.4892,
+   0.1486
+  ],
+  "repro": false,
+  "peak_ok": false,
+  "ts_ok": true
+ },
+ {
+  "id": "W4400812627",
+  "year": 2024,
+  "title": "Optimal control of automatic voltage regulator system using ",
+  "alg": "PSO-GWO-PID (proposed)",
+  "g": [
+   1.1035,
+   0.9122,
+   0.4378
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.1621,
+   0.8043,
+   0.1358
+  ],
+  "calc": [
+   1.1348,
+   0.8068,
+   0.6826,
+   0.1566
+  ],
+  "repro": false,
+  "peak_ok": false,
+  "ts_ok": true
+ },
+ {
+  "id": "W7212134445",
+  "year": 2026,
+  "title": "Dynamic Particle Swarm Optimization for PID Controller Desig",
+  "alg": "PSO",
+  "g": [
+   1.4783,
+   1.0154,
+   0.4765
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.2195063400000001,
+   0.803009,
+   0.137197
+  ],
+  "calc": [
+   1.2124,
+   0.78,
+   0.6957,
+   0.1391
+  ],
+  "repro": false,
+  "peak_ok": true,
+  "ts_ok": false
+ },
+ {
+  "id": "W7212134445",
+  "year": 2026,
+  "title": "Dynamic Particle Swarm Optimization for PID Controller Desig",
+  "alg": "DBO",
+  "g": [
+   1.3433,
+   0.9252,
+   0.433
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.19910387,
+   0.798496,
+   0.145199
+  ],
+  "calc": [
+   1.1866,
+   0.8175,
+   0.6959,
+   0.1503
+  ],
+  "repro": false,
+  "peak_ok": false,
+  "ts_ok": false
+ },
+ {
+  "id": "W7212134445",
+  "year": 2026,
+  "title": "Dynamic Particle Swarm Optimization for PID Controller Desig",
+  "alg": "GOA",
+  "g": [
+   1.267,
+   0.8716,
+   0.4063
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.1637612499999999,
+   0.85323,
+   0.163107
+  ],
+  "calc": [
+   1.1714,
+   0.8423,
+   0.5013,
+   0.1582
+  ],
+  "repro": false,
+  "peak_ok": true,
+  "ts_ok": false
+ },
+ {
+  "id": "W7212134445",
+  "year": 2026,
+  "title": "Dynamic Particle Swarm Optimization for PID Controller Desig",
+  "alg": "DRA",
+  "g": [
+   1.2544,
+   0.8671,
+   0.3952
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.2146029999999999,
+   0.7884,
+   0.1409
+  ],
+  "calc": [
+   1.17,
+   0.8502,
+   0.5116,
+   0.1611
+  ],
+  "repro": false,
+  "peak_ok": false,
+  "ts_ok": false
+ },
+ {
+  "id": "W7212134445",
+  "year": 2026,
+  "title": "Dynamic Particle Swarm Optimization for PID Controller Desig",
+  "alg": "DPSO",
+  "g": [
+   1.04576,
+   0.73106,
+   0.32475
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.07609371,
+   0.760835,
+   0.164036
+  ],
+  "calc": [
+   1.1267,
+   0.9042,
+   0.5624,
+   0.19
+  ],
+  "repro": false,
+  "peak_ok": false,
+  "ts_ok": false
+ },
+ {
+  "id": "W4283731458",
+  "year": 2022,
+  "title": "Real-Time Optimization for an AVR System Using Enhanced Harr",
+  "alg": "EHHOA/PID (proposed)",
+  "g": [
+   0.56776,
+   0.87635,
+   0.65356
+  ],
+  "std": null,
+  "stable": true,
+  "printed": [
+   null,
+   5.854,
+   3.339
+  ],
+  "calc": [
+   1.0936,
+   3.9847,
+   1.0698,
+   0.1271
+  ],
+  "repro": false,
+  "peak_ok": false,
+  "ts_ok": false
+ },
+ {
+  "id": "W4283731458",
+  "year": 2022,
+  "title": "Real-Time Optimization for an AVR System Using Enhanced Harr",
+  "alg": "HHO/PID",
+  "g": [
+   0.0504,
+   1.0688,
+   0.63
+  ],
+  "std": null,
+  "stable": true,
+  "printed": [
+   null,
+   16.234,
+   9.021
+  ],
+  "calc": [
+   1.1604,
+   29.9999,
+   26.92,
+   0.1433
+  ],
+  "repro": false,
+  "peak_ok": false,
+  "ts_ok": false
+ },
+ {
+  "id": "W4283731458",
+  "year": 2022,
+  "title": "Real-Time Optimization for an AVR System Using Enhanced Harr",
+  "alg": "PSO/PID",
+  "g": [
+   1.1453,
+   1.8898,
+   0.98754
+  ],
+  "std": null,
+  "stable": true,
+  "printed": [
+   1.031236,
+   4.202,
+   1.772
+  ],
+  "calc": [
+   1.2698,
+   2.657,
+   0.521,
+   0.0884
+  ],
+  "repro": false,
+  "peak_ok": false,
+  "ts_ok": false
+ },
+ {
+  "id": "W4283731458",
+  "year": 2022,
+  "title": "Real-Time Optimization for an AVR System Using Enhanced Harr",
+  "alg": "Z-N/PID tuning method",
+  "g": [
+   1.9098,
+   4.6978,
+   1.3847
+  ],
+  "std": null,
+  "stable": true,
+  "printed": [
+   1.035778,
+   26.683,
+   7.794
+  ],
+  "calc": [
+   1.4182,
+   1.7294,
+   0.5814,
+   0.0685
+  ],
+  "repro": false,
+  "peak_ok": false,
+  "ts_ok": false
+ },
+ {
+  "id": "W4389960993",
+  "year": 2023,
+  "title": "Robustness and Stability Analysis of Automatic Voltage Regul",
+  "alg": "NMR Algorithm (propose",
+  "g": [
+   0.9487,
+   0.7096,
+   0.3713
+  ],
+  "std": null,
+  "stable": true,
+  "printed": [
+   1.0907,
+   0.906,
+   0.182
+  ],
+  "calc": [
+   1.0908,
+   0.9061,
+   0.4652,
+   0.1814
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4400358305",
+  "year": 2024,
+  "title": "PID Tuning Of Automatic Voltage Regulator Using MFO And WOA ",
+  "alg": "MFO",
+  "g": [
+   3.01,
+   1.21,
+   1.24
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.2,
+   null,
+   null
+  ],
+  "calc": [
+   1.446,
+   1.1612,
+   0.7884,
+   0.0715
+  ],
+  "repro": false,
+  "peak_ok": false,
+  "ts_ok": false
+ },
+ {
+  "id": "W4400358305",
+  "year": 2024,
+  "title": "PID Tuning Of Automatic Voltage Regulator Using MFO And WOA ",
+  "alg": "WOA",
+  "g": [
+   2.85,
+   1.4,
+   1.6
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.26,
+   null,
+   null
+  ],
+  "calc": [
+   1.4896,
+   1.2923,
+   0.7075,
+   0.0615
+  ],
+  "repro": false,
+  "peak_ok": false,
+  "ts_ok": false
+ },
+ {
+  "id": "W7221548119",
+  "year": 2026,
+  "title": "Starfish Optimization Algorithm-Tuned PID Controller for Aut",
+  "alg": "SFOA-PID (proposed)",
+  "g": [
+   0.6329,
+   0.5165,
+   0.2275
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.011624,
+   0.4405,
+   0.29
+  ],
+  "calc": [
+   1.0116,
+   0.4405,
+   0.4006,
+   0.2899
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W3131569472",
+  "year": 2021,
+  "title": "Investigations on Performance Indices Based Controller Desig",
+  "alg": "HHO-PID (ITAE, 50 iter",
+  "g": [
+   1.2913,
+   0.88829,
+   0.4147
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.17629,
+   0.8346,
+   0.1559
+  ],
+  "calc": [
+   1.1763,
+   0.8344,
+   0.4962,
+   0.1556
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W3131569472",
+  "year": 2021,
+  "title": "Investigations on Performance Indices Based Controller Desig",
+  "alg": "HHO-PID (ITAE, 100 ite",
+  "g": [
+   1.2904,
+   0.88693,
+   0.4144
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.17605,
+   0.8348,
+   0.1559
+  ],
+  "calc": [
+   1.1761,
+   0.8349,
+   0.4964,
+   0.1557
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W3131569472",
+  "year": 2021,
+  "title": "Investigations on Performance Indices Based Controller Desig",
+  "alg": "HHO-PID (ITSE, 50 iter",
+  "g": [
+   1.3418,
+   1.0,
+   0.6742
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.20857,
+   1.053,
+   0.1139
+  ],
+  "calc": [
+   1.2087,
+   1.0531,
+   0.6301,
+   0.1139
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W3131569472",
+  "year": 2021,
+  "title": "Investigations on Performance Indices Based Controller Desig",
+  "alg": "HHO-PID (ITSE, 100 ite",
+  "g": [
+   1.3418,
+   1.0,
+   0.6741
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.20866,
+   1.053,
+   0.1139
+  ],
+  "calc": [
+   1.2086,
+   1.0531,
+   0.6301,
+   0.1139
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W3131569472",
+  "year": 2021,
+  "title": "Investigations on Performance Indices Based Controller Desig",
+  "alg": "HHO-PID (ISE, 50 itera",
+  "g": [
+   1.2311,
+   1.0,
+   1.0
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.27404,
+   1.3655,
+   0.0876
+  ],
+  "calc": [
+   1.2742,
+   1.3655,
+   0.879,
+   0.0874
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W3131569472",
+  "year": 2021,
+  "title": "Investigations on Performance Indices Based Controller Desig",
+  "alg": "HHO-PID (ISE, 100 iter",
+  "g": [
+   1.2307,
+   1.0,
+   1.0
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.274,
+   1.3656,
+   0.0876
+  ],
+  "calc": [
+   1.2741,
+   1.3657,
+   0.8791,
+   0.0874
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W3131569472",
+  "year": 2021,
+  "title": "Investigations on Performance Indices Based Controller Desig",
+  "alg": "HHO-PID (IAE, 50 itera",
+  "g": [
+   1.5,
+   1.0,
+   0.6455
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.22522,
+   0.687,
+   0.1155
+  ],
+  "calc": [
+   1.2252,
+   0.6871,
+   0.6361,
+   0.1154
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W3131569472",
+  "year": 2021,
+  "title": "Investigations on Performance Indices Based Controller Desig",
+  "alg": "HHO-PID (IAE, 100 iter",
+  "g": [
+   15.0,
+   1.0,
+   0.6455
+  ],
+  "std": true,
+  "stable": false,
+  "printed": [
+   1.22522,
+   0.687,
+   0.1155
+  ],
+  "calc": [
+   2.3087322340124507e+27,
+   29.9999,
+   29.9999,
+   0.0673
+  ],
+  "repro": false,
+  "peak_ok": false,
+  "ts_ok": false
+ },
+ {
+  "id": "W3131569472",
+  "year": 2021,
+  "title": "Investigations on Performance Indices Based Controller Desig",
+  "alg": "HHO-PID (Objective fun",
+  "g": [
+   0.6691,
+   0.57836,
+   0.2573
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.015174,
+   0.3934,
+   0.2622
+  ],
+  "calc": [
+   1.0152,
+   0.393,
+   0.3609,
+   0.2615
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W3131569472",
+  "year": 2021,
+  "title": "Investigations on Performance Indices Based Controller Desig",
+  "alg": "HHO-PID (Objective fun",
+  "g": [
+   0.6218,
+   0.4525,
+   0.2166
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.00361,
+   0.4655,
+   0.3033
+  ],
+  "calc": [
+   1.0036,
+   0.4657,
+   0.4195,
+   0.3029
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W3131569472",
+  "year": 2021,
+  "title": "Investigations on Performance Indices Based Controller Desig",
+  "alg": "HHO-PID (Objective fun",
+  "g": [
+   0.6046,
+   0.4229,
+   0.2039
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.001283,
+   0.4937,
+   0.3189
+  ],
+  "calc": [
+   1.0013,
+   0.4934,
+   0.4416,
+   0.3185
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W3131569472",
+  "year": 2021,
+  "title": "Investigations on Performance Indices Based Controller Desig",
+  "alg": "HHO-PID (Objective fun",
+  "g": [
+   0.6274,
+   0.46702,
+   0.2209
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.005037,
+   0.4566,
+   0.2983
+  ],
+  "calc": [
+   1.0051,
+   0.4561,
+   0.4121,
+   0.2977
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4401900052",
+  "year": 2024,
+  "title": "A novel hyper-heuristic algorithm: an application to automat",
+  "alg": "HH-FDB-SHADE",
+  "g": [
+   0.6689,
+   0.449,
+   0.2611
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.0002,
+   0.365,
+   0.263
+  ],
+  "calc": [
+   1.0014,
+   1.2404,
+   0.3645,
+   0.2625
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4401247922",
+  "year": 2024,
+  "title": "Fast PID Tuning of AVR System Using Memory-Based Smoothed Fu",
+  "alg": "Proposed MSFA-PID",
+  "g": [
+   0.6793,
+   0.4723,
+   0.2747
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.003,
+   0.3494,
+   0.252
+  ],
+  "calc": [
+   1.003,
+   1.1979,
+   0.3494,
+   0.2519
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4387424341",
+  "year": 2023,
+  "title": "Chaotic-Moth-Flame-Algorithm Based Scheme to Design PID Cont",
+  "alg": "BA",
+  "g": [
+   0.2282,
+   0.1016,
+   0.104
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   null,
+   5.3,
+   1.31
+  ],
+  "calc": [
+   1.0,
+   6.1432,
+   4.1496,
+   2.5801
+  ],
+  "repro": false,
+  "peak_ok": false,
+  "ts_ok": false
+ },
+ {
+  "id": "W4387424341",
+  "year": 2023,
+  "title": "Chaotic-Moth-Flame-Algorithm Based Scheme to Design PID Cont",
+  "alg": "FA",
+  "g": [
+   0.2015,
+   0.1106,
+   0.1511
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   null,
+   5.2,
+   1.62
+  ],
+  "calc": [
+   1.0028,
+   4.736,
+   3.7584,
+   2.7439
+  ],
+  "repro": false,
+  "peak_ok": false,
+  "ts_ok": false
+ },
+ {
+  "id": "W4387424341",
+  "year": 2023,
+  "title": "Chaotic-Moth-Flame-Algorithm Based Scheme to Design PID Cont",
+  "alg": "TMFO",
+  "g": [
+   0.1973,
+   0.1206,
+   0.1498
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   null,
+   4.5,
+   1.53
+  ],
+  "calc": [
+   1.0071,
+   4.1289,
+   3.3804,
+   2.5224
+  ],
+  "repro": false,
+  "peak_ok": false,
+  "ts_ok": false
+ },
+ {
+  "id": "W4387424341",
+  "year": 2023,
+  "title": "Chaotic-Moth-Flame-Algorithm Based Scheme to Design PID Cont",
+  "alg": "CMFO",
+  "g": [
+   0.2316,
+   0.1135,
+   0.1216
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   null,
+   5.8,
+   1.24
+  ],
+  "calc": [
+   1.0,
+   5.1289,
+   3.6288,
+   2.3843
+  ],
+  "repro": false,
+  "peak_ok": false,
+  "ts_ok": false
+ },
+ {
+  "id": "W4401328912",
+  "year": 2024,
+  "title": "AVR System Improvement: Fast and Optimal Tuning PID Control ",
+  "alg": "Proposed SED (SED-PID)",
+  "g": [
+   0.6678,
+   0.4729,
+   0.2735
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.003,
+   0.83,
+   0.255
+  ],
+  "calc": [
+   1.0039,
+   1.1939,
+   0.83,
+   0.2547
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4393064789",
+  "year": 2024,
+  "title": "On the assessment of meta-heuristic algorithms for automatic",
+  "alg": "ABC (PID-ZLG)",
+  "g": [
+   0.5927,
+   0.4051,
+   0.196
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.0,
+   0.513,
+   0.329
+  ],
+  "calc": [
+   1.0003,
+   0.513,
+   0.457,
+   0.3295
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4393064789",
+  "year": 2024,
+  "title": "On the assessment of meta-heuristic algorithms for automatic",
+  "alg": "ARO (PID-ZLG)",
+  "g": [
+   0.5818,
+   0.4031,
+   0.1941
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.0,
+   0.528,
+   0.336
+  ],
+  "calc": [
+   1.0008,
+   0.5289,
+   0.4666,
+   0.3355
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4393064789",
+  "year": 2024,
+  "title": "On the assessment of meta-heuristic algorithms for automatic",
+  "alg": "BES (PID-ZLG)",
+  "g": [
+   0.5866,
+   0.4051,
+   0.1958
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.0,
+   0.521,
+   0.332
+  ],
+  "calc": [
+   1.0007,
+   0.5216,
+   0.4616,
+   0.3321
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4393064789",
+  "year": 2024,
+  "title": "On the assessment of meta-heuristic algorithms for automatic",
+  "alg": "CGO (PID-ZLG)",
+  "g": [
+   0.5714,
+   0.3709,
+   0.1797
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.0,
+   0.549,
+   0.353
+  ],
+  "calc": [
+   1.0,
+   0.55,
+   0.4882,
+   0.352
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4393064789",
+  "year": 2024,
+  "title": "On the assessment of meta-heuristic algorithms for automatic",
+  "alg": "CS (PID-ZLG)",
+  "g": [
+   0.5879,
+   0.3984,
+   0.1921
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.0,
+   0.52,
+   0.334
+  ],
+  "calc": [
+   1.0,
+   0.5208,
+   0.4638,
+   0.3345
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4393064789",
+  "year": 2024,
+  "title": "On the assessment of meta-heuristic algorithms for automatic",
+  "alg": "DE (PID-ZLG)",
+  "g": [
+   0.5904,
+   0.3975,
+   0.1943
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.0,
+   0.518,
+   0.332
+  ],
+  "calc": [
+   1.0,
+   0.5184,
+   0.4608,
+   0.332
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4393064789",
+  "year": 2024,
+  "title": "On the assessment of meta-heuristic algorithms for automatic",
+  "alg": "GSA (PID-ZLG)",
+  "g": [
+   0.2398,
+   0.4513,
+   0.3971
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   null,
+   null,
+   1.279
+  ],
+  "calc": [
+   1.0842,
+   8.0157,
+   4.5888,
+   1.2792
+  ],
+  "repro": false,
+  "peak_ok": false,
+  "ts_ok": false
+ },
+ {
+  "id": "W4393064789",
+  "year": 2024,
+  "title": "On the assessment of meta-heuristic algorithms for automatic",
+  "alg": "GJO (PID-ZLG)",
+  "g": [
+   0.0012,
+   0.3298,
+   0.1957
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   null,
+   null,
+   1.659
+  ],
+  "calc": [
+   1.3378,
+   29.9999,
+   29.3831,
+   1.6582
+  ],
+  "repro": false,
+  "peak_ok": false,
+  "ts_ok": false
+ },
+ {
+  "id": "W4393064789",
+  "year": 2024,
+  "title": "On the assessment of meta-heuristic algorithms for automatic",
+  "alg": "GWO (PID-ZLG)",
+  "g": [
+   0.5947,
+   0.4147,
+   0.1989
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.0,
+   0.507,
+   0.327
+  ],
+  "calc": [
+   1.0011,
+   0.5078,
+   0.4525,
+   0.3261
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4393064789",
+  "year": 2024,
+  "title": "On the assessment of meta-heuristic algorithms for automatic",
+  "alg": "HBA (PID-ZLG)",
+  "g": [
+   0.001,
+   0.3301,
+   0.1959
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   null,
+   null,
+   1.659
+  ],
+  "calc": [
+   1.3381,
+   29.9999,
+   29.3999,
+   1.6582
+  ],
+  "repro": false,
+  "peak_ok": false,
+  "ts_ok": false
+ },
+ {
+  "id": "W4393064789",
+  "year": 2024,
+  "title": "On the assessment of meta-heuristic algorithms for automatic",
+  "alg": "HS (PID-ZLG)",
+  "g": [
+   0.5711,
+   0.3924,
+   0.1844
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.0,
+   0.544,
+   0.348
+  ],
+  "calc": [
+   1.0002,
+   0.5443,
+   0.4822,
+   0.3474
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4393064789",
+  "year": 2024,
+  "title": "On the assessment of meta-heuristic algorithms for automatic",
+  "alg": "JS (PID-ZLG)",
+  "g": [
+   0.5251,
+   0.3492,
+   0.1626
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.0,
+   0.631,
+   0.391
+  ],
+  "calc": [
+   1.0,
+   0.6317,
+   0.5458,
+   0.3912
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4393064789",
+  "year": 2024,
+  "title": "On the assessment of meta-heuristic algorithms for automatic",
+  "alg": "PO (PID-ZLG)",
+  "g": [
+   0.001,
+   0.3509,
+   0.2201
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   null,
+   null,
+   1.651
+  ],
+  "calc": [
+   1.3208,
+   29.9999,
+   29.6154,
+   1.6505
+  ],
+  "repro": false,
+  "peak_ok": false,
+  "ts_ok": false
+ },
+ {
+  "id": "W4393064789",
+  "year": 2024,
+  "title": "On the assessment of meta-heuristic algorithms for automatic",
+  "alg": "PSO (PID-ZLG)",
+  "g": [
+   0.6006,
+   0.4201,
+   0.2028
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.0,
+   0.498,
+   0.321
+  ],
+  "calc": [
+   1.0013,
+   0.499,
+   0.4453,
+   0.321
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4393064789",
+  "year": 2024,
+  "title": "On the assessment of meta-heuristic algorithms for automatic",
+  "alg": "SDO (PID-ZLG)",
+  "g": [
+   0.5825,
+   0.398,
+   0.19
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.0,
+   0.527,
+   0.338
+  ],
+  "calc": [
+   1.0001,
+   0.5278,
+   0.4692,
+   0.3381
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4393064789",
+  "year": 2024,
+  "title": "On the assessment of meta-heuristic algorithms for automatic",
+  "alg": "SOS (PID-ZLG)",
+  "g": [
+   0.597,
+   0.4081,
+   0.1985
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.0,
+   0.506,
+   0.326
+  ],
+  "calc": [
+   1.0003,
+   0.5068,
+   0.4521,
+   0.3259
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4393064789",
+  "year": 2024,
+  "title": "On the assessment of meta-heuristic algorithms for automatic",
+  "alg": "SPO (PID-ZLG)",
+  "g": [
+   0.0011,
+   0.3299,
+   0.1958
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   null,
+   null,
+   1.659
+  ],
+  "calc": [
+   1.3379,
+   29.9999,
+   29.3929,
+   1.6583
+  ],
+  "repro": false,
+  "peak_ok": false,
+  "ts_ok": false
+ },
+ {
+  "id": "W4393064789",
+  "year": 2024,
+  "title": "On the assessment of meta-heuristic algorithms for automatic",
+  "alg": "TLBO (PID-ZLG)",
+  "g": [
+   0.5954,
+   0.4064,
+   0.1974
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.0,
+   0.509,
+   0.327
+  ],
+  "calc": [
+   1.0003,
+   0.5093,
+   0.4541,
+   0.3274
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4393064789",
+  "year": 2024,
+  "title": "On the assessment of meta-heuristic algorithms for automatic",
+  "alg": "WHO (PID-ZLG)",
+  "g": [
+   0.001,
+   0.3378,
+   0.2044
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   null,
+   null,
+   1.655
+  ],
+  "calc": [
+   1.3319,
+   29.9999,
+   29.4696,
+   1.6543
+  ],
+  "repro": false,
+  "peak_ok": false,
+  "ts_ok": false
+ },
+ {
+  "id": "W4393064789",
+  "year": 2024,
+  "title": "On the assessment of meta-heuristic algorithms for automatic",
+  "alg": "WOA (PID-ZLG)",
+  "g": [
+   0.594,
+   0.4128,
+   0.1979
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.0,
+   0.509,
+   0.327
+  ],
+  "calc": [
+   1.0009,
+   0.5091,
+   0.4539,
+   0.3272
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4393064789",
+  "year": 2024,
+  "title": "On the assessment of meta-heuristic algorithms for automatic",
+  "alg": "ABC (PID-ITAE)",
+  "g": [
+   1.4332,
+   1.015,
+   0.5431
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.2045,
+   0.738,
+   0.13
+  ],
+  "calc": [
+   1.2045,
+   0.7385,
+   0.6718,
+   0.1296
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4393064789",
+  "year": 2024,
+  "title": "On the assessment of meta-heuristic algorithms for automatic",
+  "alg": "ARO (PID-ITAE)",
+  "g": [
+   1.4261,
+   1.0076,
+   0.5455
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.2033,
+   0.738,
+   0.129
+  ],
+  "calc": [
+   1.2033,
+   0.7382,
+   0.6716,
+   0.1294
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4393064789",
+  "year": 2024,
+  "title": "On the assessment of meta-heuristic algorithms for automatic",
+  "alg": "BES (PID-ITAE)",
+  "g": [
+   1.4243,
+   1.0058,
+   0.5439
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.2029,
+   0.739,
+   0.13
+  ],
+  "calc": [
+   1.2029,
+   0.7393,
+   0.6723,
+   0.1296
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4393064789",
+  "year": 2024,
+  "title": "On the assessment of meta-heuristic algorithms for automatic",
+  "alg": "CGO (PID-ITAE)",
+  "g": [
+   1.426,
+   1.0073,
+   0.545
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.2033,
+   0.738,
+   0.129
+  ],
+  "calc": [
+   1.2033,
+   0.7385,
+   0.6718,
+   0.1295
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4393064789",
+  "year": 2024,
+  "title": "On the assessment of meta-heuristic algorithms for automatic",
+  "alg": "CS (PID-ITAE)",
+  "g": [
+   1.4254,
+   1.0066,
+   0.5442
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.2031,
+   0.738,
+   0.129
+  ],
+  "calc": [
+   1.2031,
+   0.739,
+   0.6721,
+   0.1295
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4393064789",
+  "year": 2024,
+  "title": "On the assessment of meta-heuristic algorithms for automatic",
+  "alg": "DE (PID-ITAE)",
+  "g": [
+   1.4254,
+   1.007,
+   0.545
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.2032,
+   0.738,
+   0.129
+  ],
+  "calc": [
+   1.2032,
+   0.7386,
+   0.6718,
+   0.1295
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4393064789",
+  "year": 2024,
+  "title": "On the assessment of meta-heuristic algorithms for automatic",
+  "alg": "GSA (PID-ITAE)",
+  "g": [
+   1.6231,
+   1.1772,
+   0.6559
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.2459,
+   0.667,
+   0.113
+  ],
+  "calc": [
+   1.2459,
+   0.6674,
+   0.6231,
+   0.1128
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4393064789",
+  "year": 2024,
+  "title": "On the assessment of meta-heuristic algorithms for automatic",
+  "alg": "GJO (PID-ITAE)",
+  "g": [
+   1.4354,
+   1.0157,
+   0.5505
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.2054,
+   0.734,
+   0.128
+  ],
+  "calc": [
+   1.2054,
+   0.7346,
+   0.6693,
+   0.1285
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4393064789",
+  "year": 2024,
+  "title": "On the assessment of meta-heuristic algorithms for automatic",
+  "alg": "GWO (PID-ITAE)",
+  "g": [
+   1.4202,
+   1.0032,
+   0.5429
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.2021,
+   0.74,
+   0.13
+  ],
+  "calc": [
+   1.2021,
+   0.7402,
+   0.6728,
+   0.1299
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4393064789",
+  "year": 2024,
+  "title": "On the assessment of meta-heuristic algorithms for automatic",
+  "alg": "HBA (PID-ITAE)",
+  "g": [
+   1.4259,
+   1.0072,
+   0.545
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.2032,
+   0.738,
+   0.129
+  ],
+  "calc": [
+   1.2033,
+   0.7385,
+   0.6718,
+   0.1295
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4393064789",
+  "year": 2024,
+  "title": "On the assessment of meta-heuristic algorithms for automatic",
+  "alg": "HS (PID-ITAE)",
+  "g": [
+   1.5443,
+   1.1144,
+   0.6221
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.2303,
+   0.688,
+   0.118
+  ],
+  "calc": [
+   1.2303,
+   0.6883,
+   0.638,
+   0.1176
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4393064789",
+  "year": 2024,
+  "title": "On the assessment of meta-heuristic algorithms for automatic",
+  "alg": "JS (PID-ITAE)",
+  "g": [
+   1.4258,
+   1.0075,
+   0.5456
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.2033,
+   0.738,
+   0.129
+  ],
+  "calc": [
+   1.2033,
+   0.7382,
+   0.6716,
+   0.1294
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4393064789",
+  "year": 2024,
+  "title": "On the assessment of meta-heuristic algorithms for automatic",
+  "alg": "PO (PID-ITAE)",
+  "g": [
+   1.4255,
+   1.007,
+   0.5451
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.2032,
+   0.738,
+   0.129
+  ],
+  "calc": [
+   1.2032,
+   0.7385,
+   0.6718,
+   0.1295
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4393064789",
+  "year": 2024,
+  "title": "On the assessment of meta-heuristic algorithms for automatic",
+  "alg": "PSO (PID-ITAE)",
+  "g": [
+   1.4248,
+   1.0061,
+   0.544
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.203,
+   0.739,
+   0.13
+  ],
+  "calc": [
+   1.203,
+   0.7392,
+   0.6722,
+   0.1296
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4393064789",
+  "year": 2024,
+  "title": "On the assessment of meta-heuristic algorithms for automatic",
+  "alg": "SDO (PID-ITAE)",
+  "g": [
+   1.4263,
+   1.0079,
+   0.5458
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.2034,
+   0.737,
+   0.129
+  ],
+  "calc": [
+   1.2034,
+   0.738,
+   0.6715,
+   0.1293
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4393064789",
+  "year": 2024,
+  "title": "On the assessment of meta-heuristic algorithms for automatic",
+  "alg": "SOS (PID-ITAE)",
+  "g": [
+   1.4197,
+   1.0019,
+   0.5417
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.2019,
+   0.74,
+   0.13
+  ],
+  "calc": [
+   1.2019,
+   0.741,
+   0.6733,
+   0.13
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4393064789",
+  "year": 2024,
+  "title": "On the assessment of meta-heuristic algorithms for automatic",
+  "alg": "SPO (PID-ITAE)",
+  "g": [
+   1.4246,
+   1.0059,
+   0.544
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.2029,
+   0.739,
+   0.13
+  ],
+  "calc": [
+   1.2029,
+   0.7392,
+   0.6722,
+   0.1296
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4393064789",
+  "year": 2024,
+  "title": "On the assessment of meta-heuristic algorithms for automatic",
+  "alg": "TLBO (PID-ITAE)",
+  "g": [
+   1.4261,
+   1.0074,
+   0.5452
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.2033,
+   0.738,
+   0.129
+  ],
+  "calc": [
+   1.2033,
+   0.7384,
+   0.6717,
+   0.1294
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4393064789",
+  "year": 2024,
+  "title": "On the assessment of meta-heuristic algorithms for automatic",
+  "alg": "WHO (PID-ITAE)",
+  "g": [
+   1.4259,
+   1.0072,
+   0.545
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.2032,
+   0.738,
+   0.129
+  ],
+  "calc": [
+   1.2033,
+   0.7385,
+   0.6718,
+   0.1295
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4393064789",
+  "year": 2024,
+  "title": "On the assessment of meta-heuristic algorithms for automatic",
+  "alg": "WOA (PID-ITAE)",
+  "g": [
+   1.4251,
+   1.0063,
+   0.5442
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.203,
+   0.739,
+   0.129
+  ],
+  "calc": [
+   1.203,
+   0.7391,
+   0.6721,
+   0.1295
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4408635124",
+  "year": 2025,
+  "title": "Intelligent control method for automatic voltage regulator: ",
+  "alg": "ICOA (single run, F_1(",
+  "g": [
+   0.6326,
+   0.5752,
+   0.2224
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.016753,
+   0.4435,
+   0.2949
+  ],
+  "calc": [
+   1.0224,
+   1.8287,
+   0.4001,
+   0.2909
+  ],
+  "repro": false,
+  "peak_ok": true,
+  "ts_ok": false
+ },
+ {
+  "id": "W7159861359",
+  "year": 2026,
+  "title": "Optimal PID Designing Towards Improved Load Regulation By Au",
+  "alg": "ZN PID - RT (Actual Mo",
+  "g": [
+   0.6481,
+   0.9426,
+   0.1114
+  ],
+  "std": false,
+  "stable": true,
+  "printed": [
+   null,
+   null,
+   null
+  ],
+  "calc": [
+   1.3192,
+   2.2869,
+   2.0392,
+   0.3219
+  ],
+  "repro": false,
+  "peak_ok": false,
+  "ts_ok": false
+ },
+ {
+  "id": "W7159861359",
+  "year": 2026,
+  "title": "Optimal PID Designing Towards Improved Load Regulation By Au",
+  "alg": "GA PID (Actual Model, ",
+  "g": [
+   0.7922,
+   0.5308,
+   0.351
+  ],
+  "std": false,
+  "stable": true,
+  "printed": [
+   null,
+   null,
+   null
+  ],
+  "calc": [
+   1.039,
+   1.2435,
+   0.871,
+   0.2
+  ],
+  "repro": false,
+  "peak_ok": false,
+  "ts_ok": false
+ },
+ {
+  "id": "W7159861359",
+  "year": 2026,
+  "title": "Optimal PID Designing Towards Improved Load Regulation By Au",
+  "alg": "PSO PID (Actual Model,",
+  "g": [
+   0.7214,
+   0.4864,
+   0.2893
+  ],
+  "std": false,
+  "stable": true,
+  "printed": [
+   null,
+   null,
+   null
+  ],
+  "calc": [
+   1.0166,
+   1.1881,
+   0.8323,
+   0.2366
+  ],
+  "repro": false,
+  "peak_ok": false,
+  "ts_ok": false
+ },
+ {
+  "id": "W4319839449",
+  "year": 2023,
+  "title": "Controlling an automatic voltage regulator using a novel Har",
+  "alg": "HHO-SA tuned PID (prop",
+  "g": [
+   0.6265,
+   0.4426,
+   0.2347
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.002736,
+   0.4045,
+   0.2905
+  ],
+  "calc": [
+   1.0029,
+   1.1666,
+   0.4044,
+   0.29
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4406717599",
+  "year": 2025,
+  "title": "Voltage profile enhancement of an AVR system using ant lion ",
+  "alg": "ALO",
+  "g": [
+   0.33856,
+   0.21424,
+   0.039368
+  ],
+  "std": false,
+  "stable": true,
+  "printed": [
+   1.093569,
+   2.4568,
+   null
+  ],
+  "calc": [
+   1.0941,
+   3.0533,
+   1.5869,
+   0.604
+  ],
+  "repro": false,
+  "peak_ok": true,
+  "ts_ok": false
+ },
+ {
+  "id": "W4406717599",
+  "year": 2025,
+  "title": "Voltage profile enhancement of an AVR system using ant lion ",
+  "alg": "BA",
+  "g": [
+   0.99597,
+   1.2979,
+   0.12533
+  ],
+  "std": false,
+  "stable": true,
+  "printed": [
+   1.440724,
+   2.8126,
+   null
+  ],
+  "calc": [
+   1.4433,
+   2.8362,
+   2.1884,
+   0.2495
+  ],
+  "repro": false,
+  "peak_ok": true,
+  "ts_ok": false
+ },
+ {
+  "id": "W4406717599",
+  "year": 2025,
+  "title": "Voltage profile enhancement of an AVR system using ant lion ",
+  "alg": "GWO",
+  "g": [
+   0.4865,
+   0.27191,
+   0.046298
+  ],
+  "std": false,
+  "stable": true,
+  "printed": [
+   1.182771,
+   2.5703,
+   null
+  ],
+  "calc": [
+   1.1841,
+   2.5662,
+   2.3153,
+   0.4486
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4401414783",
+  "year": 2024,
+  "title": "Beyond Traditional Tuning: Unveiling Metaheuristic Operator ",
+  "alg": "MH_* (tailored MH_7: h",
+  "g": [
+   0.643,
+   0.438,
+   0.205
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.0196,
+   0.454,
+   0.3
+  ],
+  "calc": [
+   1.0197,
+   0.4551,
+   0.418,
+   0.3041
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ },
+ {
+  "id": "W4401330114",
+  "year": 2024,
+  "title": "Using Non-Monopolize Search for Fast and Optimal PID Tuning ",
+  "alg": "Proposed NO-PID",
+  "g": [
+   0.6092,
+   0.4206,
+   0.2
+  ],
+  "std": true,
+  "stable": true,
+  "printed": [
+   1.006,
+   0.442,
+   0.32
+  ],
+  "calc": [
+   1.0063,
+   0.4892,
+   0.4415,
+   0.3195
+  ],
+  "repro": true,
+  "peak_ok": true,
+  "ts_ok": true
+ }
+]

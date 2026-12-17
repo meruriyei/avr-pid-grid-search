@@ -1,0 +1,72 @@
+[
+ {
+  "alg": "PSO",
+  "param": "c1=c2=2",
+  "1.01": {
+   "success": 30,
+   "median": 83.5,
+   "max": 431
+  },
+  "1.001": {
+   "success": 30,
+   "median": 970.0,
+   "max": 2968
+  }
+ },
+ {
+  "alg": "DE",
+  "param": "F=0.5",
+  "1.01": {
+   "success": 30,
+   "median": 253.0,
+   "max": 514
+  },
+  "1.001": {
+   "success": 30,
+   "median": 612.5,
+   "max": 861
+  }
+ },
+ {
+  "alg": "DE",
+  "param": "F=0.02",
+  "1.01": {
+   "success": 20,
+   "median": 352.0,
+   "max": 617
+  },
+  "1.001": {
+   "success": 2,
+   "median": 554.5,
+   "max": 626
+  }
+ },
+ {
+  "alg": "ABC",
+  "param": "colony 50",
+  "1.01": {
+   "success": 30,
+   "median": 215.0,
+   "max": 645
+  },
+  "1.001": {
+   "success": 30,
+   "median": 699.5,
+   "max": 1493
+  }
+ },
+ {
+  "alg": "ABC",
+  "param": "colony 20",
+  "1.01": {
+   "success": 30,
+   "median": 171.0,
+   "max": 456
+  },
+  "1.001": {
+   "success": 30,
+   "median": 368.5,
+   "max": 978
+  }
+ }
+]
