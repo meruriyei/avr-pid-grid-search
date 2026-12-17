@@ -29,4 +29,4 @@ for i, (a, p, fn) in enumerate(CFG):
     out.append(rec); par = {"c1=c2=2": r"$c_1{=}c_2{=}2$", "F=0.5": r"$F{=}0.5$", "F=0.02": r"$F{=}0.02$", "colony 50": "colony 50", "colony 20": "colony 20"}[p]
     rows.append(f"{a} & {par} & " + " & ".join(cells) + "\\\\"); print(a, p, rec, flush=True)
 json.dump(out, open(os.path.join(HERE, "data", "rerun_convergence.json"), "w"), indent=1)
-open(os.path.join(HERE, "data", "tab_conv.tex"), "w").write("\n".join(rows) + "\n")
+open(os.path.join(HERE, "data", "tab_conv_30runs.tex"), "w").write("\n".join(rows) + "\n")

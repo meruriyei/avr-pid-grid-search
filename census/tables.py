@@ -16,6 +16,7 @@ for k, d in sorted(D.items(), key=lambda kv: (kv[1]["year"], kv[1]["title"])):
     NOTE = {"W4400812627": "one set: reproduced with a derivative filter, N=200", "W4286202979": "one set: peak and rise time agree with a filter, N=130",
             "W4404128639": "one set: reproduced with the derivative on the output", "W4392468475": "two sets: peak agrees with the derivative on the output",
             "W4408635124": "one set: reproduced if simulated for 0.85 s with the last sample taken as final value",
+            "W7212134445": "four sets not reproduced; read by its own Eq. (8), another one of the five is",
             "W4406717599": "one set: reproduced with a derivative filter, N=250; one set not reproduced"}
     note = NOTE.get(k, "" if not other else f"{len(other)} set{'s' if len(other) > 1 else ''} not reproduced by either reading")
     cls = "all" if n and ni == n else "some" if ni else "none"; summ[cls] += 1

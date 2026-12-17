@@ -29,7 +29,8 @@ Run scripts from the repository root, e.g. `python analysis/tables_main.py`. The
 | Delayed step; derivative on the measurement (PI-D) and controls | `analysis/checks_08.py`, `checks_10.py` to `checks_12.py` | `delayed_step.json`, `pid_structure*.json` |
 | Re-run PSO, DE and ABC | `analysis/rerun_optimisers.py`, `tables_rerun.py` | `rerun.json`, `tab_rerun.tex` |
 | The same with a population of 300 and 50 iterations | `analysis/rerun_swapped.py` | `rerun_swapped.json` |
-| Evaluations to target, ERT | `analysis/checks_13.py` | `checks_13.json`, `tab_conv.tex` |
+| Evaluations to target, ERT (Table 4 and the same on instances A, B and C) | `analysis/checks_19.py` | `checks_19.json`, `tab_conv.tex`, `tab_conv_inst.tex` |
+| Pairs that change order between settings; census counts by tolerance, band and correction; sensor-output reading | `analysis/checks_18.py` | `checks_18.json`, `tab_census_sens.tex` |
 | Other cross-checks (RK4, coarse time grids, standard-form filter, local search) | remaining `analysis/checks_*.py` | `checks_*.json`, logs |
 | Independent check with a transfer-function toolbox and Runge–Kutta integration | `analysis/independent_check/` | `octave_output.txt` |
 | Checks of single sources | `check_*.py` | `check_*_output.txt`, `analysis/data/*_W.json`, `ika_J.json` |
@@ -40,13 +41,13 @@ Outputs without a folder are in `analysis/data/`.
 
 | Step | File |
 |---|---|
-| Protocol | `protocol.md` (English), `protocol_original_zh.md` (original, unaltered; it uses the original file names) |
+| Protocol | `protocol.md` (English), `protocol_original_zh.md` (original; later entries only added to its list of departures; it uses the original file names) |
 | OpenAlex query of 6 December 2026, 559 works | `query.py`, `query_result.json` |
 | Title rules, 43 works | `title_screening.py`, `candidates.json` |
 | Full-text rules, 25 retained | `fulltext_screening.py`, `fulltext_screening.json`, `fulltext_screening_manual.json` |
 | The seven decisions made by hand, in English | `manual_decisions.md` |
 | Transcribed gains, metrics and settings | `extraction/` |
-| Recomputation and alternative readings | `readings_test.py`, `analysis_*.py` |
+| Recomputation and alternative readings | `readings_test.py`, `analysis_*.py` (ITAE comparisons: `analysis_itae.py`, `analysis_itae_sensor.py`, `analysis_itae_added.py`) |
 | Census tables | `tables.py` |
 | Same frame and title rules for 2004–2020 | `query_2004_2020.py`, `query_result_2004-2020.json`, `coverage_2004-2020.json` |
 

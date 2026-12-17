@@ -78,5 +78,5 @@ for i, (a, p, fn) in enumerate(CFG):
         rec[str(th)] = {"succ": int(ok.sum()), "n": int(len(h)), "median": float(np.median(h[ok])) if ok.any() else None, "ert": float(ert)}
         cells += [f"{int(ok.sum())}/{len(h)}", f"{int(np.median(h[ok]))}" if ok.any() else "--", f"{int(round(ert))}" if ok.any() else "--"]
     out["C"].append(rec); rows.append(f"{a} & {p} & " + " & ".join(cells) + "\\\\"); print("C", a, p, cells, flush=True)
-open(os.path.join(HERE, "data", "tab_conv.tex"), "w").write("\n".join(rows) + "\n")
+open(os.path.join(HERE, "data", "tab_conv_noscout.tex"), "w").write("\n".join(rows) + "\n")
 json.dump(out, open(os.path.join(HERE, "data", "checks_13.json"), "w"), indent=1, ensure_ascii=False)

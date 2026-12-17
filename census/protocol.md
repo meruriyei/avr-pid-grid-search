@@ -55,8 +55,12 @@ Works that pass F1–F4 are recomputed.
   which changed the candidates from 46 to 43.
 - 6 Dec 2026, at recomputation: a settling band of 1% admitted besides 2% and 5%, because one source states it. This
   gave 72 reproduced sets instead of 71 at that stage.
-- 6 Dec 2026, at recomputation: a reading with the sensor output as controlled variable was tried and dropped, as it
-  cannot be distinguished from the printed loop at the tolerance used.
+- 6 Dec 2026, at recomputation: a reading with the sensor output as controlled variable was tried and dropped.
+  Corrected on 17 Dec 2026: the entry first gave as reason that this reading cannot be distinguished from the printed
+  loop at the tolerance used. That was wrong. It reproduces 9 of the 93 sets, 8 of which the terminal voltage also
+  reproduces, against 81 for the terminal voltage. One source (10.51483/ijaiml.6.9s.2026.2031-2037) prints a closed loop
+  whose output is the sensor signal; by its own formula one of its five sets is reproduced, and a different one at the
+  terminal voltage.
 - 6 Dec 2026, after an internal review of the draft: scan over sixteen filter coefficients added (the protocol has only
   N=100). A category "peak value only" was introduced and later replaced by a description of each set.
 - 6 Dec 2026: the protocol provides J/J* for sets tuned with ITSE. Only one recent source uses ITSE as a separate
@@ -78,4 +82,4 @@ Works that pass F1–F4 are recomputed.
   and also in the steady-state error of 0.0056, which was not used to choose the horizon. Some of the other eleven meet
   the criterion at some horizon, but rows of the same paper need different horizons; they are not interpreted.
 
-The paper reports 81 reproduced sets: one gain was later corrected as an evident misprint.
+The paper reports 81 reproduced sets: one gain was later corrected as a presumed misprint.

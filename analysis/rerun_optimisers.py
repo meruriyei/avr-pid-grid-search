@@ -66,6 +66,7 @@ def abc(f, colony, iters, rng, limit=100):
         ex = trial > limit
         if ex.any():
             x[ex] = rng.uniform(LO, HI, (int(ex.sum()), 3)); fx[ex] = f(x[ex][None])[0]; trial[ex] = 0
+            if hasattr(f, "scout"): f.scout(np.nonzero(ex)[0], fx[ex])   # 计数用：侦察蜂重置点也算一次评估
     cur = fx.min(1); ci = fx.argmin(1); m = cur < bf; bx[m], bf[m] = x[ar[m], ci[m]], cur[m]
     return bx, bf, sn + 2 * sn * iters
 
