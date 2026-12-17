@@ -28,7 +28,7 @@ cs = ax.contour(*np.meshgrid(kp, ki, indexing="ij"), Zp, levels=[1.02, 1.1, 1.25
 ax.clabel(cs, levels=[1.1, 1.25, 1.5, 2], fmt="%g", fontsize=6)
 ax.plot(hor[:, 0], hor[:, 1], "-", color="k", lw=1.1, zorder=3)
 for T in (1.0, 2.0):
-    i = Ts.index(T); ax.plot(*hor[i], "o", color="k", ms=2.6, zorder=4); ax.annotate(f"$T={T:g}$", hor[i], textcoords="offset points", xytext=(4, 3) if T > 1 else (3, -9), fontsize=6.5)
+    i = Ts.index(T); ax.plot(*hor[i], "o", color="k", ms=2.6, zorder=4); ax.annotate(f"$T={T:g}$", hor[i], textcoords="offset points", xytext=(4, 3) if T > 1 else (-19, -9), fontsize=6.5)
 ax.plot(filt[:, 0], filt[:, 1], "--", color="k", lw=1.1, zorder=3)
 for (x, y), n in zip(filt[1:], Ns[1:]):
     ax.plot(x, y, "o", color="k", ms=2.6, zorder=4); ax.annotate(f"$N={n}$", (x, y), textcoords="offset points", xytext={"1000": (-37, 1), "200": (-22, 6), "100": (-14, -10), "50": (-33, -1), "20": (-33, -1)}[n], fontsize=6.5)
